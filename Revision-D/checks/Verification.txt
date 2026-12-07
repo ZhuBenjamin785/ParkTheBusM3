@@ -1,0 +1,13 @@
+Revision D   |   7 December 2026   |   Digital prototype checks
+
+main-control   |   46 placements checked against the schematic, footprint, placement file and workbook. All assigned pins match. KiCad 10.0.6 reported zero ERC or DRC violations, zero unconnected items, zero schematic mismatches. Four copper layers and separate drill files verified in the fabrication archive. Electrical checks use predominantly passive module symbols, so physical voltage, current and timing checks are still required.
+
+line-ring   |   199 placements checked against the schematic, footprint, placement file and workbook. All assigned pins match. KiCad 10.0.6 reported zero ERC or DRC violations, zero unconnected items, zero schematic mismatches. Four copper layers and separate drill files verified in the fabrication archive. Electrical checks use predominantly passive module symbols, so physical voltage, current and timing checks are still required.
+
+Verified all 64 floor-facing sensor positions and ADC channels. Pitch 5.625 degrees on a 55 mm radius. Each robot uses 245 board placements. Two robots use 490 including 128 QRE1113GR packages.
+
+86 workbook hyperlinks with matching URL targets. Connector contacts for all populated signals across two robots total 180 XH, 20 XA and 4 PH. Workbook purchase quantities include spares. Priced rows subtotal USD 1,866.71. Quotes and stock checks remain open.
+
+Both Teensy targets compiled and their HEX files match the build outputs. Run python3 checks/run-simulation.py to repeat the simulated tests. These cover green and white calibration, hysteresis, corrupt and stale sensor packets, the LD19 example, startup, pursuit, possession, goal selection, line response, fault shutdown, motor jog, peer priority and timeout, and synthetic OpenMV 5.x blob filtering and CRC.
+
+The modeled drive diameter is 178.09 mm. Minimum drive-to-ring gap is 1.25 mm. Minimum drive-to-controller or XA plug allowance is 1.698 mm. See stack-measurements.json for the modeled limits. The camera and mirror, battery, driver mounts, intake, cable bends, covers and complete installed competition envelope require a physical check. No fabricated boards or field performance data were available.
