@@ -10,6 +10,8 @@ TeamLink team;
 #include "Heading.h"
 #include "BoardHealth.h"
 BoardHealth boardHealth;
+#include "NavigationSensors.h"
+NavigationSensors navigation;
 
 Encoder e1(22,23), e2(24,25), e3(26,27), e4(14,37), roller(30,31);
 Encoder *const encoders[]={&e1,&e2,&e3,&e4,&roller};
@@ -127,6 +129,31 @@ void handleCommand(char *cmd){
     matchArmed=false;jogMotor=-1;jogRunning=jogFinished=false;
     gate.service(millis(),false);enabled=false;zeroWheels();boundary.reset();
     Serial.println("BENCH - autonomous motion inhibited");return;
+  }
+  if(!strcmp(cmd,"compass")){
+    Serial.printf("compass=%d heading=%.2f field_uT=%.2f cal=%02x sign=%d fuse=%d\n",navigation.compassHealthy(millis()),navigation.headingDegrees,navigation.fieldMicrotesla,navigation.calibration,navigation.compassSign,navigation.fuse);return;
+  }
+  if(!strcmp(cmd,"flow")){
+    Serial.printf("flow=%d x_m=%.4f y_m=%.4f heading_deg=%.2f status=%02x\n",navigation.flowHealthy(millis()),navigation.xMetres,navigation.yMetres,navigation.flowDegrees,navigation.flowStatus);return;
+  }
+  if(!strncmp(cmd,"compass ",8)||!strncmp(cmd,"flow ",5)||!strcmp(cmd,"radio state")||!strcmp(cmd,"kicker ready")){
+    if(digitalRead(32)){Serial.println("STOP required");return;}
+    bool ok=true;
+    if(!strcmp(cmd,"compass on"))navigation.startCompass();
+    else if(!strcmp(cmd,"compass off"))navigation.stopCompass();
+    else if(!strcmp(cmd,"compass fuse on"))ok=navigation.setFusion(true);
+    else if(!strcmp(cmd,"compass fuse off"))navigation.setFusion(false);
+    else if(!strcmp(cmd,"compass sign 1"))navigation.compassSign=1;
+    else if(!strcmp(cmd,"compass sign -1"))navigation.compassSign=-1;
+    else if(!strcmp(cmd,"flow on"))navigation.startFlow();
+    else if(!strcmp(cmd,"flow off"))navigation.stopFlow();
+    else if(!strcmp(cmd,"flow calibrate"))ok=navigation.calibrateFlow();
+    else if(!strcmp(cmd,"flow zero"))ok=navigation.zeroFlow();
+    else if(!strncmp(cmd,"flow scale ",11)){float a,b;char extra;ok=sscanf(cmd+11,"%f %f %c",&a,&b,&extra)==2&&navigation.scaleFlow(a,b);}
+    else if(!strcmp(cmd,"kicker ready")){bool state=false;ok=boardHealth.inputPin(2,state);if(ok)Serial.printf("kicker_ready=%d\n",state);}
+    else if(!strcmp(cmd,"radio state")){bool state=false;ok=boardHealth.radioState(state);if(ok)Serial.printf("radio_state=%d\n",state);}
+    else ok=false;
+    Serial.println(ok?"Navigation command accepted":"Navigation command rejected");return;
   }
   if(!strcmp(cmd,"yaw")){
     Serial.printf("imu=%d yaw_deg=%.2f rate_dps=%.2f\n",heading.healthy(millis()),heading.yawDegrees(),heading.dps());return;
@@ -331,7 +358,10 @@ void loop(){
   // A current or stall trip requires a power cycle and inspection on bench builds.
   if(motionReleased && !digitalRead(32))trip=false;
   heading.update(now,!digitalRead(32));
+  bool healthDue=boardHealth.due(now);
   boardHealth.update(now);
+  navigation.update(now,!digitalRead(32),!healthDue);
+  float compassYaw;if(heading.healthy(now)&&navigation.correction(compassYaw))heading.fuseMagnetic(compassYaw);
   powerCheck(now);
   // Raised-wheel test. A new STOP is required after each jog before autonomous motion.
   if(jogMotor>=0){
@@ -381,7 +411,7 @@ void loop(){
       want.x*=factor;want.y*=factor;
     }
     Motion target=boundary.update(want,ring.frame.hits,now);
-    if(target.aim)heading.holdHere();
+    if(target.aim){heading.holdHere();navigation.holdCompassReference();}
     wheels(target);
     if(trip){gate.service(now,false);enabled=false;}
   }

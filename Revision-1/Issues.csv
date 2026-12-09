@@ -1,0 +1,26 @@
+Status,Issue,Resolution or remaining work
+Fixed,Compute interfaces,"Factory CM5-NANO-B companion adds MIPI, Ethernet, HDMI, USB, controls, LEDs and fan; no custom high-speed carrier claimed."
+Fixed,Power-switch and independent rails,Default-off IRF4905 high-side compute switch; separate 5 V and 3.3 V modules; protected branch wiring.
+Fixed,OTOS overvoltage tolerance,Dedicated 5 V-fed 3.0 V LDO and separate I2C buffer; never power OTOS directly from the ±4% 3.3 V module.
+Fixed,CM5 shutdown backfeed,UART buffer follows H2.2 GPIO_VREF. Always-on GPIO40 pins 1/17 are disconnected.
+Fixed,Fine-pitch lands and fan-out,Manufacturer TCA DGK pattern and SSOP DCTR UART buffer; strict 0.20 mm clearance and no via-in-pad on companion.
+Fixed,Solder access,Companion minimum wire-land/component-pad gap exceeds 1.1 mm; powered J12 has 6 mm pitch.
+Fixed,Powered daughterboard interface,J12 FIRE/3S/GND supplied from separate <=1 A fused protected branch. External driver remains separate.
+Fixed,Compass implementation,"BNO055 NDOF, calibration/quality gates and optional slow gyro correction; existing gyro retained."
+Fixed,Flow implementation,"OTOS pose, status, nonblocking calibration, reset and scale commands; ring SPI port remains available."
+Fixed,Radio status and independent UART,STATE routed to GPIO7; independent CM5 AUX UART retains the ring front-camera path.
+Fixed,Manufacturing consistency,"Three board fab archives, native schematics/PCBs, placement/BOMs and two-robot workbook reconciled."
+Acceptance required,Power and heat,"Rail tolerance/ripple, inrush, Q1/regulator temperatures, TVS regeneration and fuse coordination need actual measurements."
+Acceptance required,Manual service isolation,J3 is a mandatory manual disconnect for USB-C flashing; no automatic reverse blocker is claimed.
+Acceptance required,Shared I2C faults,Buffers isolate unpowered sides but a stuck bus can affect gyro/temperature. Verify drive inhibition and recovery.
+Acceptance required,Magnetic interference,"Installed yaw sign, calibration, loaded motor/roller field and fusion rejection need physical tests."
+Acceptance required,Optical installation,"OTOS height, carpet, strobe interaction and bracket; N6 optics/mirror/front-camera calibration remain untested."
+Acceptance required,CM5 installation/software,"Confirm purchased carrier revision, supports/cooler, H2.2 soldering, actual Linux UART mapping, ports and OS boot/shutdown."
+Acceptance required,Radio STATE mapping,The PCB exposes STATE; selected Bluno Bee/adapter pin capability is not established. Keep STATE disconnected until module documentation/measurement confirms it; packet freshness remains authoritative.
+Not included,Kicker energy hardware,"The reference also had an interface rather than a full energy driver. A separate current-limited, armed and discharged driver is required before firing; supplied firmware never fires."
+Substituted / unqualified,Legacy port ESD networks,Factory USB-C does not reproduce D101; original HDMI/Ethernet dedicated-array equivalence is also unestablished. Controlled handling/ESD qualification required; no IEC immunity equivalence.
+Acceptance required,Mechanical/rules inspection,"Final 180 mm cylinder/height, 15 mm capture depth, handle, white marker, referee mount and protection remain unmeasured. See Rules-check.md."
+Acceptance required,Main thermal-via assembly,Fabricator must accept 30 resin-filled planarized copper-capped exposed-pad vias; inspect solder and run bridge thermal tests.
+Development required,Autonomous field performance,"Commissioning HEX locks MATCH. Boundary recovery, strategy/localization and endurance must pass installed tests before autonomous release."
+Test unavailable,AddressSanitizer,macOS sanitizer initialization failed. UndefinedBehaviorSanitizer and host checks provide results; no ASan result is claimed.
+Unquoted,Purchasing,Blank prices require quotes; no order or purchase has occurred. Validate substitutions against exact packages and voltages.

@@ -1,0 +1,15 @@
+{
+  "companion_underside_floor_mm": 99.15,
+  "spacer_above_main_top_mm": 35,
+  "companion_bbox_floor_mm": [
+    -55.0,
+    -53.5,
+    90.96,
+    55.0,
+    52.0,
+    139.71
+  ],
+  "minimum_to_existing_drive_study_mm": 14.542,
+  "companion_outline_max_radius_mm": 76.728,
+  "scope": "Simplified electronic/module envelopes only. CM5 cooler, supports, ports, cables, camera/mirror, BNO and optical-flow placement require actual assembly acceptance."
+}

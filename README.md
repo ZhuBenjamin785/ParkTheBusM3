@@ -1,24 +1,24 @@
 # ParkTheBusM3 — Revision 1
 
-Revision 1 is the only current PCB release for the two TheBus RoboCupJunior Soccer Vision robots.
+Revision 1 is the sole current PCB package for two TheBus RoboCupJunior Soccer Vision robots.
 
-- [Browse the Revision 1 package](Revision-1/)
-- [Fabrication and ordering instructions](Revision-1/Order-guide.md)
-- [Engineering review and remaining issues](Revision-1/Review.md)
-- [Assembly and bench testing](Revision-1/Build-and-test.md)
+- [Browse the complete package](Revision-1/)
+- [Ordering and fabrication](Revision-1/Order-guide.md)
+- [Engineering review and remaining acceptance work](Revision-1/Review.md)
+- [Companion wiring and calibration](Revision-1/Companion-guide.md)
+- [Interactive companion assembly map](Revision-1/Companion-wiring.html)
+- [Main and line assembly/testing](Revision-1/Build-and-test.md)
 - [Two-robot purchasing workbook](Revision-1/Revision-1-parts.xlsx)
-- [Hardware interfaces and limits](Revision-1/Hardware-capabilities.csv)
+- [Consolidated issue list](Revision-1/Issues.csv)
+- [Rules and inspection check](Revision-1/Rules-check.md)
 
-The main PCB has six copper layers, five onboard bridges, five temperature sensors, fan control and expansion interfaces. The four-layer line PCB has 64 floor-facing sensors. Native KiCad projects, custom footprints, schematic PDFs, STEP studies, fabrication archives, BOMs, placement files, firmware and check evidence are together in `Revision-1/`.
+Each robot uses three PCBs: six-layer main-control with five onboard bridges; four-layer line-ring with 64 floor-facing sensors; and six-layer compute-expansion. The companion mounts a purchased CM5-NANO-B carrier and restores compute ports/controls, independent regulators and switch, radio STATE, auxiliary UART, BNO055/OTOS connections and a powered kicker-daughterboard interface. CM5 high-speed circuitry belongs to the factory carrier. The main and ring PCB files remain unchanged from the prior Revision 1.
 
-This release is for an instrumented first article. No PCB has been physically tested. The supplied main firmware locks MATCH. Follow the specified filled/capped thermal-via process and complete the bench record before autonomous operation. Compass fusion and some optional sensor algorithms remain unfinished. Kicker power circuitry and a CM5 carrier are separate hardware; the supplied pads do not power a kicker.
+Optional BNO055 calibration/quality checks and gyro correction, plus OTOS acquisition/calibration/scaling, are implemented and disabled at boot. The original motor, encoder, camera and line paths remain. Native KiCad projects, footprints, firmware, schematic PDFs, CAD studies, fabrication archives, assembly files and checks are in the package.
 
-## Repository layout
+This is an **instrumented first-article fabrication package**. No PCB was fabricated, powered, flashed or physically tested. Supplied main firmware locks MATCH and kicker firing. Main exposed-pad vias require filled/capped processing. Complete the rail/thermal/transient, service-isolation, sensor, mechanical and field acceptance records before autonomous use. The external kicker driver/energy circuit is not included. The review documents factory-carrier substitutions and ESD limits.
 
-- `Revision-1/`: sole current release; start with its ordering guide.
-- `reference/`: preserved 2026 designs used for the legacy audit. These are historical references, not current order files.
-
-Superseded development releases are retained in Git history and a dated local archive outside this repository. Revision 1 consolidates the reviewed prototype formerly called Revision I; the rename does not change hardware connectivity or firmware behavior.
+`Revision-1/` is the only active release. `reference/` preserves the original 2026 projects. Superseded development releases remain in Git history and the dated external local archive.
 
 ## Repeat checks
 
@@ -27,6 +27,7 @@ With Python 3 and a C++17 compiler:
 ```sh
 python3 Revision-1/checks/run-simulation.py
 python3 Revision-1/checks/run-extended.py
+python3 Revision-1/checks/run-companion.py
 ```
 
 With KiCad 10 installed:
@@ -35,4 +36,4 @@ With KiCad 10 installed:
 python3 Revision-1/checks/run-kicad.py
 ```
 
-Checks are digital evidence only. See the review for exclusions, physical acceptance gates and the unavailable AddressSanitizer result.
+The KiCad checker is read-only. Refill/save zones and regenerate all derived fabrication files after any native CAD edit. Checks are digital evidence; see the review for physical acceptance gates and the unavailable AddressSanitizer result.

@@ -32,3 +32,17 @@ Source type/absorption capability ______ Voltage/current limits ______ Ambient _
 
 Result __________ Unresolved defects ______________________________________________
 Release scope __________ Reviewer __________ Date __________
+
+COMPANION — NOT PERFORMED
+[ ] J1 branch fuse, Q1 orientation/default OFF, gate clamp and no motor current through companion verified.
+[ ] U1 5 V load/ripple ____ U2 3.3 V load/ripple ____ U7 OTOS 3.0 V (2.955–3.045 V) / ripple / temperature ____ Input inrush ____ Q1/U1/U2 temperatures ____
+[ ] J3 OPEN before USB-C power; both-direction backfeed tests passed.
+[ ] U3.41 to H2.2 GPIO_VREF, default 3.3 V; GPIO40 pins 1/17 left unconnected.
+[ ] Main on/companion off and CM5 PMIC off isolation measured. UART buffer outputs do not backfeed.
+[ ] CM5 boot, clean shutdown, BOOT, EEPROM-strap identification, USB host/service, HDMI, Ethernet, MIPI, fan and LEDs tested.
+[ ] Radio five-wire pin order/STATE ____ Auxiliary UART loopback ____ READY input ____
+[ ] BNO calibration/sign ____ Magnetic field at idle/load ____ Fusion/rejection/stale tests ____
+[ ] OTOS mounting height/optical path ____ Carpet/strobe data ____ Scale/zero/calibration ____
+[ ] Kicker logic dummy-load truth table ____ Separate driver/energy design reviewed before any energized test.
+[ ] Full assembled size/height, supports, service access and cooler verified.
+Result / remaining issues / operator / date: ___________________________________

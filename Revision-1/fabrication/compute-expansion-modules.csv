@@ -1,0 +1,4 @@
+Reference,Quantity per robot,Purchased module,Installation
+U1,1,Pololu #5571 D42V55F5,Independent support; direct VIN/GND/VOUT wires
+U2,1,Pololu #2842 D24V5F3,Independent support; SHDN left open
+U3,1,CM5-NANO-B + CM5002016 (two purchased products),Independent support; selected GPIO40 links and H2.2 IO reference

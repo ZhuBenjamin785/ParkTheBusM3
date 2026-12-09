@@ -1,6 +1,7 @@
-LineNode [] passed UndefinedBehaviorSanitizer
-MainControl [] passed UndefinedBehaviorSanitizer
-MainControl ['-DTHEBUS_VALIDATED_DRIVE=1'] passed UndefinedBehaviorSanitizer
+navigation / MainControl [] passed UndefinedBehaviorSanitizer
+ring / LineNode [] passed UndefinedBehaviorSanitizer
+main / MainControl [] passed UndefinedBehaviorSanitizer
+main / MainControl ['-DTHEBUS_VALIDATED_DRIVE=1'] passed UndefinedBehaviorSanitizer
 VREF nominal 1.100 V, resistor/assumed ±5% rail corners 1.031–1.170 V
 Nominal current chop with 2490 ohm IPROPI resistor = 0.971 A, gain tolerance not included
 Nominal current chop with 1210 ohm IPROPI resistor = 1.998 A, gain tolerance not included
@@ -8,4 +9,4 @@ Battery ADC at 21.5 V clamp, resistor corners = 2.756–2.853 V
 TVS clamp is a pulse specification. Lead overshoot, continuous regeneration and heating remain physical tests.
 38 mm / 500 count speed constant matches geometry to <1 nm per count
 All five unidirectional clamps have cathode at local VM and anode at ground. R5/R12 match new scaling.
-Both boards have zero configured DRC/ERC violations, opens and schematic parity issues.
+All three boards have zero configured DRC/ERC violations, opens and schematic parity issues.

@@ -1,4 +1,4 @@
-Revision 1 final digital checks, December 8, 2026.
+Revision 1 final digital checks, December 9, 2026.
 KiCad 10.0.6; native pcbnew API for exact pad positions/sides and zone refill.
 PlatformIO Teensy platform 5.0.0, framework 1.59, C++17.
 Main Teensy 4.1 and line Teensy 4.0. No library dependencies outside the bundled Arduino framework.
@@ -8,6 +8,7 @@ OpenMV API references: https://docs.openmv.io/v5.0.0/library/omv.image.Blob.html
 Portable commands: python3 checks/run-simulation.py; python3 checks/run-extended.py; python3 checks/run-kicad.py
 KiCad checker is read-only and reports configured rules, including exclusions shown in the project. It does not regenerate CAD/fab files.
 Original layout generators were used only in isolated work trees; historical mutation scripts are not shipped as release commands. Edit delivered native KiCad sources normally and regenerate every derived file after a CAD change.
-AddressSanitizer's macOS initialization failed before any test. See AddressSanitizer.txt. UndefinedBehaviorSanitizer passed all three C++ variants.
-Revision H delivered SHA256SUMS: all 122 entries independently rechecked unchanged before installing I.
+AddressSanitizer's macOS initialization failed before any test. See AddressSanitizer.txt. UndefinedBehaviorSanitizer passed all four C++ variants.
+Main and line native PCB files remain byte-identical to the prior Revision 1. Companion manufacturing files are regenerated from its final native project.
 No fabricated board, flash, physical measurement or purchase occurred.
+Independent companion pin/power/assembly/fab contracts: python3 checks/run-companion.py. See Companion-checks.txt.

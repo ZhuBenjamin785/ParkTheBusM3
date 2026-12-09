@@ -1,7 +1,7 @@
-# Revision 1
+# Revision 1 — companion restoration, December 9, 2026
 
-This is the sole current release. It consolidates the independently reviewed prototype previously named Revision I; numbering starts at 1 here. Naming changes do not change pin assignments, copper connectivity, BOM quantities, protocol, calibration signature or firmware behavior. Both PCB legends, schematic revision fields, generated manufacturing files, workbook and checks identify this release consistently.
+Revision 1 remains the sole current release. The approved compute-expansion companion restores the legacy compute ports and controls through a factory CM5-NANO-B, dedicated power regulators and switch, powered daughterboard port, radio STATE and independent UART. BNO055 and OTOS hardware and optional acquisition/calibration firmware are added. OTOS has a separate 3.0 V LDO and isolated I2C branch.
 
-The package is for one instrumented first article. No board was fabricated, powered or physically tested. MATCH remains locked in the supplied commissioning firmware. Thermal-via fill/capping requires fabricator acceptance. Remaining engineering and validation work is documented in Review.md and Bench-record.txt.
+Main and line PCB source files are byte-identical to the prior Revision 1. Motor/encoder pin assignments, five bridges, 64 ring sensors, camera UARTs, line protocol and calibration signature are retained. Optional navigation defaults off; supplied commissioning firmware keeps MATCH and kicker firing locked.
 
-Earlier releases were removed from the active repository tree and retained in Git history and a dated local archive. The 2026 reference designs remain under reference/ for comparison; they are not a current fabrication package.
+Manufacturing files, installed-envelope study, BOM/workbook and guides include all three boards. Review.md records digital checks, substitutions, limitations and first-article acceptance. No physical test, purchase or order was performed. Earlier revisions remain in Git history and the external archive; original 2026 references are unchanged.

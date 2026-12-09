@@ -1,10 +1,3 @@
-********************************************************************************
-If you like PlatformIO, please:
-- star it on GitHub > https://github.com/platformio/platformio-core
-- follow us on LinkedIn to stay up-to-date on the latest project news > https://www.linkedin.com/company/platformio/
-- try PlatformIO IDE for embedded development > https://platformio.org/platformio-ide
-********************************************************************************
-
 Processing teensy41 (platform: teensy; board: teensy41; framework: arduino)
 --------------------------------------------------------------------------------
 Verbose mode can be enabled via `-v, --verbose` option
@@ -26,13 +19,6 @@ Dependency Graph
 |-- Wire @ 1.0
 Building in release mode
 Compiling .pio/build/teensy41/src/main.cpp.o
-Compiling .pio/build/teensy41/lib23b/EEPROM/EEPROM.cpp.o
-Compiling .pio/build/teensy41/lib70b/Encoder/Encoder.cpp.o
-Compiling .pio/build/teensy41/lib230/Wire/Wire.cpp.o
-Compiling .pio/build/teensy41/lib230/Wire/WireIMXRT.cpp.o
-Archiving .pio/build/teensy41/lib23b/libEEPROM.a
-Indexing .pio/build/teensy41/lib23b/libEEPROM.a
-Compiling .pio/build/teensy41/lib230/Wire/WireKinetis.cpp.o
 In file included from src/main.cpp:11:
 src/BoardHealth.h: In member function 'bool BoardHealth::rd(uint8_t, uint8_t, uint8_t*, uint8_t)':
 src/BoardHealth.h:16:5: warning: this 'for' clause does not guard... [-Wmisleading-indentation]
@@ -48,16 +34,33 @@ src/BoardHealth.h:20:5: warning: this 'if' clause does not guard... [-Wmisleadin
 src/BoardHealth.h:20:39: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
    20 |     if(word)Wire.write(uint8_t(v>>8));Wire.write(uint8_t(v));
       |                                       ^~~~
-Archiving .pio/build/teensy41/lib70b/libEncoder.a
-Compiling .pio/build/teensy41/lib230/Wire/utility/twi.c.o
-Indexing .pio/build/teensy41/lib70b/libEncoder.a
-Compiling .pio/build/teensy41/FrameworkArduino/AudioStream.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/CrashReport.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/DMAChannel.cpp.o
-Archiving .pio/build/teensy41/lib230/libWire.a
-Indexing .pio/build/teensy41/lib230/libWire.a
-Compiling .pio/build/teensy41/FrameworkArduino/EventResponder.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/HardwareSerial.cpp.o
+In file included from src/main.cpp:13:
+src/NavigationSensors.h: In member function 'bool NavigationSensors::rd(uint8_t, uint8_t, uint8_t*, uint8_t)':
+src/NavigationSensors.h:14:3: warning: this 'for' clause does not guard... [-Wmisleading-indentation]
+   14 |   for(uint8_t i=0;i<n;i++)p[i]=Wire.read();return true;
+      |   ^~~
+src/NavigationSensors.h:14:44: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'for'
+   14 |   for(uint8_t i=0;i<n;i++)p[i]=Wire.read();return true;
+      |                                            ^~~~~~
+In file included from src/main.cpp:13:
+src/NavigationSensors.h: In member function 'bool NavigationSensors::correction(float&)':
+src/NavigationSensors.h:31:3: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   31 |   if(!sample)return false;sample=false;
+      |   ^~
+src/NavigationSensors.h:31:27: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   31 |   if(!sample)return false;sample=false;
+      |                           ^~~~~~
+src/NavigationSensors.h: In member function 'void NavigationSensors::update(uint32_t, bool, bool)':
+src/NavigationSensors.h:48:11: warning: suggest parentheses around '&&' within '||' [-Wparentheses]
+   48 |   if((cs>0&&cs<7||fs==3)&&!stopped){stopCompass();if(fs==3)stopFlow();return;}
+      |       ~~~~^~~~~~
+src/NavigationSensors.h:73:4: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   73 |    if(!ok)stopCompass();return;
+      |    ^~
+src/NavigationSensors.h:73:25: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   73 |    if(!ok)stopCompass();return;
+      |                         ^~~~~~
+In file included from src/main.cpp:11:
 src/BoardHealth.h: In member function 'void BoardHealth::update(uint32_t)':
 src/BoardHealth.h:54:49: warning: 'p[1]' may be used uninitialized in this function [-Wmaybe-uninitialized]
    54 |       celsius[i]=int16_t((uint16_t(p[0])<<8)|p[1])/256.f;
@@ -65,93 +68,13 @@ src/BoardHealth.h:54:49: warning: 'p[1]' may be used uninitialized in this funct
 src/BoardHealth.h:54:27: warning: 'p[0]' may be used uninitialized in this function [-Wmaybe-uninitialized]
    54 |       celsius[i]=int16_t((uint16_t(p[0])<<8)|p[1])/256.f;
       |                           ^~~~~~~~~~~~~~
-Compiling .pio/build/teensy41/FrameworkArduino/HardwareSerial1.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/HardwareSerial2.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/HardwareSerial3.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/HardwareSerial4.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/HardwareSerial5.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/HardwareSerial6.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/HardwareSerial7.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/HardwareSerial8.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/IPAddress.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/IntervalTimer.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/Print.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/Stream.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/Time.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/Tone.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/WMath.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/WString.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/analog.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/bootdata.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/clockspeed.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/debugprintf.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/delay.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/digital.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/eeprom.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/extmem.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/fuse.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/interrupt.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/keylayouts.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/libc.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/main.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/memcpy-armv7m.S.o
-Compiling .pio/build/teensy41/FrameworkArduino/memset.S.o
-Compiling .pio/build/teensy41/FrameworkArduino/new.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/nonstd.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/pwm.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/rtc.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/serialEvent.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/serialEvent1.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/serialEvent2.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/serialEvent3.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/serialEvent4.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/serialEvent5.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/serialEvent6.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/serialEvent7.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/serialEvent8.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/serialEventUSB1.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/serialEventUSB2.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/sm_alloc_valid.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/sm_calloc.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/sm_free.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/sm_hash.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/sm_malloc.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/sm_malloc_stats.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/sm_pool.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/sm_realloc.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/sm_realloc_i.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/sm_realloc_move.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/sm_szalloc.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/sm_util.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/sm_zalloc.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/startup.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/tempmon.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/usb.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/usb_audio.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/usb_desc.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/usb_flightsim.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/usb_inst.cpp.o
-Compiling .pio/build/teensy41/FrameworkArduino/usb_joystick.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/usb_keyboard.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/usb_midi.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/usb_mouse.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/usb_mtp.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/usb_rawhid.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/usb_seremu.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/usb_serial.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/usb_serial2.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/usb_serial3.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/usb_touch.c.o
-Compiling .pio/build/teensy41/FrameworkArduino/yield.cpp.o
-Archiving .pio/build/teensy41/libFrameworkArduino.a
-Indexing .pio/build/teensy41/libFrameworkArduino.a
 Linking .pio/build/teensy41/firmware.elf
 Checking size .pio/build/teensy41/firmware.elf
 Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
 Calculating size .pio/build/teensy41/firmware.elf
 teensy_size: Memory Usage on Teensy 4.1:
-teensy_size:   FLASH: code:85760, data:38072, headers:8260   free for files:7994372
-teensy_size:    RAM1: variables:40384, code:82680, padding:15624   free for local variables:385600
+teensy_size:   FLASH: code:89280, data:39096, headers:8836   free for files:7989252
+teensy_size:    RAM1: variables:41408, code:86200, padding:12104   free for local variables:384576
 teensy_size:    RAM2: variables:12416  free for malloc/new:511872
 Building .pio/build/teensy41/firmware.hex
-========================= [SUCCESS] Took 4.86 seconds =========================
+========================= [SUCCESS] Took 2.21 seconds =========================

@@ -4,3 +4,4 @@ Front camera ROI exclusion and packet compatibility passed
 LineNode ring passed
 MainControl main passed
 MainControl released passed
+MainControl navigation passed

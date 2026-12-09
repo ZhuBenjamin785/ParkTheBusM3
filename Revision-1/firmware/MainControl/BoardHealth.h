@@ -55,6 +55,9 @@ class BoardHealth {
       good[i]=celsius[i]>=-10 && celsius[i]<70;measured[i]=now;
     }
   }
+  bool due(uint32_t now) const {return configured && now-pollAt>=20;}
+  bool inputPin(uint8_t pin,bool &state){if(pin>7)return false;uint8_t gpio;if(!rd(0x20,9,&gpio,1))return false;state=(gpio&(1u<<pin))!=0;return true;}
+  bool radioState(bool &state){return inputPin(7,state);}
   bool healthy(uint32_t now) const {
     if(!configured)return false;
     for(int i=0;i<5;i++)if(!good[i]||now-measured[i]>=250)return false;

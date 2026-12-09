@@ -54,5 +54,6 @@ class Heading {
   float yawDegrees() const{return angle*57.29578f;}
   float dps() const{return speed*57.29578f;}
   void holdHere(){angle=0;}
+  bool fuseMagnetic(float measured){float error=remainderf(measured-angle,6.2831853f);if(!isfinite(error)||fabsf(error)>.349066f||fabsf(speed)>.785398f)return false;angle+=.02f*error;return true;}
   float correction() const{return constrain(-2.f*angle-.25f*speed,-1.f,1.f);}
 };
