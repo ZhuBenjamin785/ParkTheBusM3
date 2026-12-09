@@ -2,7 +2,7 @@
 
 Revision 1 is the only current PCB release for the two TheBus RoboCupJunior Soccer Vision robots.
 
-- [Download the release package](https://github.com/ZhuBenjamin785/ParkTheBusM3/releases/latest)
+- [Browse the Revision 1 package](Revision-1/)
 - [Fabrication and ordering instructions](Revision-1/Order-guide.md)
 - [Engineering review and remaining issues](Revision-1/Review.md)
 - [Assembly and bench testing](Revision-1/Build-and-test.md)
