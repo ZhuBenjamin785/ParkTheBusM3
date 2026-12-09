@@ -1,0 +1,4 @@
+main-control 511 numbered pads 87 positions
+line-ring 678 numbered pads 193 positions
+MainPCB 112 110 pin deltas 10 [(('J101', '1'), None, 'GND'), (('J501', 'SH4'), None, 'GND'), (('R19', '1'), 'Start{slash}Stop', 'Start/Stop'), (('R601', '1'), None, '3.3V'), (('R601', '2'), None, '/CM5/GLOBAL_EN'), (('SW2', '2'), 'Start{slash}Stop', 'Start/Stop')]
+LinePCB 212 212 pin deltas 0 []

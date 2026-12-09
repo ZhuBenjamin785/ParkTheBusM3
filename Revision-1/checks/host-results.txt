@@ -1,0 +1,6 @@
+OpenMV mask, goal and ball selection, absence markers and wire CRC passed
+Simulated N6 initialization and UART3 frame passed
+Front camera ROI exclusion and packet compatibility passed
+LineNode ring passed
+MainControl main passed
+MainControl released passed

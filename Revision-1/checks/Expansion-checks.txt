@@ -1,0 +1,1 @@
+Five TMP1075 address straps 0x48–0x4C, shared active-low alert, MCP23008 0x20, pulse clear/trigger pins, fan transistor polarity, new pad orders, 3.2 mm main holes and schematic page bounds passed.

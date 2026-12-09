@@ -1,0 +1,8 @@
+*.step binary
+*.stp binary
+*.xlsx binary
+*.pdf binary
+*.png binary
+*.zip binary
+*.hex binary
+*.csv whitespace=cr-at-eol

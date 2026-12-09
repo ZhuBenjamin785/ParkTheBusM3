@@ -1,0 +1,13 @@
+Function,Connection,Voltage/power,Availability/limit
+Mirror vision,Main J14 UART1 RX0/TX1,3.3 V signals; N6 VIN separately from regulated 5 V,Existing camera; calibration required
+Front vision,Ring J6 UART4 RX16/TX17,3.3 V signals; N6 VIN separately from regulated 5 V; do not power N6 from J6.1,Revision 1 firmware forwards packets; frontcam diagnostic. Autonomous fusion still future software
+Radio,Main J23 UART7 RX28/TX29,Pin 1 5 V adapter supply; pins 3/4 3.3 V serial,Pin 5 removed. Radio STATE connection retired. Actual pairing/radio setup required
+Compass/IMU,Main J15 or shared J34/J37 I2C,"3.3 V; LSM6DSO 0x6A/6B, LIS3MDL 0x1C/1E",All 9-axis hardware accessible. Compass fusion not yet implemented
+Field ranging,Main J37 I2C to optional TCA9548A 0x70 then VL53L1X modules,3.3 V logic; sensor load budget required,Mux handles duplicate 0x29 addresses. Add drivers/localization in software
+Scanning LiDAR,Ring J5 RX21 and PWM22,"5 V supply, verify model signal levels","LD19 decoder exists, physical/field calibration required"
+Optical flow,Ring J4 SPI CS10/MOTION18 or main J37 I2C,3.3 V only,I2C OTOS or compatible SPI breakout. Mounting/carpet qualification and driver still required
+Kicker,"Main J35 FIRE, PERMIT, CHARGE_ENABLE; J36 GPIO2 for external ready input",Logic only. Pins 3/4/5 are 3.3 V outputs; do not inject voltage,External power/driver board required. GP0 starts hardware one-shot. GP1 charger control. No firing command in supplied HEX
+Fan,"Main J38 1 GND,2 5V,3 tach,4 open collector PWM",5 V fan <=100 mA; fan PWM transistor driven by pin13; tach to pin36,"25 kHz, fan 40..100 in STOP. Full speed on reset or sensor overtemperature in software"
+Spare I/O,Main J36 pins 3..8 = MCP GP2..GP7,3.3 V logic only; use buffered drivers for actuators,"6 GPIO, shared 100 kHz I2C. Address 0x20"
+Thermal sensing,U10..U14,0x48..0x4C; 3.3 V; board temperature,Alert outputs share DRIVER_FAULT. Software reads and verifies thresholds 65/70 C
+External compute,"Standalone carrier USB host to main Teensy USB device; optional compatible UART/I2C interfaces",Own regulated supply and mount; isolate Teensy VIN/VUSB as instructed,No CM5 CSI/HDMI/USB/Ethernet carrier has been integrated into these two PCBs

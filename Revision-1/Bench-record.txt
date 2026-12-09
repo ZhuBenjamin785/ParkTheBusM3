@@ -1,0 +1,34 @@
+THEBUS R1 • FIRST-ARTICLE RECORD • NOT PERFORMED
+Robot ______ Operator ______ Date ______ Board serials ______ Firmware hashes ______
+Source type/absorption capability ______ Voltage/current limits ______ Ambient ______
+
+[ ] Unpowered polarity, bridges, all 30 capped vias, TVS stripes and can positive leads inspected.
+[ ] R5 180k, R6 27k, R12 2k, R13 1k, 35 V cans and correct packages confirmed.
+[ ] Five external 100 nF/50 V motor-terminal suppression capacitors and twisted A/B wiring fitted.
+[ ] Every positive load passes through #5386. Branch isolation and fuse/wire selection confirmed.
+[ ] Main 3.2 mm holes, ring low heads, module links, USB/SD access and strain relief fit.
+    Minimum floor gap ____ Controller gap ____ Full diameter ____ Height ____ Mass ____
+[ ] USB/VIN isolation and backfeed checks complete. Rails under load ____ V / ____ V.
+[ ] J33.2 reference ____ V. J18 ____ V gives J33.5 ____ V. ADC scaling agrees with meter.
+[ ] temps gives five plausible values ____ / ____ / ____ / ____ / ____ C.
+    Hot threshold/missing sensor/reset/bus fault inhibit motion. Test method ______
+[ ] Four-wire fan full speed on reset. fan 40..100 works. Tach observed ____ .
+[ ] Referee STOP, local STOP and master OFF independently inhibit enable.
+[ ] Green/white/save and reboot pass. Weak=0, bad_adc=0. Sweep covers all 64 sectors.
+[ ] Mirror view, masks, thresholds and goal selection calibrated. Frame age ____ ms.
+[ ] Optional front camera packets, absence, wrong sequence and stale cases verified.
+[ ] All five VM inputs powered. One motor connected at a time, wheels lifted.
+    Wake PWM-zero interval ____ ms. Enable/fault behavior recorded. Pulse duration ____ ms.
+    10 s cooldown, expiry, bench cancel, fault and current trip tested.
+    M1 current/temp/sign ____ M2 ____ M3 ____ M4 ____ M5 ____
+[ ] Absorbing-source braking test, each branch. Peaks ____ / ____ / ____ / ____ / ____ V.
+[ ] Repeated load test at specified ambient/duty. Max board temp ____ Bridge-case temp ____ .
+    Qualified current/duty ____ Lowest 5 V ____ Fuse coordination ____ .
+[ ] Kicker driver disconnected. J35 request, permit clear and pulse length checked ____ ms.
+    Permit transitions cannot cause an unintended future shot under intended control logic.
+    External driver/charger/discharge hardware is a separate acceptance item.
+[ ] Full robot gauge, intake <=15 mm intrusion, ball access, handles, marker and shields checked.
+[ ] If MATCH rebuild is proposed, complete independent lifted/floor tests before release.
+
+Result __________ Unresolved defects ______________________________________________
+Release scope __________ Reviewer __________ Date __________

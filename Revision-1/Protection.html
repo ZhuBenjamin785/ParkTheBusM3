@@ -1,0 +1,19 @@
+<!doctype html><meta charset="utf-8"><title>Revision 1 power wiring</title>
+<style>body{font:17px system-ui;max-width:1000px;margin:32px auto;color:#153747}svg{width:100%;height:auto}text{font:15px system-ui;fill:#153747}.box{fill:#e7f3f0;stroke:#235a56;stroke-width:2}.wire{fill:none;stroke:#a23a34;stroke-width:3}p{line-height:1.5}</style>
+<h1>Revision 1 power wiring</h1><p>Use the protected output for every branch. All motor power and signal ground returns share the battery return. No load positive may bypass #5386. Direct solder and insulate the module, then anchor all cables to the chassis.</p>
+<svg viewBox="0 0 1000 530" role="img" aria-label="Battery through master fuse and reverse protector, then separate referee and switched branches">
+<defs><marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="#a23a34"/></marker></defs>
+<path class="wire" d="M90 90H185 M275 90H365 M515 90H590V170H690 M590 90V280H690 M590 280V400H690" marker-end="url(#arrow)"/>
+<rect class="box" x="10" y="55" width="120" height="70"/><text x="20" y="85">3S battery +</text><text x="20" y="108">12.6 V max</text>
+<rect class="box" x="185" y="55" width="110" height="70"/><text x="195" y="85">15 A fuse</text><text x="195" y="108">at pack</text>
+<rect class="box" x="365" y="45" width="150" height="90"/><text x="375" y="76">Pololu #5386</text><text x="375" y="100">VIN → VOUT</text><text x="375" y="122">reverse flow OK</text>
+<rect class="box" x="690" y="140" width="295" height="65"/><text x="700" y="165">1 A fuse → referee VIN</text><text x="700" y="190">Unswitched after protection</text>
+<rect class="box" x="690" y="245" width="295" height="90"/><text x="700" y="270">Master pole 1 → switched bus</text><text x="700" y="297">5 fuses → J24–28</text><text x="700" y="321">3 A per wheel / 5 A roller</text>
+<rect class="box" x="690" y="365" width="295" height="90"/><text x="700" y="390">Same switched bus → 2 A fuse</text><text x="700" y="414">→ 5 V regulator → logic branches</text><text x="700" y="438">Switched bus → J18 sense only</text>
+<text x="15" y="490">Battery − = #5386 GND = power returns = logic GND. Keep returns paired with their positive leads.</text>
+<text x="15" y="516">Master pole 2 isolates referee OUT1 → J17. J20 remains the separate maintained RUN contact.</text>
+</svg>
+<p>The five local VM cans are 100 uF, 35 V Rubycon 35ZLJ100M6.3X11. Higher capacitor voltage rating does not increase the allowed pack voltage or qualify braking energy.</p>
+<p><b>D1–D5</b> are bottom-mounted SMBJ13A clamps. The stripe faces local VM, pad 1. Pad 2 is ground. A short pulse rating does not qualify continuous braking energy. Test with a source that absorbs regeneration and a scope at each VM pin. Do not reverse a live pack to test protection.</p>
+<p>The protected but unswitched referee branch remains live when the drive master is off. Remove the battery before soldering. Proposed fuse ratings require wire, inrush and coordination checks.</p>
+<p>Component references are <a href="https://www.pololu.com/product/5386">Pololu #5386</a> and <a href="https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e">Littelfuse SMBJ</a>.</p>

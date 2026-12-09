@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pio/
+*.kicad_prl
+*.lck
+*-backups/
+/TheBus-2027-Revision-*.zip
+/TheBus-2027-Revision-*.zip.sha256
+
+.history/

@@ -1,0 +1,5657 @@
+{
+ "name": "line-ring",
+ "parts": [
+  {
+   "ref": "J1",
+   "value": "MAIN UART 6",
+   "footprint": "Bus:Wire_line-ring_J1",
+   "pins": {
+    "1": [
+     "5V",
+     "5V"
+    ],
+    "2": [
+     "GND",
+     "GND"
+    ],
+    "3": [
+     "NC",
+     null
+    ],
+    "4": [
+     "NC",
+     null
+    ],
+    "5": [
+     "RING_TX",
+     "RING_TX"
+    ],
+    "6": [
+     "RING_RX",
+     "RING_RX"
+    ]
+   },
+   "types": {},
+   "uuid": "fa49a8d2-cf1d-5318-9f76-b6a3fd386cad",
+   "x": -42,
+   "y": 8,
+   "angle": 0,
+   "back": false
+  },
+  {
+   "ref": "J2",
+   "value": "T4.0 LEFT",
+   "footprint": "Bus:Wire_line-ring_J2",
+   "pins": {
+    "1": [
+     "GND",
+     "GND"
+    ],
+    "2": [
+     "0 RX1",
+     "RING_RX"
+    ],
+    "3": [
+     "1 TX1",
+     "RING_TX"
+    ],
+    "4": [
+     "2",
+     "CS_0"
+    ],
+    "5": [
+     "3",
+     "CS_1"
+    ],
+    "6": [
+     "4",
+     "CS_2"
+    ],
+    "7": [
+     "5",
+     "CS_3"
+    ],
+    "8": [
+     "6",
+     "CS_4"
+    ],
+    "9": [
+     "7",
+     "CS_5"
+    ],
+    "10": [
+     "8",
+     "CS_6"
+    ],
+    "11": [
+     "9",
+     "CS_7"
+    ],
+    "12": [
+     "10",
+     "FLOW_CS"
+    ],
+    "13": [
+     "11",
+     "MOSI"
+    ],
+    "14": [
+     "12",
+     "MISO"
+    ]
+   },
+   "types": {},
+   "uuid": "1b9af56d-e199-5712-9c4f-715155f87534",
+   "x": -22,
+   "y": -6.5,
+   "angle": 90,
+   "back": false
+  },
+  {
+   "ref": "J3",
+   "value": "T4.0 RIGHT",
+   "footprint": "Bus:Wire_line-ring_J3",
+   "pins": {
+    "1": [
+     "VIN",
+     "5V"
+    ],
+    "2": [
+     "GND",
+     "GND"
+    ],
+    "3": [
+     "3V3",
+     "RING_3V3"
+    ],
+    "4": [
+     "23",
+     null
+    ],
+    "5": [
+     "22",
+     "LIDAR_PWM"
+    ],
+    "6": [
+     "21 RX5",
+     "LIDAR_TX"
+    ],
+    "7": [
+     "20 TX5",
+     null
+    ],
+    "8": [
+     "19",
+     null
+    ],
+    "9": [
+     "18",
+     "FLOW_MOTION"
+    ],
+    "10": [
+     "17 TX4",
+     "AUX4_TX"
+    ],
+    "11": [
+     "16 RX4",
+     "AUX4_RX"
+    ],
+    "12": [
+     "15",
+     "STROBE_1"
+    ],
+    "13": [
+     "14",
+     "STROBE_0"
+    ],
+    "14": [
+     "13",
+     "SCK"
+    ]
+   },
+   "types": {},
+   "uuid": "d49bbeb9-3ea6-516e-92ac-9ce1802bb12e",
+   "x": -22,
+   "y": 8.74,
+   "angle": 90,
+   "back": false
+  },
+  {
+   "ref": "J4",
+   "value": "OPTICAL FLOW SPI",
+   "footprint": "Bus:Wire_line-ring_J4",
+   "pins": {
+    "1": [
+     "RING_3V3",
+     "RING_3V3"
+    ],
+    "2": [
+     "MISO",
+     "MISO"
+    ],
+    "3": [
+     "MOSI",
+     "MOSI"
+    ],
+    "4": [
+     "SCK",
+     "SCK"
+    ],
+    "5": [
+     "FLOW_CS",
+     "FLOW_CS"
+    ],
+    "6": [
+     "FLOW_MOTION",
+     "FLOW_MOTION"
+    ],
+    "7": [
+     "GND",
+     "GND"
+    ],
+    "8": [
+     "NC",
+     null
+    ]
+   },
+   "types": {},
+   "uuid": "35575f90-bdf9-5eee-a0f7-cc70f3ee856e",
+   "x": -39,
+   "y": -12,
+   "angle": 0,
+   "back": false
+  },
+  {
+   "ref": "J5",
+   "value": "LIDAR",
+   "footprint": "Bus:Wire_line-ring_J5",
+   "pins": {
+    "1": [
+     "5V",
+     "5V"
+    ],
+    "2": [
+     "GND",
+     "GND"
+    ],
+    "3": [
+     "LIDAR_PWM",
+     "LIDAR_PWM"
+    ],
+    "4": [
+     "LIDAR_TX",
+     "LIDAR_TX"
+    ]
+   },
+   "types": {},
+   "uuid": "777b38b6-fc9e-5c08-8e50-a74dac0cb4d2",
+   "x": 17,
+   "y": -36,
+   "angle": 0,
+   "back": false
+  },
+  {
+   "ref": "J6",
+   "value": "AUX UART4",
+   "footprint": "Bus:Wire_line-ring_J6",
+   "pins": {
+    "1": [
+     "5V",
+     "5V"
+    ],
+    "2": [
+     "GND",
+     "GND"
+    ],
+    "3": [
+     "AUX4_TX",
+     "AUX4_TX"
+    ],
+    "4": [
+     "AUX4_RX",
+     "AUX4_RX"
+    ]
+   },
+   "types": {},
+   "uuid": "bac52b12-8f0c-5882-bf9d-9726f5c75e18",
+   "x": 9,
+   "y": -44,
+   "angle": 0,
+   "back": false
+  },
+  {
+   "ref": "U1",
+   "value": "MCP3008-I/SL",
+   "footprint": "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm",
+   "pins": {
+    "1": [
+     "CH0",
+     "SENSE_0"
+    ],
+    "2": [
+     "CH1",
+     "SENSE_1"
+    ],
+    "3": [
+     "CH2",
+     "SENSE_2"
+    ],
+    "4": [
+     "CH3",
+     "SENSE_3"
+    ],
+    "5": [
+     "CH4",
+     "SENSE_4"
+    ],
+    "6": [
+     "CH5",
+     "SENSE_5"
+    ],
+    "7": [
+     "CH6",
+     "SENSE_6"
+    ],
+    "8": [
+     "CH7",
+     "SENSE_7"
+    ],
+    "9": [
+     "DGND",
+     "GND"
+    ],
+    "10": [
+     "CS",
+     "CS_0"
+    ],
+    "11": [
+     "DIN",
+     "MOSI"
+    ],
+    "12": [
+     "DOUT",
+     "MISO"
+    ],
+    "13": [
+     "CLK",
+     "SCK"
+    ],
+    "14": [
+     "AGND",
+     "GND"
+    ],
+    "15": [
+     "VREF",
+     "RING_3V3"
+    ],
+    "16": [
+     "VDD",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "482c4097-5f10-525a-983b-1e2786eeb94d",
+   "x": 39,
+   "y": 5,
+   "angle": 0,
+   "back": false
+  },
+  {
+   "ref": "C1",
+   "value": "100n 16V",
+   "footprint": "Capacitor_SMD:C_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "RING_3V3"
+    ],
+    "2": [
+     "2",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "b301372d-0e56-5896-98ae-c083910ce258",
+   "x": 45,
+   "y": 9,
+   "angle": 90,
+   "back": false
+  },
+  {
+   "ref": "R97",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "CS_0"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "53ec3a49-38c9-5364-a857-3d1b78fd226b",
+   "x": 43,
+   "y": -3,
+   "angle": 90,
+   "back": false
+  },
+  {
+   "ref": "U2",
+   "value": "MCP3008-I/SL",
+   "footprint": "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm",
+   "pins": {
+    "1": [
+     "CH0",
+     "SENSE_8"
+    ],
+    "2": [
+     "CH1",
+     "SENSE_9"
+    ],
+    "3": [
+     "CH2",
+     "SENSE_10"
+    ],
+    "4": [
+     "CH3",
+     "SENSE_11"
+    ],
+    "5": [
+     "CH4",
+     "SENSE_12"
+    ],
+    "6": [
+     "CH5",
+     "SENSE_13"
+    ],
+    "7": [
+     "CH6",
+     "SENSE_14"
+    ],
+    "8": [
+     "CH7",
+     "SENSE_15"
+    ],
+    "9": [
+     "DGND",
+     "GND"
+    ],
+    "10": [
+     "CS",
+     "CS_1"
+    ],
+    "11": [
+     "DIN",
+     "MOSI"
+    ],
+    "12": [
+     "DOUT",
+     "MISO"
+    ],
+    "13": [
+     "CLK",
+     "SCK"
+    ],
+    "14": [
+     "AGND",
+     "GND"
+    ],
+    "15": [
+     "VREF",
+     "RING_3V3"
+    ],
+    "16": [
+     "VDD",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "113ec9af-fa21-59da-a095-d8b7d16e8189",
+   "x": 34,
+   "y": -10,
+   "angle": 0,
+   "back": false
+  },
+  {
+   "ref": "C2",
+   "value": "100n 16V",
+   "footprint": "Capacitor_SMD:C_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "RING_3V3"
+    ],
+    "2": [
+     "2",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "73719b87-104a-57d1-bb47-3b1b8ae4d5de",
+   "x": 40,
+   "y": -6,
+   "angle": 90,
+   "back": false
+  },
+  {
+   "ref": "R98",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "CS_1"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "86c0ad14-a467-5525-9aa0-964ff9d7a8a4",
+   "x": 40,
+   "y": -14,
+   "angle": 90,
+   "back": false
+  },
+  {
+   "ref": "U3",
+   "value": "MCP3008-I/SL",
+   "footprint": "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm",
+   "pins": {
+    "1": [
+     "CH0",
+     "SENSE_16"
+    ],
+    "2": [
+     "CH1",
+     "SENSE_17"
+    ],
+    "3": [
+     "CH2",
+     "SENSE_18"
+    ],
+    "4": [
+     "CH3",
+     "SENSE_19"
+    ],
+    "5": [
+     "CH4",
+     "SENSE_20"
+    ],
+    "6": [
+     "CH5",
+     "SENSE_21"
+    ],
+    "7": [
+     "CH6",
+     "SENSE_22"
+    ],
+    "8": [
+     "CH7",
+     "SENSE_23"
+    ],
+    "9": [
+     "DGND",
+     "GND"
+    ],
+    "10": [
+     "CS",
+     "CS_2"
+    ],
+    "11": [
+     "DIN",
+     "MOSI"
+    ],
+    "12": [
+     "DOUT",
+     "MISO"
+    ],
+    "13": [
+     "CLK",
+     "SCK"
+    ],
+    "14": [
+     "AGND",
+     "GND"
+    ],
+    "15": [
+     "VREF",
+     "RING_3V3"
+    ],
+    "16": [
+     "VDD",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "af0f8f26-5f80-52ef-9622-68318a684c98",
+   "x": 30,
+   "y": -23,
+   "angle": 0,
+   "back": false
+  },
+  {
+   "ref": "C3",
+   "value": "100n 16V",
+   "footprint": "Capacitor_SMD:C_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "RING_3V3"
+    ],
+    "2": [
+     "2",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "0d5e7226-b60d-56ae-8eb6-4ccc278bb5ef",
+   "x": 36,
+   "y": -19,
+   "angle": 90,
+   "back": false
+  },
+  {
+   "ref": "R99",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "CS_2"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "eb3b5dee-148f-5c20-800f-3651e61b2b6d",
+   "x": 36,
+   "y": -27,
+   "angle": 90,
+   "back": false
+  },
+  {
+   "ref": "U4",
+   "value": "MCP3008-I/SL",
+   "footprint": "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm",
+   "pins": {
+    "1": [
+     "CH0",
+     "SENSE_24"
+    ],
+    "2": [
+     "CH1",
+     "SENSE_25"
+    ],
+    "3": [
+     "CH2",
+     "SENSE_26"
+    ],
+    "4": [
+     "CH3",
+     "SENSE_27"
+    ],
+    "5": [
+     "CH4",
+     "SENSE_28"
+    ],
+    "6": [
+     "CH5",
+     "SENSE_29"
+    ],
+    "7": [
+     "CH6",
+     "SENSE_30"
+    ],
+    "8": [
+     "CH7",
+     "SENSE_31"
+    ],
+    "9": [
+     "DGND",
+     "GND"
+    ],
+    "10": [
+     "CS",
+     "CS_3"
+    ],
+    "11": [
+     "DIN",
+     "MOSI"
+    ],
+    "12": [
+     "DOUT",
+     "MISO"
+    ],
+    "13": [
+     "CLK",
+     "SCK"
+    ],
+    "14": [
+     "AGND",
+     "GND"
+    ],
+    "15": [
+     "VREF",
+     "RING_3V3"
+    ],
+    "16": [
+     "VDD",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "3e94f146-d40e-5ff3-82bf-24f97b8bfa0c",
+   "x": 20,
+   "y": -24,
+   "angle": 0,
+   "back": false
+  },
+  {
+   "ref": "C4",
+   "value": "100n 16V",
+   "footprint": "Capacitor_SMD:C_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "RING_3V3"
+    ],
+    "2": [
+     "2",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "adb23dac-f90b-5607-9405-2d38cfe4c41b",
+   "x": 20,
+   "y": -16,
+   "angle": 90,
+   "back": false
+  },
+  {
+   "ref": "R100",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "CS_3"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "64bbaa6b-92b4-5e13-a610-f3576906d52f",
+   "x": 14,
+   "y": -29,
+   "angle": 90,
+   "back": false
+  },
+  {
+   "ref": "U5",
+   "value": "MCP3008-I/SL",
+   "footprint": "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm",
+   "pins": {
+    "1": [
+     "CH0",
+     "SENSE_32"
+    ],
+    "2": [
+     "CH1",
+     "SENSE_33"
+    ],
+    "3": [
+     "CH2",
+     "SENSE_34"
+    ],
+    "4": [
+     "CH3",
+     "SENSE_35"
+    ],
+    "5": [
+     "CH4",
+     "SENSE_36"
+    ],
+    "6": [
+     "CH5",
+     "SENSE_37"
+    ],
+    "7": [
+     "CH6",
+     "SENSE_38"
+    ],
+    "8": [
+     "CH7",
+     "SENSE_39"
+    ],
+    "9": [
+     "DGND",
+     "GND"
+    ],
+    "10": [
+     "CS",
+     "CS_4"
+    ],
+    "11": [
+     "DIN",
+     "MOSI"
+    ],
+    "12": [
+     "DOUT",
+     "MISO"
+    ],
+    "13": [
+     "CLK",
+     "SCK"
+    ],
+    "14": [
+     "AGND",
+     "GND"
+    ],
+    "15": [
+     "VREF",
+     "RING_3V3"
+    ],
+    "16": [
+     "VDD",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "167dbe76-970c-5133-aa05-67d3818df8a1",
+   "x": 1,
+   "y": -22,
+   "angle": 0,
+   "back": false
+  },
+  {
+   "ref": "C5",
+   "value": "100n 16V",
+   "footprint": "Capacitor_SMD:C_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "RING_3V3"
+    ],
+    "2": [
+     "2",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "b618050a-521f-5623-989d-8eb26601cc95",
+   "x": 7,
+   "y": -18,
+   "angle": 90,
+   "back": false
+  },
+  {
+   "ref": "R101",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "CS_4"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "bb33dfae-38b1-5ed4-82b8-6fc6f6d118b6",
+   "x": 7,
+   "y": -26,
+   "angle": 90,
+   "back": false
+  },
+  {
+   "ref": "U6",
+   "value": "MCP3008-I/SL",
+   "footprint": "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm",
+   "pins": {
+    "1": [
+     "CH0",
+     "SENSE_40"
+    ],
+    "2": [
+     "CH1",
+     "SENSE_41"
+    ],
+    "3": [
+     "CH2",
+     "SENSE_42"
+    ],
+    "4": [
+     "CH3",
+     "SENSE_43"
+    ],
+    "5": [
+     "CH4",
+     "SENSE_44"
+    ],
+    "6": [
+     "CH5",
+     "SENSE_45"
+    ],
+    "7": [
+     "CH6",
+     "SENSE_46"
+    ],
+    "8": [
+     "CH7",
+     "SENSE_47"
+    ],
+    "9": [
+     "DGND",
+     "GND"
+    ],
+    "10": [
+     "CS",
+     "CS_5"
+    ],
+    "11": [
+     "DIN",
+     "MOSI"
+    ],
+    "12": [
+     "DOUT",
+     "MISO"
+    ],
+    "13": [
+     "CLK",
+     "SCK"
+    ],
+    "14": [
+     "AGND",
+     "GND"
+    ],
+    "15": [
+     "VREF",
+     "RING_3V3"
+    ],
+    "16": [
+     "VDD",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "d89f9d55-c9eb-5b38-afef-027ba438b40b",
+   "x": -12,
+   "y": -23,
+   "angle": 0,
+   "back": false
+  },
+  {
+   "ref": "C6",
+   "value": "100n 16V",
+   "footprint": "Capacitor_SMD:C_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "RING_3V3"
+    ],
+    "2": [
+     "2",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "bb799e6f-07ab-525c-9de5-91f15262b512",
+   "x": -6,
+   "y": -19,
+   "angle": 90,
+   "back": false
+  },
+  {
+   "ref": "R102",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "CS_5"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "3940de59-70fe-5290-955b-ad8d45c338f6",
+   "x": -6,
+   "y": -27,
+   "angle": 90,
+   "back": false
+  },
+  {
+   "ref": "U7",
+   "value": "MCP3008-I/SL",
+   "footprint": "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm",
+   "pins": {
+    "1": [
+     "CH0",
+     "SENSE_48"
+    ],
+    "2": [
+     "CH1",
+     "SENSE_49"
+    ],
+    "3": [
+     "CH2",
+     "SENSE_50"
+    ],
+    "4": [
+     "CH3",
+     "SENSE_51"
+    ],
+    "5": [
+     "CH4",
+     "SENSE_52"
+    ],
+    "6": [
+     "CH5",
+     "SENSE_53"
+    ],
+    "7": [
+     "CH6",
+     "SENSE_54"
+    ],
+    "8": [
+     "CH7",
+     "SENSE_55"
+    ],
+    "9": [
+     "DGND",
+     "GND"
+    ],
+    "10": [
+     "CS",
+     "CS_6"
+    ],
+    "11": [
+     "DIN",
+     "MOSI"
+    ],
+    "12": [
+     "DOUT",
+     "MISO"
+    ],
+    "13": [
+     "CLK",
+     "SCK"
+    ],
+    "14": [
+     "AGND",
+     "GND"
+    ],
+    "15": [
+     "VREF",
+     "RING_3V3"
+    ],
+    "16": [
+     "VDD",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "6207e21a-8060-570d-a9fa-9910e330219e",
+   "x": -32,
+   "y": -3,
+   "angle": 0,
+   "back": false
+  },
+  {
+   "ref": "C7",
+   "value": "100n 16V",
+   "footprint": "Capacitor_SMD:C_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "RING_3V3"
+    ],
+    "2": [
+     "2",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "7d9ba0a2-5b42-58ee-8fc8-7558e34c9f89",
+   "x": -26,
+   "y": 0,
+   "angle": 90,
+   "back": false
+  },
+  {
+   "ref": "R103",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "CS_6"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "16da51ba-1a73-5287-81de-ffbfeb825d30",
+   "x": -26,
+   "y": -6,
+   "angle": 90,
+   "back": false
+  },
+  {
+   "ref": "U8",
+   "value": "MCP3008-I/SL",
+   "footprint": "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm",
+   "pins": {
+    "1": [
+     "CH0",
+     "SENSE_56"
+    ],
+    "2": [
+     "CH1",
+     "SENSE_57"
+    ],
+    "3": [
+     "CH2",
+     "SENSE_58"
+    ],
+    "4": [
+     "CH3",
+     "SENSE_59"
+    ],
+    "5": [
+     "CH4",
+     "SENSE_60"
+    ],
+    "6": [
+     "CH5",
+     "SENSE_61"
+    ],
+    "7": [
+     "CH6",
+     "SENSE_62"
+    ],
+    "8": [
+     "CH7",
+     "SENSE_63"
+    ],
+    "9": [
+     "DGND",
+     "GND"
+    ],
+    "10": [
+     "CS",
+     "CS_7"
+    ],
+    "11": [
+     "DIN",
+     "MOSI"
+    ],
+    "12": [
+     "DOUT",
+     "MISO"
+    ],
+    "13": [
+     "CLK",
+     "SCK"
+    ],
+    "14": [
+     "AGND",
+     "GND"
+    ],
+    "15": [
+     "VREF",
+     "RING_3V3"
+    ],
+    "16": [
+     "VDD",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "d7a01014-37d1-5727-ab73-60fc11a59ad1",
+   "x": -43,
+   "y": -3,
+   "angle": 0,
+   "back": false
+  },
+  {
+   "ref": "C8",
+   "value": "100n 16V",
+   "footprint": "Capacitor_SMD:C_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "RING_3V3"
+    ],
+    "2": [
+     "2",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "0a689a5c-0dd1-586d-a2d8-ac0cd90a5a48",
+   "x": -47,
+   "y": 5,
+   "angle": 90,
+   "back": false
+  },
+  {
+   "ref": "R104",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "CS_7"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "27b47288-2ccf-5048-bc33-2c4d874c2e72",
+   "x": -44,
+   "y": -11,
+   "angle": 90,
+   "back": false
+  },
+  {
+   "ref": "Q1",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "LED_0"
+    ],
+    "2": [
+     "K",
+     "PAIR_0"
+    ],
+    "3": [
+     "C",
+     "SENSE_0"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "fe8d97df-7025-584c-aeed-1d7e8345075b",
+   "x": 54.93375009128448,
+   "y": 2.6987220880079907,
+   "angle": 87,
+   "back": true
+  },
+  {
+   "ref": "R1",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_0"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "51f1e80c-e796-559a-b7e0-55c1b7551a52",
+   "x": 53.93495463507931,
+   "y": 2.649654413680573,
+   "angle": 3,
+   "back": false
+  },
+  {
+   "ref": "R65",
+   "value": "220R 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "5V"
+    ],
+    "2": [
+     "2",
+     "LED_0"
+    ]
+   },
+   "types": {},
+   "uuid": "695b5376-33ee-5f80-b57f-4ec088e5dc36",
+   "x": 55.80251621052199,
+   "y": 5.394597721279116,
+   "angle": 3,
+   "back": false
+  },
+  {
+   "ref": "Q2",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "PAIR_0"
+    ],
+    "2": [
+     "K",
+     "IR_RETURN_0"
+    ],
+    "3": [
+     "C",
+     "SENSE_1"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "38235017-ccae-5896-984b-baccbee87c82",
+   "x": 54.40470804806296,
+   "y": 8.070176095044896,
+   "angle": 82,
+   "back": true
+  },
+  {
+   "ref": "R2",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_1"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "b52fd738-5958-52cd-aa47-f4bf57b61df6",
+   "x": 53.41553153809817,
+   "y": 7.9234456205895345,
+   "angle": 8,
+   "back": false
+  },
+  {
+   "ref": "Q3",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "LED_1"
+    ],
+    "2": [
+     "K",
+     "PAIR_1"
+    ],
+    "3": [
+     "C",
+     "SENSE_2"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "623856ea-74fb-5e5a-8005-3673f7e6cbbc",
+   "x": 53.35171892569992,
+   "y": 13.363909894679512,
+   "angle": 76,
+   "back": true
+  },
+  {
+   "ref": "R3",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_2"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "8b5022a9-5667-5948-822e-db44a8803d84",
+   "x": 52.38168767250537,
+   "y": 13.12092971477625,
+   "angle": 14,
+   "back": false
+  },
+  {
+   "ref": "R66",
+   "value": "220R 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "5V"
+    ],
+    "2": [
+     "2",
+     "LED_1"
+    ]
+   },
+   "types": {},
+   "uuid": "0a14f8ba-6f4a-54e0-b97a-d2747ae280fd",
+   "x": 53.677852702150815,
+   "y": 16.17747289554832,
+   "angle": 14,
+   "back": false
+  },
+  {
+   "ref": "Q4",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "PAIR_1"
+    ],
+    "2": [
+     "K",
+     "IR_RETURN_0"
+    ],
+    "3": [
+     "C",
+     "SENSE_3"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "0ec19a2c-085b-58fb-b72d-8527a044e142",
+   "x": 51.784923585066146,
+   "y": 18.528941936572103,
+   "angle": 70,
+   "back": true
+  },
+  {
+   "ref": "R4",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_3"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "e0852f4d-0514-50e1-9ffa-5384fe2a4406",
+   "x": 50.84337951988312,
+   "y": 18.19205208317988,
+   "angle": 20,
+   "back": false
+  },
+  {
+   "ref": "Q5",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "LED_2"
+    ],
+    "2": [
+     "K",
+     "PAIR_2"
+    ],
+    "3": [
+     "C",
+     "SENSE_4"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "4a778954-7881-506b-b0e0-7bd18893b34f",
+   "x": 49.719411121789385,
+   "y": 23.515530138665515,
+   "angle": 65,
+   "back": true
+  },
+  {
+   "ref": "R5",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_4"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "af39bd4c-c31e-5e0c-90f4-895ad748e76a",
+   "x": 48.81542182866594,
+   "y": 23.087975045235233,
+   "angle": 25,
+   "back": false
+  },
+  {
+   "ref": "R67",
+   "value": "220R 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "5V"
+    ],
+    "2": [
+     "2",
+     "LED_2"
+    ]
+   },
+   "types": {},
+   "uuid": "475e2238-f13b-51a8-86fa-7c5a4eb63adb",
+   "x": 49.49037941732258,
+   "y": 26.338656858872923,
+   "angle": 25,
+   "back": false
+  },
+  {
+   "ref": "Q6",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "PAIR_2"
+    ],
+    "2": [
+     "K",
+     "IR_RETURN_0"
+    ],
+    "3": [
+     "C",
+     "SENSE_5"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "25d7c865-2849-5e14-aceb-39ac76970425",
+   "x": 47.17507355001496,
+   "y": 28.275650930627197,
+   "angle": 59,
+   "back": true
+  },
+  {
+   "ref": "R6",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_5"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "6006d8e6-dd1f-5f3e-ad08-a49dfa264de3",
+   "x": 46.317344940014685,
+   "y": 27.761548186433977,
+   "angle": 31,
+   "back": false
+  },
+  {
+   "ref": "Q7",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "LED_3"
+    ],
+    "2": [
+     "K",
+     "PAIR_3"
+    ],
+    "3": [
+     "C",
+     "SENSE_6"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "c4c6ab19-c01a-5d57-9a62-77bf03523892",
+   "x": 44.17641423143547,
+   "y": 32.76346174708384,
+   "angle": 53,
+   "back": true
+  },
+  {
+   "ref": "R7",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_6"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "cc02d977-e272-51ac-8c69-52a0b150984e",
+   "x": 43.37320669995483,
+   "y": 32.1677624425914,
+   "angle": 37,
+   "back": false
+  },
+  {
+   "ref": "R68",
+   "value": "220R 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "5V"
+    ],
+    "2": [
+     "2",
+     "LED_3"
+    ]
+   },
+   "types": {},
+   "uuid": "b5249504-3834-581d-bc6a-818620a0adea",
+   "x": 43.40101860601117,
+   "y": 35.487661009999975,
+   "angle": 37,
+   "back": false
+  },
+  {
+   "ref": "Q8",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "PAIR_3"
+    ],
+    "2": [
+     "K",
+     "IR_RETURN_0"
+    ],
+    "3": [
+     "C",
+     "SENSE_7"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "3d045644-4373-56f0-a50d-9de1dde22918",
+   "x": 40.75231189452275,
+   "y": 36.93574251658602,
+   "angle": 48,
+   "back": true
+  },
+  {
+   "ref": "R8",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_7"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "deed082d-f09c-5709-98de-cb8d4488d001",
+   "x": 40.011360769167794,
+   "y": 36.264183561738996,
+   "angle": 42,
+   "back": false
+  },
+  {
+   "ref": "Q9",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "LED_4"
+    ],
+    "2": [
+     "K",
+     "PAIR_4"
+    ],
+    "3": [
+     "C",
+     "SENSE_8"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "2e94bcfe-bdf6-59cd-aa80-fe9248f94c26",
+   "x": 36.93574251658601,
+   "y": 40.75231189452275,
+   "angle": 42,
+   "back": true
+  },
+  {
+   "ref": "R9",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_8"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "6f86374e-b0a7-50dd-adc5-d83cdc541dec",
+   "x": 36.26418356173899,
+   "y": 40.011360769167794,
+   "angle": 48,
+   "back": false
+  },
+  {
+   "ref": "R69",
+   "value": "220R 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "5V"
+    ],
+    "2": [
+     "2",
+     "LED_4"
+    ]
+   },
+   "types": {},
+   "uuid": "5fd1444f-95f1-5487-80b6-5c12cfcfb930",
+   "x": 35.64378098924239,
+   "y": 43.27289425022231,
+   "angle": 48,
+   "back": false
+  },
+  {
+   "ref": "Q10",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "PAIR_4"
+    ],
+    "2": [
+     "K",
+     "IR_RETURN_0"
+    ],
+    "3": [
+     "C",
+     "SENSE_9"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "a45c5cb1-dc41-5d9f-bfd5-ccb1e46a8994",
+   "x": 32.76346174708384,
+   "y": 44.17641423143547,
+   "angle": 37,
+   "back": true
+  },
+  {
+   "ref": "R10",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_9"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "1fb37487-3706-505c-8e26-aa17e8378710",
+   "x": 32.1677624425914,
+   "y": 43.37320669995483,
+   "angle": 53,
+   "back": false
+  },
+  {
+   "ref": "Q11",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "LED_5"
+    ],
+    "2": [
+     "K",
+     "PAIR_5"
+    ],
+    "3": [
+     "C",
+     "SENSE_10"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "da754cde-7383-5a60-8322-f69b79cf0c75",
+   "x": 28.27565093062719,
+   "y": 47.175073550014964,
+   "angle": 31,
+   "back": true
+  },
+  {
+   "ref": "R11",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_10"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "9e4e2cb9-527b-5d38-84ef-36e21492dfd2",
+   "x": 27.76154818643397,
+   "y": 46.31734494001469,
+   "angle": 59,
+   "back": false
+  },
+  {
+   "ref": "R70",
+   "value": "220R 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "5V"
+    ],
+    "2": [
+     "2",
+     "LED_5"
+    ]
+   },
+   "types": {},
+   "uuid": "7f1f378b-920d-5450-a001-027555c9969a",
+   "x": 26.516772858319694,
+   "y": 49.39517443212728,
+   "angle": 59,
+   "back": false
+  },
+  {
+   "ref": "Q12",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "PAIR_5"
+    ],
+    "2": [
+     "K",
+     "IR_RETURN_0"
+    ],
+    "3": [
+     "C",
+     "SENSE_11"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "a240faca-2ba6-5958-855f-b3bb7a934533",
+   "x": 23.51553013866552,
+   "y": 49.719411121789385,
+   "angle": 25,
+   "back": true
+  },
+  {
+   "ref": "R12",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_11"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "bf3d4eb6-d48b-54d7-88ab-95827e5460af",
+   "x": 23.08797504523524,
+   "y": 48.81542182866594,
+   "angle": 65,
+   "back": false
+  },
+  {
+   "ref": "Q13",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "LED_6"
+    ],
+    "2": [
+     "K",
+     "PAIR_6"
+    ],
+    "3": [
+     "C",
+     "SENSE_12"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "9baa6580-ecbe-53a6-987c-55de26a5c350",
+   "x": 18.528941936572103,
+   "y": 51.784923585066146,
+   "angle": 20,
+   "back": true
+  },
+  {
+   "ref": "R13",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_12"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "5c2822a6-2743-5b1c-ab8c-296b6fe3d047",
+   "x": 18.19205208317988,
+   "y": 50.84337951988312,
+   "angle": 70,
+   "back": false
+  },
+  {
+   "ref": "R71",
+   "value": "220R 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "5V"
+    ],
+    "2": [
+     "2",
+     "LED_6"
+    ]
+   },
+   "types": {},
+   "uuid": "726cac38-f533-5b2a-9767-111a178c8118",
+   "x": 16.370740017229316,
+   "y": 53.61922576173855,
+   "angle": 70,
+   "back": false
+  },
+  {
+   "ref": "Q14",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "PAIR_6"
+    ],
+    "2": [
+     "K",
+     "IR_RETURN_0"
+    ],
+    "3": [
+     "C",
+     "SENSE_13"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "62460f2f-40f9-5c99-ab63-6ec896ee8dd0",
+   "x": 13.36390989467952,
+   "y": 53.35171892569992,
+   "angle": 14,
+   "back": true
+  },
+  {
+   "ref": "R14",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_13"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "4d4ea7e2-267f-5347-9de7-9fc767ff30a4",
+   "x": 13.120929714776254,
+   "y": 52.38168767250537,
+   "angle": 76,
+   "back": false
+  },
+  {
+   "ref": "Q15",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "LED_7"
+    ],
+    "2": [
+     "K",
+     "PAIR_7"
+    ],
+    "3": [
+     "C",
+     "SENSE_14"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "1aa57a0b-c275-55f9-9eeb-26270280ed20",
+   "x": 8.070176095044896,
+   "y": 54.40470804806296,
+   "angle": 8,
+   "back": true
+  },
+  {
+   "ref": "R15",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_14"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "3dfa1da1-513c-5b8e-aaae-8ad4abc672aa",
+   "x": 7.9234456205895345,
+   "y": 53.41553153809817,
+   "angle": 82,
+   "back": false
+  },
+  {
+   "ref": "R72",
+   "value": "220R 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "5V"
+    ],
+    "2": [
+     "2",
+     "LED_7"
+    ]
+   },
+   "types": {},
+   "uuid": "7675311c-5233-52b9-b6e5-5bf8803ffaa0",
+   "x": 5.595588818093589,
+   "y": 55.782720315334444,
+   "angle": 82,
+   "back": false
+  },
+  {
+   "ref": "Q16",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "PAIR_7"
+    ],
+    "2": [
+     "K",
+     "IR_RETURN_0"
+    ],
+    "3": [
+     "C",
+     "SENSE_15"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "d1923b81-45d0-523f-bd70-95c6fb4618b0",
+   "x": 2.698722088007997,
+   "y": 54.93375009128448,
+   "angle": 3,
+   "back": true
+  },
+  {
+   "ref": "R16",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_15"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "aa859abd-8ed6-50e2-8c0d-83a91b0c2d68",
+   "x": 2.6496544136805786,
+   "y": 53.93495463507931,
+   "angle": 87,
+   "back": false
+  },
+  {
+   "ref": "Q17",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "LED_8"
+    ],
+    "2": [
+     "K",
+     "PAIR_8"
+    ],
+    "3": [
+     "C",
+     "SENSE_16"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "4c9fd48d-494e-57ae-878a-dee93bdae9d1",
+   "x": -2.6987220880079903,
+   "y": 54.93375009128448,
+   "angle": -3,
+   "back": true
+  },
+  {
+   "ref": "R17",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_16"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "1b06c4ff-1efc-56c8-8469-ad0023acaea3",
+   "x": -2.6496544136805724,
+   "y": 53.93495463507931,
+   "angle": 93,
+   "back": false
+  },
+  {
+   "ref": "R73",
+   "value": "220R 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "5V"
+    ],
+    "2": [
+     "2",
+     "LED_8"
+    ]
+   },
+   "types": {},
+   "uuid": "768e185e-83b8-5c40-87b1-480220feb579",
+   "x": -5.394597721279116,
+   "y": 55.80251621052199,
+   "angle": 93,
+   "back": false
+  },
+  {
+   "ref": "Q18",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "PAIR_8"
+    ],
+    "2": [
+     "K",
+     "IR_RETURN_0"
+    ],
+    "3": [
+     "C",
+     "SENSE_17"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "6cee7c2a-fbc3-5f6c-bd97-458094f2c2b7",
+   "x": -8.07017609504489,
+   "y": 54.40470804806296,
+   "angle": -8,
+   "back": true
+  },
+  {
+   "ref": "R18",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_17"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "895da6e6-2ee9-525e-b761-7696795b06ef",
+   "x": -7.923445620589528,
+   "y": 53.41553153809817,
+   "angle": 98,
+   "back": false
+  },
+  {
+   "ref": "Q19",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "LED_9"
+    ],
+    "2": [
+     "K",
+     "PAIR_9"
+    ],
+    "3": [
+     "C",
+     "SENSE_18"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "6900aa61-9375-58a5-91eb-edef8c64ed3e",
+   "x": -13.363909894679512,
+   "y": 53.35171892569992,
+   "angle": -14,
+   "back": true
+  },
+  {
+   "ref": "R19",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_18"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "6570a7b3-6035-5f5b-9250-861f60c43c2f",
+   "x": -13.12092971477625,
+   "y": 52.38168767250537,
+   "angle": 104,
+   "back": false
+  },
+  {
+   "ref": "R74",
+   "value": "220R 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "5V"
+    ],
+    "2": [
+     "2",
+     "LED_9"
+    ]
+   },
+   "types": {},
+   "uuid": "5be4532f-5870-508e-8e84-7edb9d7ed97e",
+   "x": -16.17747289554832,
+   "y": 53.677852702150815,
+   "angle": 104,
+   "back": false
+  },
+  {
+   "ref": "Q20",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "PAIR_9"
+    ],
+    "2": [
+     "K",
+     "IR_RETURN_0"
+    ],
+    "3": [
+     "C",
+     "SENSE_19"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "c3654609-7549-5c51-ac05-10dfdf09dbfe",
+   "x": -18.528941936572096,
+   "y": 51.784923585066146,
+   "angle": -20,
+   "back": true
+  },
+  {
+   "ref": "R20",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_19"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "8637d116-cf25-5003-b8ae-c8b677116330",
+   "x": -18.192052083179878,
+   "y": 50.84337951988312,
+   "angle": 110,
+   "back": false
+  },
+  {
+   "ref": "Q21",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "LED_10"
+    ],
+    "2": [
+     "K",
+     "PAIR_10"
+    ],
+    "3": [
+     "C",
+     "SENSE_20"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "8cd42ad6-741d-5311-b645-3f65a5908037",
+   "x": -23.515530138665504,
+   "y": 49.71941112178939,
+   "angle": -25,
+   "back": true
+  },
+  {
+   "ref": "R21",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_20"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "bac0f762-4c2c-56e6-abc3-fd3fb63359b2",
+   "x": -23.087975045235222,
+   "y": 48.81542182866595,
+   "angle": 115,
+   "back": false
+  },
+  {
+   "ref": "R75",
+   "value": "220R 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "5V"
+    ],
+    "2": [
+     "2",
+     "LED_10"
+    ]
+   },
+   "types": {},
+   "uuid": "f17a9c90-9f6b-5a07-8b3d-83ce5941c298",
+   "x": -26.33865685887291,
+   "y": 49.490379417322586,
+   "angle": 115,
+   "back": false
+  },
+  {
+   "ref": "Q22",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "PAIR_10"
+    ],
+    "2": [
+     "K",
+     "IR_RETURN_0"
+    ],
+    "3": [
+     "C",
+     "SENSE_21"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "2231739a-7180-538b-aaa6-015d184292c5",
+   "x": -28.27565093062719,
+   "y": 47.175073550014964,
+   "angle": -31,
+   "back": true
+  },
+  {
+   "ref": "R22",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_21"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "a9987387-806c-52d6-beaa-64460d698479",
+   "x": -27.76154818643397,
+   "y": 46.31734494001469,
+   "angle": 121,
+   "back": false
+  },
+  {
+   "ref": "Q23",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "LED_11"
+    ],
+    "2": [
+     "K",
+     "PAIR_11"
+    ],
+    "3": [
+     "C",
+     "SENSE_22"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "b93e14e7-515d-5fbd-bee9-6a7c3437919e",
+   "x": -32.76346174708384,
+   "y": 44.17641423143547,
+   "angle": -37,
+   "back": true
+  },
+  {
+   "ref": "R23",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_22"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "36b5285f-8fe1-5af7-bb6b-7cdd2bacd790",
+   "x": -32.1677624425914,
+   "y": 43.37320669995483,
+   "angle": 127,
+   "back": false
+  },
+  {
+   "ref": "R76",
+   "value": "220R 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "5V"
+    ],
+    "2": [
+     "2",
+     "LED_11"
+    ]
+   },
+   "types": {},
+   "uuid": "83d681d7-effe-598c-a072-b81c2d0cfbd4",
+   "x": -35.487661009999975,
+   "y": 43.40101860601117,
+   "angle": 127,
+   "back": false
+  },
+  {
+   "ref": "Q24",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "PAIR_11"
+    ],
+    "2": [
+     "K",
+     "IR_RETURN_0"
+    ],
+    "3": [
+     "C",
+     "SENSE_23"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "7b9d2d3e-0400-51d7-885d-7e51cae65339",
+   "x": -36.93574251658602,
+   "y": 40.75231189452275,
+   "angle": -42,
+   "back": true
+  },
+  {
+   "ref": "R24",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_23"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "59286bb8-ded2-57d0-9d48-667b86b886ab",
+   "x": -36.264183561738996,
+   "y": 40.011360769167794,
+   "angle": 132,
+   "back": false
+  },
+  {
+   "ref": "Q25",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "LED_12"
+    ],
+    "2": [
+     "K",
+     "PAIR_12"
+    ],
+    "3": [
+     "C",
+     "SENSE_24"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "cdbd3f39-22fb-55a9-b6ed-dde9ce4c3d66",
+   "x": -40.75231189452274,
+   "y": 36.93574251658602,
+   "angle": -48,
+   "back": true
+  },
+  {
+   "ref": "R25",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_24"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "68b823a6-1f94-53a4-9aab-cbe47dbab2d4",
+   "x": -40.01136076916778,
+   "y": 36.264183561739,
+   "angle": 138,
+   "back": false
+  },
+  {
+   "ref": "R77",
+   "value": "220R 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "5V"
+    ],
+    "2": [
+     "2",
+     "LED_12"
+    ]
+   },
+   "types": {},
+   "uuid": "c49f4268-cfbe-5d99-9894-d7f94e773803",
+   "x": -43.27289425022229,
+   "y": 35.6437809892424,
+   "angle": 138,
+   "back": false
+  },
+  {
+   "ref": "Q26",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "PAIR_12"
+    ],
+    "2": [
+     "K",
+     "IR_RETURN_0"
+    ],
+    "3": [
+     "C",
+     "SENSE_25"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "38b09511-7d88-56a6-af5a-1056aab65a22",
+   "x": -44.176414231435466,
+   "y": 32.76346174708384,
+   "angle": -53,
+   "back": true
+  },
+  {
+   "ref": "R26",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_25"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "a3fb644d-cdb2-500b-b779-2de0b98b5d64",
+   "x": -43.37320669995482,
+   "y": 32.16776244259141,
+   "angle": 143,
+   "back": false
+  },
+  {
+   "ref": "Q27",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "LED_13"
+    ],
+    "2": [
+     "K",
+     "PAIR_13"
+    ],
+    "3": [
+     "C",
+     "SENSE_26"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "906380c0-8315-5ada-b588-6932061a4c5d",
+   "x": -47.17507355001496,
+   "y": 28.275650930627197,
+   "angle": -59,
+   "back": true
+  },
+  {
+   "ref": "R27",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_26"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "b68db366-c37a-597a-bea5-9c63ac3cda9e",
+   "x": -46.317344940014685,
+   "y": 27.761548186433977,
+   "angle": 149,
+   "back": false
+  },
+  {
+   "ref": "R78",
+   "value": "220R 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "5V"
+    ],
+    "2": [
+     "2",
+     "LED_13"
+    ]
+   },
+   "types": {},
+   "uuid": "e5709e75-ef0d-50c3-b64d-ce71226aa6ca",
+   "x": -49.39517443212727,
+   "y": 26.516772858319698,
+   "angle": 149,
+   "back": false
+  },
+  {
+   "ref": "Q28",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "PAIR_13"
+    ],
+    "2": [
+     "K",
+     "IR_RETURN_0"
+    ],
+    "3": [
+     "C",
+     "SENSE_27"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "bf29f1f2-2755-5e7e-ae57-5e4339b4b70b",
+   "x": -49.719411121789385,
+   "y": 23.51553013866551,
+   "angle": -65,
+   "back": true
+  },
+  {
+   "ref": "R28",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_27"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "122a10fc-9df5-5e5d-ba2b-818b5b27b93c",
+   "x": -48.81542182866594,
+   "y": 23.08797504523523,
+   "angle": 155,
+   "back": false
+  },
+  {
+   "ref": "Q29",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "LED_14"
+    ],
+    "2": [
+     "K",
+     "PAIR_14"
+    ],
+    "3": [
+     "C",
+     "SENSE_28"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "1ad13e02-faa2-5718-9285-0183c8264643",
+   "x": -51.784923585066146,
+   "y": 18.528941936572092,
+   "angle": -70,
+   "back": true
+  },
+  {
+   "ref": "R29",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_28"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "a7884c8e-483e-58f4-9a1f-a0e3f9fb2afa",
+   "x": -50.84337951988312,
+   "y": 18.192052083179874,
+   "angle": 160,
+   "back": false
+  },
+  {
+   "ref": "R79",
+   "value": "220R 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "5V"
+    ],
+    "2": [
+     "2",
+     "LED_14"
+    ]
+   },
+   "types": {},
+   "uuid": "e04299a4-59d5-57a9-a58b-74d10ee8d090",
+   "x": -53.61922576173855,
+   "y": 16.37074001722931,
+   "angle": 160,
+   "back": false
+  },
+  {
+   "ref": "Q30",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "PAIR_14"
+    ],
+    "2": [
+     "K",
+     "IR_RETURN_0"
+    ],
+    "3": [
+     "C",
+     "SENSE_29"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "7b3cba64-3ad2-501c-b0f2-3ff10f2709c3",
+   "x": -53.35171892569992,
+   "y": 13.363909894679523,
+   "angle": -76,
+   "back": true
+  },
+  {
+   "ref": "R30",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_29"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "7ed2bdbf-e651-5695-9089-cf012a167f18",
+   "x": -52.38168767250537,
+   "y": 13.12092971477626,
+   "angle": 166,
+   "back": false
+  },
+  {
+   "ref": "Q31",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "LED_15"
+    ],
+    "2": [
+     "K",
+     "PAIR_15"
+    ],
+    "3": [
+     "C",
+     "SENSE_30"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "a98c0629-935a-53cc-b7de-a3ce33a8a3be",
+   "x": -54.40470804806296,
+   "y": 8.0701760950449,
+   "angle": -82,
+   "back": true
+  },
+  {
+   "ref": "R31",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_30"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "abab5301-5e41-5562-bae2-590b10666452",
+   "x": -53.41553153809817,
+   "y": 7.923445620589537,
+   "angle": 172,
+   "back": false
+  },
+  {
+   "ref": "R80",
+   "value": "220R 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "5V"
+    ],
+    "2": [
+     "2",
+     "LED_15"
+    ]
+   },
+   "types": {},
+   "uuid": "73ef37c4-9324-514d-89b4-63272645a764",
+   "x": -55.782720315334444,
+   "y": 5.59558881809359,
+   "angle": 172,
+   "back": false
+  },
+  {
+   "ref": "Q32",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "PAIR_15"
+    ],
+    "2": [
+     "K",
+     "IR_RETURN_0"
+    ],
+    "3": [
+     "C",
+     "SENSE_31"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "f169144a-21d1-5df9-afe0-059295b03ce2",
+   "x": -54.93375009128448,
+   "y": 2.698722088007988,
+   "angle": -87,
+   "back": true
+  },
+  {
+   "ref": "R32",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_31"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "99d67c25-1fe6-5cad-9663-24a2122ace17",
+   "x": -53.93495463507931,
+   "y": 2.64965441368057,
+   "angle": 177,
+   "back": false
+  },
+  {
+   "ref": "Q33",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "LED_16"
+    ],
+    "2": [
+     "K",
+     "PAIR_16"
+    ],
+    "3": [
+     "C",
+     "SENSE_32"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "f09a79b9-9ac3-5258-9574-13ec8486ee85",
+   "x": -54.93375009128448,
+   "y": -2.698722088007999,
+   "angle": -93,
+   "back": true
+  },
+  {
+   "ref": "R33",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_32"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "d48b2fc9-654d-5bfb-8200-a89b9a6f6cc0",
+   "x": -53.93495463507931,
+   "y": -2.649654413680581,
+   "angle": 183,
+   "back": false
+  },
+  {
+   "ref": "R81",
+   "value": "220R 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "5V"
+    ],
+    "2": [
+     "2",
+     "LED_16"
+    ]
+   },
+   "types": {},
+   "uuid": "2c961687-3276-5033-b0ed-84c74c763e32",
+   "x": -55.80251621052199,
+   "y": -5.3945977212791245,
+   "angle": 183,
+   "back": false
+  },
+  {
+   "ref": "Q34",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "PAIR_16"
+    ],
+    "2": [
+     "K",
+     "IR_RETURN_1"
+    ],
+    "3": [
+     "C",
+     "SENSE_33"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "0b03ed04-6982-55be-a324-25282402b6e1",
+   "x": -54.40470804806296,
+   "y": -8.070176095044888,
+   "angle": -98,
+   "back": true
+  },
+  {
+   "ref": "R34",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_33"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "016f72ec-0a27-569c-8b2b-448c7fa9eeea",
+   "x": -53.41553153809817,
+   "y": -7.923445620589526,
+   "angle": 188,
+   "back": false
+  },
+  {
+   "ref": "Q35",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "LED_17"
+    ],
+    "2": [
+     "K",
+     "PAIR_17"
+    ],
+    "3": [
+     "C",
+     "SENSE_34"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "4cb5a922-1d9f-5d3e-8633-2324b142bd57",
+   "x": -53.35171892569992,
+   "y": -13.36390989467951,
+   "angle": -104,
+   "back": true
+  },
+  {
+   "ref": "R35",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_34"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "9634d734-30bd-5673-bdc8-13f7cd83636c",
+   "x": -52.38168767250537,
+   "y": -13.120929714776246,
+   "angle": 194,
+   "back": false
+  },
+  {
+   "ref": "R82",
+   "value": "220R 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "5V"
+    ],
+    "2": [
+     "2",
+     "LED_17"
+    ]
+   },
+   "types": {},
+   "uuid": "c15f34fb-3f56-54fc-9338-fa774f9847ed",
+   "x": -53.677852702150815,
+   "y": -16.177472895548316,
+   "angle": 194,
+   "back": false
+  },
+  {
+   "ref": "Q36",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "PAIR_17"
+    ],
+    "2": [
+     "K",
+     "IR_RETURN_1"
+    ],
+    "3": [
+     "C",
+     "SENSE_35"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "be70628d-1371-5a26-b52a-61f0e3385193",
+   "x": -51.784923585066146,
+   "y": -18.528941936572103,
+   "angle": -110,
+   "back": true
+  },
+  {
+   "ref": "R36",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_35"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "d4b2a9cd-0b46-5a15-bfd9-eaaf3a65b861",
+   "x": -50.84337951988312,
+   "y": -18.19205208317988,
+   "angle": 200,
+   "back": false
+  },
+  {
+   "ref": "Q37",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "LED_18"
+    ],
+    "2": [
+     "K",
+     "PAIR_18"
+    ],
+    "3": [
+     "C",
+     "SENSE_36"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "46a7386f-0ea0-5762-83b4-1831928c0938",
+   "x": -49.71941112178938,
+   "y": -23.51553013866552,
+   "angle": -115,
+   "back": true
+  },
+  {
+   "ref": "R37",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_36"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "4817c011-3b3b-5b45-88ee-63f1e8941da4",
+   "x": -48.81542182866593,
+   "y": -23.08797504523524,
+   "angle": 205,
+   "back": false
+  },
+  {
+   "ref": "R83",
+   "value": "220R 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "5V"
+    ],
+    "2": [
+     "2",
+     "LED_18"
+    ]
+   },
+   "types": {},
+   "uuid": "5d1768d5-9542-59dd-b90c-0b9f0bfec911",
+   "x": -49.49037941732257,
+   "y": -26.338656858872927,
+   "angle": 205,
+   "back": false
+  },
+  {
+   "ref": "Q38",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "PAIR_18"
+    ],
+    "2": [
+     "K",
+     "IR_RETURN_1"
+    ],
+    "3": [
+     "C",
+     "SENSE_37"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "18421668-f840-5e13-8135-b945903afbda",
+   "x": -47.17507355001497,
+   "y": -28.275650930627187,
+   "angle": -121,
+   "back": true
+  },
+  {
+   "ref": "R38",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_37"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "83f0f11f-0da6-5c12-bb5a-ed14d2093294",
+   "x": -46.3173449400147,
+   "y": -27.761548186433963,
+   "angle": 211,
+   "back": false
+  },
+  {
+   "ref": "Q39",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "LED_19"
+    ],
+    "2": [
+     "K",
+     "PAIR_19"
+    ],
+    "3": [
+     "C",
+     "SENSE_38"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "cda0b574-fe0a-560b-9028-9d7144a4ff7b",
+   "x": -44.17641423143547,
+   "y": -32.76346174708383,
+   "angle": -127,
+   "back": true
+  },
+  {
+   "ref": "R39",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_38"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "be47f4fb-aa15-5a09-a363-e280723eb636",
+   "x": -43.37320669995483,
+   "y": -32.167762442591396,
+   "angle": 217,
+   "back": false
+  },
+  {
+   "ref": "R84",
+   "value": "220R 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "5V"
+    ],
+    "2": [
+     "2",
+     "LED_19"
+    ]
+   },
+   "types": {},
+   "uuid": "2ac5d77f-a23d-56e4-b0f2-fc448eae0daf",
+   "x": -43.40101860601117,
+   "y": -35.487661009999975,
+   "angle": 217,
+   "back": false
+  },
+  {
+   "ref": "Q40",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "PAIR_19"
+    ],
+    "2": [
+     "K",
+     "IR_RETURN_1"
+    ],
+    "3": [
+     "C",
+     "SENSE_39"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "ae75fbad-43a6-5839-9247-e176b4c0b997",
+   "x": -40.75231189452275,
+   "y": -36.93574251658602,
+   "angle": -132,
+   "back": true
+  },
+  {
+   "ref": "R40",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_39"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "e6484200-103e-570c-85c6-edcba2eca966",
+   "x": -40.011360769167794,
+   "y": -36.264183561738996,
+   "angle": 222,
+   "back": false
+  },
+  {
+   "ref": "Q41",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "LED_20"
+    ],
+    "2": [
+     "K",
+     "PAIR_20"
+    ],
+    "3": [
+     "C",
+     "SENSE_40"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "df01717c-ba20-5652-b75a-b391a95c99cd",
+   "x": -36.93574251658601,
+   "y": -40.752311894522755,
+   "angle": -138,
+   "back": true
+  },
+  {
+   "ref": "R41",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_40"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "e74ff21c-70a1-5009-82c4-8294be52e220",
+   "x": -36.26418356173899,
+   "y": -40.011360769167794,
+   "angle": 228,
+   "back": false
+  },
+  {
+   "ref": "R85",
+   "value": "220R 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "5V"
+    ],
+    "2": [
+     "2",
+     "LED_20"
+    ]
+   },
+   "types": {},
+   "uuid": "3672aaec-3469-533f-8c38-67e467a00c8f",
+   "x": -35.64378098924239,
+   "y": -43.272894250222315,
+   "angle": 228,
+   "back": false
+  },
+  {
+   "ref": "Q42",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "PAIR_20"
+    ],
+    "2": [
+     "K",
+     "IR_RETURN_1"
+    ],
+    "3": [
+     "C",
+     "SENSE_41"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "5abfd6a8-65c9-51f4-b166-33806607e428",
+   "x": -32.763461747083824,
+   "y": -44.17641423143548,
+   "angle": -143,
+   "back": true
+  },
+  {
+   "ref": "R42",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_41"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "157c08dd-843b-5aa8-aca0-9896a4ca5d12",
+   "x": -32.16776244259139,
+   "y": -43.373206699954835,
+   "angle": 233,
+   "back": false
+  },
+  {
+   "ref": "Q43",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "LED_21"
+    ],
+    "2": [
+     "K",
+     "PAIR_21"
+    ],
+    "3": [
+     "C",
+     "SENSE_42"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "7b5cff73-6541-5cd1-a972-0a549b384527",
+   "x": -28.275650930627197,
+   "y": -47.17507355001496,
+   "angle": -149,
+   "back": true
+  },
+  {
+   "ref": "R43",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_42"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "743740d7-95aa-5a7e-bdbd-ffb9729f573e",
+   "x": -27.761548186433977,
+   "y": -46.317344940014685,
+   "angle": 239,
+   "back": false
+  },
+  {
+   "ref": "R86",
+   "value": "220R 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "5V"
+    ],
+    "2": [
+     "2",
+     "LED_21"
+    ]
+   },
+   "types": {},
+   "uuid": "4f1c597d-6a1d-5d8b-9357-43cf04891e54",
+   "x": -26.516772858319698,
+   "y": -49.39517443212727,
+   "angle": 239,
+   "back": false
+  },
+  {
+   "ref": "Q44",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "PAIR_21"
+    ],
+    "2": [
+     "K",
+     "IR_RETURN_1"
+    ],
+    "3": [
+     "C",
+     "SENSE_43"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "e93ca1c2-e16a-52a4-a765-e8dedf4ddcf2",
+   "x": -23.515530138665536,
+   "y": -49.71941112178937,
+   "angle": -155,
+   "back": true
+  },
+  {
+   "ref": "R44",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_43"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "6e463829-81ab-5d17-afe0-8fd766e23829",
+   "x": -23.087975045235254,
+   "y": -48.815421828665926,
+   "angle": 245,
+   "back": false
+  },
+  {
+   "ref": "Q45",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "LED_22"
+    ],
+    "2": [
+     "K",
+     "PAIR_22"
+    ],
+    "3": [
+     "C",
+     "SENSE_44"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "5c7da3a3-91b9-58fa-9e13-ad3c74f615cb",
+   "x": -18.528941936572096,
+   "y": -51.784923585066146,
+   "angle": -160,
+   "back": true
+  },
+  {
+   "ref": "R45",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_44"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "ac4467fe-c646-51cf-927e-8af03070a916",
+   "x": -18.192052083179878,
+   "y": -50.84337951988312,
+   "angle": 250,
+   "back": false
+  },
+  {
+   "ref": "R87",
+   "value": "220R 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "5V"
+    ],
+    "2": [
+     "2",
+     "LED_22"
+    ]
+   },
+   "types": {},
+   "uuid": "f9a7f119-f387-5a0f-842c-8c6fbde7d8d4",
+   "x": -16.370740017229313,
+   "y": -53.61922576173855,
+   "angle": 250,
+   "back": false
+  },
+  {
+   "ref": "Q46",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "PAIR_22"
+    ],
+    "2": [
+     "K",
+     "IR_RETURN_1"
+    ],
+    "3": [
+     "C",
+     "SENSE_45"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "6e30ec38-41d3-53ca-8413-86e1c2889fa0",
+   "x": -13.363909894679527,
+   "y": -53.35171892569992,
+   "angle": -166,
+   "back": true
+  },
+  {
+   "ref": "R46",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_45"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "2d2b4b8b-d38b-5bc4-a538-b8b8e45d276c",
+   "x": -13.120929714776263,
+   "y": -52.38168767250537,
+   "angle": 256,
+   "back": false
+  },
+  {
+   "ref": "Q47",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "LED_23"
+    ],
+    "2": [
+     "K",
+     "PAIR_23"
+    ],
+    "3": [
+     "C",
+     "SENSE_46"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "bb8799e6-4c3f-5486-befb-7a5b241ae577",
+   "x": -8.070176095044879,
+   "y": -54.40470804806296,
+   "angle": -172,
+   "back": true
+  },
+  {
+   "ref": "R47",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_46"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "e2ce90bc-4f04-5040-9b16-f1a73085c458",
+   "x": -7.923445620589518,
+   "y": -53.41553153809817,
+   "angle": 262,
+   "back": false
+  },
+  {
+   "ref": "R88",
+   "value": "220R 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "5V"
+    ],
+    "2": [
+     "2",
+     "LED_23"
+    ]
+   },
+   "types": {},
+   "uuid": "9b5888ca-58f4-5d61-9a11-72326c78ebec",
+   "x": -5.595588818093571,
+   "y": -55.782720315334444,
+   "angle": 262,
+   "back": false
+  },
+  {
+   "ref": "Q48",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "PAIR_23"
+    ],
+    "2": [
+     "K",
+     "IR_RETURN_1"
+    ],
+    "3": [
+     "C",
+     "SENSE_47"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "69747018-a59d-514e-b477-2bc7504a91ae",
+   "x": -2.6987220880079916,
+   "y": -54.93375009128448,
+   "angle": -177,
+   "back": true
+  },
+  {
+   "ref": "R48",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_47"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "8e5580dc-e2c8-58ce-b093-9a6af8f6e90a",
+   "x": -2.6496544136805738,
+   "y": -53.93495463507931,
+   "angle": 267,
+   "back": false
+  },
+  {
+   "ref": "Q49",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "LED_24"
+    ],
+    "2": [
+     "K",
+     "PAIR_24"
+    ],
+    "3": [
+     "C",
+     "SENSE_48"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "ca151e31-8b89-5ba1-bb2f-7fffb5d207a1",
+   "x": 2.698722088007971,
+   "y": -54.93375009128448,
+   "angle": -183,
+   "back": true
+  },
+  {
+   "ref": "R49",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_48"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "747b340f-3337-5778-8d20-251f28d8d6cb",
+   "x": 2.6496544136805538,
+   "y": -53.93495463507931,
+   "angle": 273,
+   "back": false
+  },
+  {
+   "ref": "R89",
+   "value": "220R 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "5V"
+    ],
+    "2": [
+     "2",
+     "LED_24"
+    ]
+   },
+   "types": {},
+   "uuid": "8fae948d-6a8e-5dc2-b0bf-68f5f5625f47",
+   "x": 5.394597721279096,
+   "y": -55.80251621052199,
+   "angle": 273,
+   "back": false
+  },
+  {
+   "ref": "Q50",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "PAIR_24"
+    ],
+    "2": [
+     "K",
+     "IR_RETURN_1"
+    ],
+    "3": [
+     "C",
+     "SENSE_49"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "8087741f-cd20-585a-8a8a-997e9d4ca1f7",
+   "x": 8.070176095044907,
+   "y": -54.40470804806295,
+   "angle": -188,
+   "back": true
+  },
+  {
+   "ref": "R50",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_49"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "89973e78-5307-5235-9d49-cb7ac0c71960",
+   "x": 7.923445620589545,
+   "y": -53.41553153809817,
+   "angle": 278,
+   "back": false
+  },
+  {
+   "ref": "Q51",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "LED_25"
+    ],
+    "2": [
+     "K",
+     "PAIR_25"
+    ],
+    "3": [
+     "C",
+     "SENSE_50"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "f0503553-4c1d-5709-9254-f9878a0766e1",
+   "x": 13.363909894679507,
+   "y": -53.35171892569992,
+   "angle": -194,
+   "back": true
+  },
+  {
+   "ref": "R51",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_50"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "395d2c7e-2897-588b-800c-336b29eff886",
+   "x": 13.120929714776244,
+   "y": -52.38168767250537,
+   "angle": 284,
+   "back": false
+  },
+  {
+   "ref": "R90",
+   "value": "220R 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "5V"
+    ],
+    "2": [
+     "2",
+     "LED_25"
+    ]
+   },
+   "types": {},
+   "uuid": "95688f9f-ef31-56c8-b8fb-e7a4ea1f343b",
+   "x": 16.177472895548313,
+   "y": -53.677852702150815,
+   "angle": 284,
+   "back": false
+  },
+  {
+   "ref": "Q52",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "PAIR_25"
+    ],
+    "2": [
+     "K",
+     "IR_RETURN_1"
+    ],
+    "3": [
+     "C",
+     "SENSE_51"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "d1878f16-631c-572e-b901-546de15ed55d",
+   "x": 18.528941936572078,
+   "y": -51.78492358506615,
+   "angle": -200,
+   "back": true
+  },
+  {
+   "ref": "R52",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_51"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "b117ec6f-c28d-5f41-88fa-d6937763bb2a",
+   "x": 18.19205208317986,
+   "y": -50.84337951988313,
+   "angle": 290,
+   "back": false
+  },
+  {
+   "ref": "Q53",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "LED_26"
+    ],
+    "2": [
+     "K",
+     "PAIR_26"
+    ],
+    "3": [
+     "C",
+     "SENSE_52"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "5ffd69d8-06b9-5123-bc79-4363e7065422",
+   "x": 23.515530138665518,
+   "y": -49.719411121789385,
+   "angle": -205,
+   "back": true
+  },
+  {
+   "ref": "R53",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_52"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "e5f66810-ab2d-5b1a-8e5b-d0bac30f63bb",
+   "x": 23.087975045235236,
+   "y": -48.81542182866594,
+   "angle": 295,
+   "back": false
+  },
+  {
+   "ref": "R91",
+   "value": "220R 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "5V"
+    ],
+    "2": [
+     "2",
+     "LED_26"
+    ]
+   },
+   "types": {},
+   "uuid": "fd792442-fd62-5c4e-bc55-a590c042f378",
+   "x": 26.338656858872923,
+   "y": -49.49037941732258,
+   "angle": 295,
+   "back": false
+  },
+  {
+   "ref": "Q54",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "PAIR_26"
+    ],
+    "2": [
+     "K",
+     "IR_RETURN_1"
+    ],
+    "3": [
+     "C",
+     "SENSE_53"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "32d2bdde-207d-5c7a-a8dc-68a4d9adf986",
+   "x": 28.275650930627187,
+   "y": -47.17507355001497,
+   "angle": -211,
+   "back": true
+  },
+  {
+   "ref": "R54",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_53"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "c29bb0e3-5394-5648-99b3-79c4e5da002e",
+   "x": 27.761548186433963,
+   "y": -46.3173449400147,
+   "angle": 301,
+   "back": false
+  },
+  {
+   "ref": "Q55",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "LED_27"
+    ],
+    "2": [
+     "K",
+     "PAIR_27"
+    ],
+    "3": [
+     "C",
+     "SENSE_54"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "4f9cfa77-5649-5a51-ba77-fe025b8111f0",
+   "x": 32.763461747083845,
+   "y": -44.17641423143546,
+   "angle": -217,
+   "back": true
+  },
+  {
+   "ref": "R55",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_54"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "5f3b5dd5-305b-59c5-8d3f-8f589a83c37c",
+   "x": 32.16776244259141,
+   "y": -43.373206699954814,
+   "angle": 307,
+   "back": false
+  },
+  {
+   "ref": "R92",
+   "value": "220R 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "5V"
+    ],
+    "2": [
+     "2",
+     "LED_27"
+    ]
+   },
+   "types": {},
+   "uuid": "57cab1db-749e-51ba-8706-7f134a3ff254",
+   "x": 35.48766100999999,
+   "y": -43.40101860601116,
+   "angle": 307,
+   "back": false
+  },
+  {
+   "ref": "Q56",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "PAIR_27"
+    ],
+    "2": [
+     "K",
+     "IR_RETURN_1"
+    ],
+    "3": [
+     "C",
+     "SENSE_55"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "15e68a78-4860-573a-95a4-53a884f5939f",
+   "x": 36.93574251658602,
+   "y": -40.75231189452275,
+   "angle": -222,
+   "back": true
+  },
+  {
+   "ref": "R56",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_55"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "160deb7a-d9ae-54b4-a086-c2e9d99b361c",
+   "x": 36.264183561738996,
+   "y": -40.011360769167794,
+   "angle": 312,
+   "back": false
+  },
+  {
+   "ref": "Q57",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "LED_28"
+    ],
+    "2": [
+     "K",
+     "PAIR_28"
+    ],
+    "3": [
+     "C",
+     "SENSE_56"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "6c9dfa68-eaff-5cbe-b316-d34632ea7ed1",
+   "x": 40.752311894522734,
+   "y": -36.935742516586025,
+   "angle": -228,
+   "back": true
+  },
+  {
+   "ref": "R57",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_56"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "912658a8-f170-5b08-9970-fe9947eea663",
+   "x": 40.01136076916777,
+   "y": -36.26418356173901,
+   "angle": 318,
+   "back": false
+  },
+  {
+   "ref": "R93",
+   "value": "220R 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "5V"
+    ],
+    "2": [
+     "2",
+     "LED_28"
+    ]
+   },
+   "types": {},
+   "uuid": "4b472135-eef0-58ed-99da-9d95db37700a",
+   "x": 43.272894250222286,
+   "y": -35.64378098924241,
+   "angle": 318,
+   "back": false
+  },
+  {
+   "ref": "Q58",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "PAIR_28"
+    ],
+    "2": [
+     "K",
+     "IR_RETURN_1"
+    ],
+    "3": [
+     "C",
+     "SENSE_57"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "15c72bc7-e9e9-5da6-9902-8c423da1542d",
+   "x": 44.17641423143548,
+   "y": -32.76346174708383,
+   "angle": -233,
+   "back": true
+  },
+  {
+   "ref": "R58",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_57"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "40feb312-780b-5d45-95f2-c16a4efcb22a",
+   "x": 43.373206699954835,
+   "y": -32.167762442591396,
+   "angle": 323,
+   "back": false
+  },
+  {
+   "ref": "Q59",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "LED_29"
+    ],
+    "2": [
+     "K",
+     "PAIR_29"
+    ],
+    "3": [
+     "C",
+     "SENSE_58"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "d9531957-ce96-5a48-8704-57a040d8303a",
+   "x": 47.17507355001496,
+   "y": -28.275650930627204,
+   "angle": -239,
+   "back": true
+  },
+  {
+   "ref": "R59",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_58"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "20f00a2a-e425-5be1-8a02-3f8f8471b78d",
+   "x": 46.317344940014685,
+   "y": -27.76154818643398,
+   "angle": 329,
+   "back": false
+  },
+  {
+   "ref": "R94",
+   "value": "220R 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "5V"
+    ],
+    "2": [
+     "2",
+     "LED_29"
+    ]
+   },
+   "types": {},
+   "uuid": "3ed6e609-3581-5486-818e-b143fb5f2e26",
+   "x": 49.39517443212727,
+   "y": -26.516772858319705,
+   "angle": 329,
+   "back": false
+  },
+  {
+   "ref": "Q60",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "PAIR_29"
+    ],
+    "2": [
+     "K",
+     "IR_RETURN_1"
+    ],
+    "3": [
+     "C",
+     "SENSE_59"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "06566bda-db01-56e3-8227-a5c93d321cb7",
+   "x": 49.71941112178937,
+   "y": -23.51553013866554,
+   "angle": -245,
+   "back": true
+  },
+  {
+   "ref": "R60",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_59"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "3326651a-c54c-5768-a11b-38ba9a24f303",
+   "x": 48.815421828665926,
+   "y": -23.087975045235257,
+   "angle": 335,
+   "back": false
+  },
+  {
+   "ref": "Q61",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "LED_30"
+    ],
+    "2": [
+     "K",
+     "PAIR_30"
+    ],
+    "3": [
+     "C",
+     "SENSE_60"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "98f8a107-6cc8-5fe0-afa1-9a230420f484",
+   "x": 51.784923585066146,
+   "y": -18.5289419365721,
+   "angle": -250,
+   "back": true
+  },
+  {
+   "ref": "R61",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_60"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "77af6498-3e6e-5f98-9a51-74d55e7923ee",
+   "x": 50.84337951988312,
+   "y": -18.19205208317988,
+   "angle": 340,
+   "back": false
+  },
+  {
+   "ref": "R95",
+   "value": "220R 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "5V"
+    ],
+    "2": [
+     "2",
+     "LED_30"
+    ]
+   },
+   "types": {},
+   "uuid": "0a197680-c4ef-5475-8860-2bba5d94ac0b",
+   "x": 53.61922576173855,
+   "y": -16.370740017229313,
+   "angle": 340,
+   "back": false
+  },
+  {
+   "ref": "Q62",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "PAIR_30"
+    ],
+    "2": [
+     "K",
+     "IR_RETURN_1"
+    ],
+    "3": [
+     "C",
+     "SENSE_61"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "bc632188-a837-5925-9553-626e5ce3a505",
+   "x": 53.35171892569992,
+   "y": -13.36390989467953,
+   "angle": -256,
+   "back": true
+  },
+  {
+   "ref": "R62",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_61"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "459d7277-6e5b-5f48-905e-c6bded262f81",
+   "x": 52.38168767250537,
+   "y": -13.120929714776265,
+   "angle": 346,
+   "back": false
+  },
+  {
+   "ref": "Q63",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "LED_31"
+    ],
+    "2": [
+     "K",
+     "PAIR_31"
+    ],
+    "3": [
+     "C",
+     "SENSE_62"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "c5c17ece-7aa7-5644-8cd6-b1ebb286cb29",
+   "x": 54.40470804806296,
+   "y": -8.070176095044882,
+   "angle": -262,
+   "back": true
+  },
+  {
+   "ref": "R63",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_62"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "df900d9a-7766-5431-bfed-05d97a543c13",
+   "x": 53.41553153809817,
+   "y": -7.923445620589521,
+   "angle": 352,
+   "back": false
+  },
+  {
+   "ref": "R96",
+   "value": "220R 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "5V"
+    ],
+    "2": [
+     "2",
+     "LED_31"
+    ]
+   },
+   "types": {},
+   "uuid": "a194793e-89e4-511f-9fbe-13495e65be1d",
+   "x": 55.782720315334444,
+   "y": -5.5955888180935744,
+   "angle": 352,
+   "back": false
+  },
+  {
+   "ref": "Q64",
+   "value": "QRE1113GR",
+   "footprint": "OptoDevice:OnSemi_CASE100CY",
+   "pins": {
+    "1": [
+     "A",
+     "PAIR_31"
+    ],
+    "2": [
+     "K",
+     "IR_RETURN_1"
+    ],
+    "3": [
+     "C",
+     "SENSE_63"
+    ],
+    "4": [
+     "E",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "d0451eee-4bc2-5917-9299-773378d488d3",
+   "x": 54.93375009128448,
+   "y": -2.698722088007995,
+   "angle": -267,
+   "back": true
+  },
+  {
+   "ref": "R64",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "SENSE_63"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "b737255a-9c35-5616-bb87-a3bff9750f30",
+   "x": 53.93495463507931,
+   "y": -2.649654413680577,
+   "angle": 357,
+   "back": false
+  },
+  {
+   "ref": "Q65",
+   "value": "AO3400A",
+   "footprint": "Package_TO_SOT_SMD:SOT-23",
+   "pins": {
+    "1": [
+     "G",
+     "GATE_0"
+    ],
+    "2": [
+     "S",
+     "GND"
+    ],
+    "3": [
+     "D",
+     "IR_RETURN_0"
+    ]
+   },
+   "types": {},
+   "uuid": "16ab0b6b-0159-5f0b-8b90-fa935a037127",
+   "x": 16,
+   "y": 6,
+   "angle": 0,
+   "back": false
+  },
+  {
+   "ref": "R105",
+   "value": "100R",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "STROBE_0"
+    ],
+    "2": [
+     "2",
+     "GATE_0"
+    ]
+   },
+   "types": {},
+   "uuid": "c87b8195-cf38-5474-a6d1-ccfbc407d706",
+   "x": 20,
+   "y": 2,
+   "angle": 0,
+   "back": false
+  },
+  {
+   "ref": "R107",
+   "value": "47k",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "GATE_0"
+    ],
+    "2": [
+     "2",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "f351e59e-5cdf-5499-87f3-e31aef314dcb",
+   "x": 20,
+   "y": -1,
+   "angle": 0,
+   "back": false
+  },
+  {
+   "ref": "Q66",
+   "value": "AO3400A",
+   "footprint": "Package_TO_SOT_SMD:SOT-23",
+   "pins": {
+    "1": [
+     "G",
+     "GATE_1"
+    ],
+    "2": [
+     "S",
+     "GND"
+    ],
+    "3": [
+     "D",
+     "IR_RETURN_1"
+    ]
+   },
+   "types": {},
+   "uuid": "9e7ba74e-5dc2-5df8-a4eb-af9512602341",
+   "x": 13,
+   "y": -12,
+   "angle": 0,
+   "back": false
+  },
+  {
+   "ref": "R106",
+   "value": "100R",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "STROBE_1"
+    ],
+    "2": [
+     "2",
+     "GATE_1"
+    ]
+   },
+   "types": {},
+   "uuid": "950f7a38-e015-5734-87a0-a79449a030d3",
+   "x": 18,
+   "y": -12,
+   "angle": 0,
+   "back": false
+  },
+  {
+   "ref": "R108",
+   "value": "47k",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "GATE_1"
+    ],
+    "2": [
+     "2",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "d49159fb-f01d-5d2b-a2ac-64143b38e349",
+   "x": 16,
+   "y": -16,
+   "angle": 0,
+   "back": false
+  },
+  {
+   "ref": "R109",
+   "value": "10k 1%",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "FLOW_CS"
+    ],
+    "2": [
+     "2",
+     "RING_3V3"
+    ]
+   },
+   "types": {},
+   "uuid": "2f092eb1-0b98-5ff3-bea8-9f587ed995d3",
+   "x": 2,
+   "y": -14,
+   "angle": 0,
+   "back": false
+  },
+  {
+   "ref": "C9",
+   "value": "10u 10V",
+   "footprint": "Capacitor_SMD:C_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "5V"
+    ],
+    "2": [
+     "2",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "c269a296-a289-50b3-a1d4-d657b4f25df6",
+   "x": -16,
+   "y": -10,
+   "angle": 0,
+   "back": false
+  },
+  {
+   "ref": "C10",
+   "value": "10u 10V",
+   "footprint": "Capacitor_SMD:C_0805_2012Metric",
+   "pins": {
+    "1": [
+     "1",
+     "RING_3V3"
+    ],
+    "2": [
+     "2",
+     "GND"
+    ]
+   },
+   "types": {},
+   "uuid": "6ff4a698-bfff-5674-9c5c-864bc3408548",
+   "x": -12,
+   "y": -10,
+   "angle": 0,
+   "back": false
+  }
+ ],
+ "outline": [
+  {
+   "outer": false,
+   "segments": [
+    {
+     "start": [
+      48.295448270910796,
+      12.94392785486024,
+      0.0
+     ],
+     "end": [
+      7.05668543558899,
+      12.88092210589391,
+      0.0
+     ],
+     "kind": "line"
+    },
+    {
+     "start": [
+      7.05668543558899,
+      12.880922105893907,
+      0.0
+     ],
+     "end": [
+      6.55592152232998,
+      13.3809215223301,
+      0.0
+     ],
+     "kind": "arc",
+     "mid": [
+      6.702638319098851,
+      13.027098150695675,
+      0.0
+     ],
+     "center": [
+      7.05592152232998,
+      13.3809215223301,
+      0.0
+     ],
+     "radius": 0.5,
+     "sweep": 1.5723241539073065
+    },
+    {
+     "start": [
+      6.555921522329981,
+      13.3809215223301,
+      0.0
+     ],
+     "end": [
+      6.553000000005541,
+      16.560999986011,
+      0.0
+     ],
+     "kind": "line"
+    },
+    {
+     "start": [
+      6.553000000005541,
+      16.560999986011,
+      0.0
+     ],
+     "end": [
+      6.526183380686419,
+      49.57221522669422,
+      0.0
+     ],
+     "kind": "line"
+    },
+    {
+     "start": [
+      6.526183380686419,
+      49.57221522669422,
+      0.0
+     ],
+     "end": [
+      48.29544827091075,
+      12.943927854860183,
+      0.0
+     ],
+     "kind": "arc",
+     "mid": [
+      32.966053497260845,
+      37.59301675598511,
+      0.0
+     ],
+     "center": [
+      -1.3877787807814501e-14,
+      -1.3877787807814501e-14,
+      0.0
+     ],
+     "radius": 49.999955919981,
+     "sweep": 1.1780378272823886
+    }
+   ]
+  },
+  {
+   "outer": false,
+   "segments": [
+    {
+     "start": [
+      -3.052302996083273,
+      49.90670334153662,
+      0.0
+     ],
+     "end": [
+      -2.9974000000000838,
+      16.561,
+      0.0
+     ],
+     "kind": "line"
+    },
+    {
+     "start": [
+      -2.9974,
+      16.561,
+      0.0
+     ],
+     "end": [
+      -2.9974,
+      13.132,
+      0.0
+     ],
+     "kind": "line"
+    },
+    {
+     "start": [
+      -2.9974000000000003,
+      13.132,
+      0.0
+     ],
+     "end": [
+      -3.2006,
+      12.928799999999999,
+      0.0
+     ],
+     "kind": "arc",
+     "mid": [
+      -3.0569159020628938,
+      12.988315902062894,
+      0.0
+     ],
+     "center": [
+      -3.2006,
+      13.132,
+      0.0
+     ],
+     "radius": 0.20320000000000002,
+     "sweep": 1.5707963267948966
+    },
+    {
+     "start": [
+      -3.2006,
+      12.9288,
+      0.0
+     ],
+     "end": [
+      -48.296217285553894,
+      12.941058222054682,
+      0.0
+     ],
+     "kind": "line"
+    },
+    {
+     "start": [
+      -48.296217285553894,
+      12.941058222054682,
+      0.0
+     ],
+     "end": [
+      -3.052302996083273,
+      49.90670334153662,
+      0.0
+     ],
+     "kind": "arc",
+     "mid": [
+      -31.63514443705443,
+      38.719674952751696,
+      0.0
+     ],
+     "center": [
+      -1.3877787807814501e-14,
+      -1.3877787807814501e-14,
+      0.0
+     ],
+     "radius": 49.999955919981,
+     "sweep": 1.2479104151759444
+    }
+   ]
+  },
+  {
+   "outer": false,
+   "segments": [
+    {
+     "start": [
+      -46.194000000000415,
+      -19.134000000000164,
+      0.0
+     ],
+     "end": [
+      -18.720000000000002,
+      -19.126,
+      0.0
+     ],
+     "kind": "line"
+    },
+    {
+     "start": [
+      -18.720000000000002,
+      -19.126,
+      0.0
+     ],
+     "end": [
+      -18.720000000000002,
+      -32.842,
+      0.0
+     ],
+     "kind": "line"
+    },
+    {
+     "start": [
+      -18.720000000000002,
+      -32.842,
+      0.0
+     ],
+     "end": [
+      -6.5280000000000005,
+      -32.842,
+      0.0
+     ],
+     "kind": "line"
+    },
+    {
+     "start": [
+      -6.5280000000000005,
+      -32.842,
+      0.0
+     ],
+     "end": [
+      -6.526469999999998,
+      -49.572177999999994,
+      0.0
+     ],
+     "kind": "line"
+    },
+    {
+     "start": [
+      -6.526469934311566,
+      -49.57217750105972,
+      0.0
+     ],
+     "end": [
+      -46.194000000000415,
+      -19.134000000000164,
+      0.0
+     ],
+     "kind": "arc",
+     "mid": [
+      -30.438177506548847,
+      -39.66753007284255,
+      0.0
+     ],
+     "center": [
+      -1.3877787807814501e-14,
+      -1.3877787807814501e-14,
+      0.0
+     ],
+     "radius": 49.999955919981,
+     "sweep": 1.0471975509883573
+    }
+   ]
+  },
+  {
+   "outer": true,
+   "segments": [
+    {
+     "start": [
+      -59.85394440619782,
+      -4.185795028406812,
+      0.0
+     ],
+     "end": [
+      -59.85400000000045,
+      4.185000000000077,
+      0.0
+     ],
+     "kind": "arc",
+     "mid": [
+      60.000129506870735,
+      0.0003984848925220936,
+      0.0
+     ],
+     "center": [
+      -1.3877787807814501e-14,
+      -1.3877787807814501e-14,
+      0.0
+     ],
+     "radius": 60.000129508194,
+     "sweep": 6.143558965161741
+    },
+    {
+     "start": [
+      -59.854,
+      4.185,
+      0.0
+     ],
+     "end": [
+      -62.0,
+      4.000000000000015,
+      0.0
+     ],
+     "kind": "line"
+    },
+    {
+     "start": [
+      -62.0,
+      3.9999999999999862,
+      0.0
+     ],
+     "end": [
+      -62.0,
+      -4.000000000000014,
+      0.0
+     ],
+     "kind": "arc",
+     "mid": [
+      -66.0,
+      -1.338792908815556e-14,
+      0.0
+     ],
+     "center": [
+      -62.0,
+      -1.3877787807814501e-14,
+      0.0
+     ],
+     "radius": 4.0,
+     "sweep": 3.141592653589793
+    },
+    {
+     "start": [
+      -62.0,
+      -4.0,
+      0.0
+     ],
+     "end": [
+      -59.85394399999999,
+      -4.1857949999999375,
+      0.0
+     ],
+     "kind": "line"
+    }
+   ]
+  }
+ ]
+}

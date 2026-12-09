@@ -1,0 +1,8 @@
+Revision 1 consolidation checks
+Both PCB source files differ from the reviewed prototype only in the release legend text. Copper, pads, drill sizes, layers, footprints, routes and zones are byte-identical after that text normalization.
+Schematic revision fields changed to 1. Fresh KiCad DRC/ERC and schematic parity reports: zero issues on both boards.
+Schematic PDFs, netlists, Gerber/drill archives, placement files and renders regenerated from the renamed projects.
+Both Teensy HEX files rebuilt; source and output parity checks passed. Portable tests and all three UndefinedBehaviorSanitizer variants passed after the R1 diagnostics update.
+Workbook title/output filename updated using the original artifact builder; 87 native hyperlinks, formulas, quantities and USD 1294.45 priced subtotal reconciled. Render inspected.
+Assembly counts, all assigned nets and actual pad coordinates checked against CAD/netlist/connections/placements and workbook. Main 87, line 193 fitted components per robot.
+No physical acceptance, purchase or manufacturing order performed. See Review.md and Bench-record.txt.

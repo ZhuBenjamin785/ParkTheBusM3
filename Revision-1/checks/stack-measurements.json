@@ -1,0 +1,111 @@
+{
+  "optical_model_z_max_mm": 1.45,
+  "ring_underside_z": 2.95,
+  "carrier_bottom_z": 50.55,
+  "main_underside_z": 62.55,
+  "ring_bbox_at_floor_datum": [
+    -66.0,
+    -60.0001,
+    1.415,
+    60.0001,
+    60.0001,
+    6.295
+  ],
+  "main_bbox_at_floor_datum": [
+    -60.0,
+    -60.0,
+    59.715,
+    60.0,
+    60.0,
+    70.445
+  ],
+  "carrier_bbox": [
+    -65.6,
+    -51.428,
+    50.55,
+    52.444,
+    48.1477,
+    52.55
+  ],
+  "ring_to_carrier_mm": 44.398,
+  "carrier_to_main_mm": 7.165,
+  "line_holes": [
+    [
+      -62,
+      0
+    ],
+    [
+      0.076,
+      -47.828
+    ],
+    [
+      48.844,
+      -0.711
+    ]
+  ],
+  "main_holes": [
+    [
+      -44.5477272147525,
+      -44.5477272147525
+    ],
+    [
+      44.5477272147525,
+      -44.5477272147525
+    ],
+    [
+      44.5477272147525,
+      44.5477272147525
+    ],
+    [
+      -44.5477272147525,
+      44.5477272147525
+    ]
+  ],
+  "controller_to_ring_mm": 1.345,
+  "controller_to_main_mm": 8.018,
+  "bulk_top_floor_mm": 77.14999999999999,
+  "bulk_extension_to_controller_mm": 6.8,
+  "ring_head_floor_min_mm": 1.65,
+  "proposed_drive": {
+    "motor_to_adjacent_module_min_mm": 12.021,
+    "module_to_populated_ring_min_mm": 1.5,
+    "module_to_carrier_min_mm": 12.55,
+    "module_to_spacer_min_mm": 14.55,
+    "wheel_envelope_diameter_mm": 174.0,
+    "drive_to_controller_mm": 2.14
+  },
+  "module_allowance_bounds_mm": [
+    [
+      -17.78,
+      -8.89,
+      7.09,
+      17.78,
+      8.89,
+      8.69
+    ],
+    [
+      -18.68,
+      -4.69,
+      8.69,
+      -11.48,
+      3.31,
+      11.89
+    ],
+    [
+      -25.3,
+      -30.6,
+      74.55,
+      -7.52,
+      30.36,
+      76.15
+    ],
+    [
+      -20.5,
+      -32.8,
+      76.15,
+      -12.5,
+      -25.0,
+      79.65
+    ]
+  ]
+}

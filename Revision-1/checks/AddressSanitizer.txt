@@ -1,0 +1,2 @@
+AddressSanitizer: CHECK failed: sanitizer_malloc_mac.inc:189 "((!asan_init_is_running)) != (0)" (0x0, 0x0) (tid=13363989)
+    <empty stack>

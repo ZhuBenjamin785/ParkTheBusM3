@@ -1,0 +1,20 @@
+Fontconfig error: Cannot load default config file: File not found
+Found 0 violations
+Found 0 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to /var/folders/mh/16_76wtd1rn1j5z8nc_8zgj40000gn/T/tmpf2us2bqd/main-control-drc.json
+Fontconfig error: Cannot load default config file: File not found
+Found 0 violations
+Saved ERC Report to /var/folders/mh/16_76wtd1rn1j5z8nc_8zgj40000gn/T/tmpf2us2bqd/main-control-erc.json
+Fontconfig error: Cannot load default config file: File not found
+Found 0 violations
+Found 0 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to /var/folders/mh/16_76wtd1rn1j5z8nc_8zgj40000gn/T/tmpf2us2bqd/line-ring-drc.json
+Fontconfig error: Cannot load default config file: File not found
+Found 0 violations
+Saved ERC Report to /var/folders/mh/16_76wtd1rn1j5z8nc_8zgj40000gn/T/tmpf2us2bqd/line-ring-erc.json
+main-control drc: passed configured checks
+main-control erc: passed configured checks
+line-ring drc: passed configured checks
+line-ring erc: passed configured checks

@@ -1,0 +1,121 @@
+Processing teensy40 (platform: teensy; board: teensy40; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/teensy/teensy40.html
+PLATFORM: Teensy (5.0.0) > Teensy 4.0
+HARDWARE: IMXRT1062 600MHz, 512KB RAM, 1.94MB Flash
+DEBUG: Current (jlink) External (jlink)
+PACKAGES:
+ - framework-arduinoteensy @ 1.159.0 (1.59)
+ - tool-teensy @ 1.159.0 (1.59)
+ - toolchain-gccarmnoneeabi-teensy @ 1.110301.0 (11.3.1)
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 92 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- EEPROM @ 2.0
+|-- SPI @ 1.0
+Building in release mode
+Compiling .pio/build/teensy40/src/main.cpp.o
+Compiling .pio/build/teensy40/lib23b/EEPROM/EEPROM.cpp.o
+Compiling .pio/build/teensy40/libd89/SPI/SPI.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/AudioStream.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/CrashReport.cpp.o
+Archiving .pio/build/teensy40/lib23b/libEEPROM.a
+Indexing .pio/build/teensy40/lib23b/libEEPROM.a
+Compiling .pio/build/teensy40/FrameworkArduino/DMAChannel.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/EventResponder.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/HardwareSerial.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/HardwareSerial1.cpp.o
+Archiving .pio/build/teensy40/libd89/libSPI.a
+Indexing .pio/build/teensy40/libd89/libSPI.a
+Compiling .pio/build/teensy40/FrameworkArduino/HardwareSerial2.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/HardwareSerial3.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/HardwareSerial4.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/HardwareSerial5.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/HardwareSerial6.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/HardwareSerial7.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/HardwareSerial8.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/IPAddress.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/IntervalTimer.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/Print.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/Stream.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/Time.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/Tone.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/WMath.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/WString.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/analog.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/bootdata.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/clockspeed.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/debugprintf.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/delay.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/digital.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/eeprom.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/extmem.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/fuse.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/interrupt.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/keylayouts.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/libc.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/main.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/memcpy-armv7m.S.o
+Compiling .pio/build/teensy40/FrameworkArduino/memset.S.o
+Compiling .pio/build/teensy40/FrameworkArduino/new.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/nonstd.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/pwm.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/rtc.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/serialEvent.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/serialEvent1.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/serialEvent2.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/serialEvent3.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/serialEvent4.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/serialEvent5.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/serialEvent6.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/serialEvent7.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/serialEvent8.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/serialEventUSB1.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/serialEventUSB2.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/sm_alloc_valid.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/sm_calloc.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/sm_free.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/sm_hash.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/sm_malloc.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/sm_malloc_stats.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/sm_pool.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/sm_realloc.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/sm_realloc_i.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/sm_realloc_move.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/sm_szalloc.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/sm_util.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/sm_zalloc.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/startup.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/tempmon.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/usb.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/usb_audio.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/usb_desc.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/usb_flightsim.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/usb_inst.cpp.o
+Compiling .pio/build/teensy40/FrameworkArduino/usb_joystick.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/usb_keyboard.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/usb_midi.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/usb_mouse.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/usb_mtp.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/usb_rawhid.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/usb_seremu.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/usb_serial.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/usb_serial2.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/usb_serial3.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/usb_touch.c.o
+Compiling .pio/build/teensy40/FrameworkArduino/yield.cpp.o
+Archiving .pio/build/teensy40/libFrameworkArduino.a
+Indexing .pio/build/teensy40/libFrameworkArduino.a
+Linking .pio/build/teensy40/firmware.elf
+Calculating size .pio/build/teensy40/firmware.elf
+Checking size .pio/build/teensy40/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+teensy_size: Memory Usage on Teensy 4.0:
+teensy_size:   FLASH: code:42504, data:7112, headers:8748   free for files:1973252
+teensy_size:    RAM1: variables:10112, code:40720, padding:24816   free for local variables:448640
+teensy_size:    RAM2: variables:12416  free for malloc/new:511872
+Building .pio/build/teensy40/firmware.hex
+========================= [SUCCESS] Took 3.44 seconds =========================

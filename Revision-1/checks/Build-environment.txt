@@ -1,0 +1,13 @@
+Revision 1 final digital checks, December 8, 2026.
+KiCad 10.0.6; native pcbnew API for exact pad positions/sides and zone refill.
+PlatformIO Teensy platform 5.0.0, framework 1.59, C++17.
+Main Teensy 4.1 and line Teensy 4.0. No library dependencies outside the bundled Arduino framework.
+HEX files were compiled with default THEBUS_VALIDATED_DRIVE=0. Retained autonomous code was exercised only in host simulation.
+OpenMV scripts target N6 OpenMV 5.x csi and attrtuple Blob APIs. They were exercised with synthetic objects, not flashed or run on a real N6. Calibrate actual optics first.
+OpenMV API references: https://docs.openmv.io/v5.0.0/library/omv.image.Blob.html and https://docs.openmv.io/v5.0.0/library/omv.csi.html
+Portable commands: python3 checks/run-simulation.py; python3 checks/run-extended.py; python3 checks/run-kicad.py
+KiCad checker is read-only and reports configured rules, including exclusions shown in the project. It does not regenerate CAD/fab files.
+Original layout generators were used only in isolated work trees; historical mutation scripts are not shipped as release commands. Edit delivered native KiCad sources normally and regenerate every derived file after a CAD change.
+AddressSanitizer's macOS initialization failed before any test. See AddressSanitizer.txt. UndefinedBehaviorSanitizer passed all three C++ variants.
+Revision H delivered SHA256SUMS: all 122 entries independently rechecked unchanged before installing I.
+No fabricated board, flash, physical measurement or purchase occurred.
