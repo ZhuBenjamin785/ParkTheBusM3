@@ -9,7 +9,7 @@
 - Line board uses fabrication/line-ring-Gerbers.zip.
 - Companion uses fabrication/compute-expansion-Gerbers.zip; its additional specification is below.
 - For assembly, add the matching BOM.csv, placement.csv, schematic PDF from cad/, and the assembly notes below.
-- BOM.csv quantities are per board. Revision-1-parts.xlsx has two-robot purchasing and assembly totals. There are 87 fitted parts on each main, 193 on each line and 34 on each companion. Direct solder pads, modules wired above the PCBs and mounting hardware are excluded from fitted-part counts.
+- BOM.csv quantities are per board. Revision-1-parts.xlsx has two-robot purchasing and assembly totals. There are 87 fitted parts on each main, 193 on each line and 37 on each companion. Direct solder pads, modules wired above the PCBs and mounting hardware are excluded from fitted-part counts.
 - The three boards together make one robot's PCB set. A prototype build can validate one set before committing to both complete robots. No order has been placed.
 
 ## Fabrication specification
@@ -66,7 +66,7 @@ Five external 100 nF/50 V motor suppression capacitors per robot are included in
 
 Submit fabrication/compute-expansion-Gerbers.zip with its matching BOM, placement CSV and schematic PDF. It uses six layers (F signal/power, In1 GND, In2 signal, In3 signal, In4 GND, B signal), 1.6 mm FR-4, 70 micrometres finished outer copper and at least 35 micrometres inner copper, ENIG, green mask/white legend. The 0.20 mm clearance and 0.30 mm through-via drill are intentional. No filled via-in-pad process is required on the companion. Its native stackup and Gerber job encode 70/35/35/35/35/70 micrometre copper. Dielectric values are nominal; obtain a symmetric 1.6 mm fabrication stack without changing the copper order or weights.
 
-Its assembly BOM has 34 PCB-fitted components. U1/U2/U3 are separately purchased, independently supported wire-connected modules listed in compute-expansion-modules.csv; do not place them as surface-mount parts. All J lands are direct solder points. Main/ring counts remain 87/193; two robots use 628 PCB placements plus module installations. The companion is not a native custom CM5 carrier: high-speed ports are on the purchased CM5-NANO-B.
+Its assembly BOM has 37 PCB-fitted components. U1/U2/U3 are separately purchased, independently supported wire-connected modules listed in compute-expansion-modules.csv; do not place them as surface-mount parts. All J lands are direct solder points. Main/ring counts remain 87/193; two robots use 634 PCB placements plus module installations. The companion is not a native custom CM5 carrier: high-speed ports are on the purchased CM5-NANO-B.
 
 TCA9517A DGK lands follow the manufacturer's 1.4 x 0.45 mm, 0.65 mm-pitch, 4.4 mm row-spacing example. Do not substitute the wider generic land pattern without clearance review. Q1 is TO-220 gate/drain/source; its tab is live drain. D1 cathode connects to source, anode to gate. D2/D3 stripes connect to their positive supply nets. C2 positive is pad 1. D4/D5 pad 1 is cathode/GND.
 

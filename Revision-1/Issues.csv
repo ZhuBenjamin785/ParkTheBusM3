@@ -8,6 +8,8 @@ Fixed,Solder access,Companion minimum wire-land/component-pad gap exceeds 1.1 mm
 Fixed,Powered daughterboard interface,J12 FIRE/3S/GND supplied from separate <=1 A fused protected branch. External driver remains separate.
 Fixed,Compass implementation,"BNO055 NDOF, calibration/quality gates and optional slow gyro correction; existing gyro retained."
 Fixed,Flow implementation,"OTOS pose, status, nonblocking calibration, reset and scale commands; ring SPI port remains available."
+Fixed,Disconnected control harness,Local 10k pull-downs added on FIRE request/permit/charge so disconnected inputs default inactive. Verify dummy-load and supply-order cases.
+Fixed,UART buffer channel assignment,TI crossed pinout corrected: inputs 2/5 to outputs 6/3; checked against datasheet and independent stock symbol. Earlier commit fb588b6 superseded.
 Fixed,Radio status and independent UART,STATE routed to GPIO7; independent CM5 AUX UART retains the ring front-camera path.
 Fixed,Manufacturing consistency,"Three board fab archives, native schematics/PCBs, placement/BOMs and two-robot workbook reconciled."
 Acceptance required,Power and heat,"Rail tolerance/ripple, inrush, Q1/regulator temperatures, TVS regeneration and fuse coordination need actual measurements."

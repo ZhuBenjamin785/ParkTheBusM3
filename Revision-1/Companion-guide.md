@@ -43,6 +43,12 @@ D2 and C2 protect/stabilize the pack input; TVS clamps have pulse ratings. D4/D5
 
 U4 and U8 TCA9517A buffers share their main-side A bus and provide separate isolated B buses: U4 for 3.3 V BNO, U8 for 3.0 V OTOS. The B buses are never joined. They run at 100 kHz and isolate unpowered peripheral rails. Keep wires short. These buffers provide level translation and power-off isolation, not isolation of a stuck-low bus. A failed peripheral can stall the shared main I2C bus; the original gyro/temperature health checks then inhibit driving. Prove this fault path on the first article. Do not connect another offset-buffer B-side directly to its B-side. Optional devices must fit the address, capacitance, current and pull-up budgets. No Linux I2C controller is connected to this bus; the Teensy remains its controller.
 
+## UART buffer pin cross-check
+
+U5 uses TI's crossed channel pinout: pin 2 (1A) receives peripheral TX through R6, and pin 6 (1Y) drives CM5 RX. Pin 5 (2A) receives CM5 TX, and pin 3 (2Y) drives peripheral RX. Pins 1/7 are active-low enables, pin 4 ground and pin 8 CM5 I/O reference. This was checked against TI SCES204Q page 4 and KiCad's independent standard symbol. See checks/UART-pin-crosscheck.txt. The intermediate fb588b6 assignment is superseded; use this corrected complete package and its SHA256SUMS.
+
+Local R14/R15/R16 10 kΩ pull-downs hold FIRE request, drive permit and charge inactive with the main control harness disconnected. R7 also holds the external FIRE line low when its gate is unpowered. Verify connected/disconnected and each supply-order case with dummy loads.
+
 ## Firmware and calibration
 
 Both Teensy images are rebuilt with the new main firmware. The line firmware/protocol and all five motor channels retain their previous behavior. The commissioning image still locks MATCH and holds kicker/charger requests low. Missing companion hardware does not disable the original gyro/encoder path. Optional sensors are disabled at boot.

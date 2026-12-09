@@ -22,7 +22,7 @@ The original gyro, encoders, five motor channels, OpenMV camera paths, line prot
 
 All three boards pass configured KiCad DRC/ERC and schematic parity after zone refill. The main and line PCB files are byte-identical to the prior Revision 1. All assigned companion pins are checked against schematic netlist, actual PCB pads and connection table. Four C++ test variants (ring, commissioning main, retained autonomous main and optional navigation) pass host simulation and UndefinedBehaviorSanitizer. Both Teensy HEX files match final build outputs. OpenMV synthetic initialization/image-selection/CRC tests pass. AddressSanitizer remains unavailable because of macOS runtime initialization failure; it supplies no result.
 
-The companion has 34 PCB-fitted components plus three independently wired module assemblies. Main/ring remain 87/193. Two robots require 628 PCB component placements, plus the two sets of wired modules. Direct wire pads and mounting hardware are excluded. The modules are purchased separately and must not be treated as pick-and-place IC packages. The workbook and separate module-installation BOM distinguish them.
+The companion has 37 PCB-fitted components plus three independently wired module assemblies. Main/ring remain 87/193. Two robots require 634 PCB component placements, plus the two sets of wired modules. Direct wire pads and mounting hardware are excluded. The modules are purchased separately and must not be treated as pick-and-place IC packages. The workbook and separate module-installation BOM distinguish them.
 
 All manufacturing archives, positions, BOMs, wiring, schematic PDFs and CAD are regenerated or byte-preserved as appropriate. See checks/Verification.txt and the individual JSON/text reports. Configured exclusions are documented; many original module symbols are passive, so ERC cannot establish voltage/current or real operation.
 
@@ -62,3 +62,9 @@ The following reviewed hardware changes remain in the unchanged main/ring PCBs a
 Host coverage retains all 544 single-bit line-frame corruptions, camera CRC/sequence/staleness, ADC/calibration, stale inputs, driver wake/STOP, heartbeat service, jog timing/cooldown, current trips, MATCH lockout, thermal identity/threshold resets and expander faults. The optional-navigation variant adds BNO quality/failure/fusion and OTOS calibration/scale/status/staleness checks. These use ideal I/O; physical EMI and timing remain untested.
 
 Optional front-camera strategy fusion and multi-sensor field localization remain development work. LiDAR/ToF behavior, optical alignment and duplicate I2C addressing require installed qualification. The 174.0 mm drive study, nominal 1.50/2.14 mm local gaps and 38.1 mm wheel drawing do not prove whole-robot clearance. Gauge the assembled chassis, wires, handles, marker, camera/mirror, roller and referee hardware.
+
+## Final pinout correction
+
+The final manufacturer/independent-symbol check found and corrected the companion U5 dual-buffer channel assignment. TI specifies inputs 2/5 and outputs 6/3, respectively. The corrected copper routes peripheral TX to CM5 RX and CM5 TX to peripheral RX without output contention. Earlier net-consistency checks alone did not establish this component function. Native schematic pin labels now show IC functions. checks/UART-pin-crosscheck.txt records the independent evidence. Commit fb588b6 is superseded and must not be fabricated; use the final package containing this correction.
+
+Companion R14/R15/R16 provide local inactive bias for FIRE request, permit and charge if the main control harness disconnects. Disconnection and mixed-supply dummy-load tests are explicit physical acceptance cases.

@@ -43,6 +43,6 @@ COMPANION — NOT PERFORMED
 [ ] Radio five-wire pin order/STATE ____ Auxiliary UART loopback ____ READY input ____
 [ ] BNO calibration/sign ____ Magnetic field at idle/load ____ Fusion/rejection/stale tests ____
 [ ] OTOS mounting height/optical path ____ Carpet/strobe data ____ Scale/zero/calibration ____
-[ ] Kicker logic dummy-load truth table ____ Separate driver/energy design reviewed before any energized test.
+[ ] Kicker logic dummy-load truth table ____ Harness disconnect and each supply-order defaults LOW ____ Separate driver/energy design reviewed before any energized test.
 [ ] Full assembled size/height, supports, service access and cooler verified.
 Result / remaining issues / operator / date: ___________________________________

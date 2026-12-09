@@ -1,4 +1,5 @@
-192 companion connections; switch/clamp, power-off buffer, LDO, sensor domains and powered-kicker orders passed
+U5 manufacturer pin functions/channel direction and local disconnected-control pull-downs passed
+198 companion connections; switch/clamp, power-off buffer, LDO, sensor domains and powered-kicker orders passed
 main-control: assembly reference sets, separate drills and 6 copper layers passed
 line-ring: assembly reference sets, separate drills and 4 copper layers passed
 compute-expansion: assembly reference sets, separate drills and 6 copper layers passed
