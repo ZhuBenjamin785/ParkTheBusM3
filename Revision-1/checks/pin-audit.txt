@@ -1,4 +1,3 @@
-main-control 511 numbered pads 87 positions
-line-ring 678 numbered pads 193 positions
-MainPCB 112 110 pin deltas 10 [(('J101', '1'), None, 'GND'), (('J501', 'SH4'), None, 'GND'), (('R19', '1'), 'Start{slash}Stop', 'Start/Stop'), (('R601', '1'), None, '3.3V'), (('R601', '2'), None, '/CM5/GLOBAL_EN'), (('SW2', '2'), 'Start{slash}Stop', 'Start/Stop')]
-LinePCB 212 212 pin deltas 0 []
+Integrated Revision 1: main-control 695 numbered pads, 128 fitted placements; line-ring 678 numbered pads, 193 fitted placements.
+Native PCB, schematic netlist and connections.csv agree. Original 511 main pad-net assignments retained; J23 adds STATE pin 5. Native line board is byte-identical to 30b5e76.
+Legacy 2026 source audit retained: 112 main schematic records / 110 footprints; ten schematic/PCB pin-list deltas. Line 212/212 records, zero pin-list deltas. Original files were not repaired silently. Full records: legacy-pins.csv and Reference-comparison.md.

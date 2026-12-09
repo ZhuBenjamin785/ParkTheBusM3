@@ -1,1 +1,5511 @@
-{"name": "main-control", "parts": [{"ref": "J1", "value": "Teensy 4.1 left wire row", "footprint": "Bus:Wire_main-control_J1", "pins": {"1": ["GND", "GND"], "2": ["0", "CAM_TX"], "3": ["1", "CAM_RX"], "4": ["2", "M1_PWM"], "5": ["3", "M2_PWM"], "6": ["4", "M3_PWM"], "7": ["5", "M4_PWM"], "8": ["6", "M5_PWM"], "9": ["7", "M1_DIR"], "10": ["8", "M2_DIR"], "11": ["9", "M3_DIR"], "12": ["10", "M4_DIR"], "13": ["11", "M5_DIR"], "14": ["12", "HEARTBEAT"], "15": ["3V3", "3V3"], "16": ["24", "M2_EA"], "17": ["25", "M2_EB"], "18": ["26", "M3_EA"], "19": ["27", "M3_EB"], "20": ["28", "AUX_RX7"], "21": ["29", "AUX_TX7"], "22": ["30", "M5_EA"], "23": ["31", "M5_EB"], "24": ["32", "REF_PLAY"]}, "types": {}, "uuid": "8475e5b4-8c1b-5195-b09d-7f988239b785", "x": -24, "y": 29.21, "angle": 0, "back": false}, {"ref": "J2", "value": "Teensy 4.1 right wire row", "footprint": "Bus:Wire_main-control_J2", "pins": {"1": ["5V", "5V"], "2": ["GND", "GND"], "3": ["3V3", "3V3"], "4": ["23", "M1_EB"], "5": ["22", "M1_EA"], "6": ["21", "M5_CS"], "7": ["20", "M4_CS"], "8": ["19", "SCL"], "9": ["18", "SDA"], "10": ["17", "M3_CS"], "11": ["16", "M2_CS"], "12": ["15", "M1_CS"], "13": ["14", "M4_EA"], "14": ["13", "FAN_DRIVE"], "15": ["GND", "GND"], "16": ["41", "DRIVER_FAULT"], "17": ["40", "BALL_GATE"], "18": ["39", "ROLE"], "19": ["38", "BAT_SENSE"], "20": ["37", "M4_EB"], "21": ["36", "FAN_TACH_IN"], "22": ["35", "RING_RX"], "23": ["34", "RING_TX"], "24": ["33", "MCU_ENABLE"]}, "types": {}, "uuid": "e3ece15f-60e1-5d7d-8c27-c658ab55f73a", "x": -8.76, "y": 29.21, "angle": 0, "back": false}, {"ref": "J3", "value": "M1 MOTOR A B", "footprint": "Bus:Motor_AB", "pins": {"1": ["M1_A", "M1_A"], "2": ["M1_B", "M1_B"]}, "types": {}, "uuid": "e9b93968-7ab4-5457-8330-138e5c35455a", "x": -42, "y": 18.2, "angle": 0, "back": false}, {"ref": "J4", "value": "M2 MOTOR A B", "footprint": "Bus:Motor_AB", "pins": {"1": ["M2_A", "M2_A"], "2": ["M2_B", "M2_B"]}, "types": {}, "uuid": "35c3c318-9fc3-524a-9534-a9bf17e311b2", "x": -42, "y": -5.8, "angle": 0, "back": false}, {"ref": "J5", "value": "M3 MOTOR A B", "footprint": "Bus:Motor_AB", "pins": {"1": ["M3_A", "M3_A"], "2": ["M3_B", "M3_B"]}, "types": {}, "uuid": "f1341fcd-9260-5885-ba4b-6e1915d84ddf", "x": -42, "y": -29.8, "angle": 0, "back": false}, {"ref": "J6", "value": "M4 MOTOR A B", "footprint": "Bus:Motor_AB", "pins": {"1": ["M4_A", "M4_A"], "2": ["M4_B", "M4_B"]}, "types": {}, "uuid": "5b63e3a7-425a-5eeb-a916-8c9c908ab247", "x": 0, "y": 20.2, "angle": 0, "back": false}, {"ref": "J7", "value": "M5 MOTOR A B", "footprint": "Bus:Motor_AB", "pins": {"1": ["M5_A", "M5_A"], "2": ["M5_B", "M5_B"]}, "types": {}, "uuid": "6fe3863c-fdb1-512b-bddc-896de7be8d3f", "x": 0, "y": -31.8, "angle": 0, "back": false}, {"ref": "J8", "value": "M1 ENCODER 5V", "footprint": "Bus:Wire4H2.54", "pins": {"1": ["5V", "5V"], "2": ["GND", "GND"], "3": ["M1_EA_RAW", "M1_EA_RAW"], "4": ["M1_EB_RAW", "M1_EB_RAW"]}, "types": {}, "uuid": "3bee1e5f-6734-5e9d-9f0e-74d4d3a552c5", "x": -41, "y": 37, "angle": 0, "back": false}, {"ref": "J9", "value": "M2 ENCODER 5V", "footprint": "Bus:Wire4H2.54", "pins": {"1": ["5V", "5V"], "2": ["GND", "GND"], "3": ["M2_EA_RAW", "M2_EA_RAW"], "4": ["M2_EB_RAW", "M2_EB_RAW"]}, "types": {}, "uuid": "f8d6caf1-0deb-5e5b-b90f-0a1300550db7", "x": -54, "y": 12, "angle": 0, "back": false}, {"ref": "J10", "value": "M3 ENCODER 5V", "footprint": "Bus:Wire4H2.54", "pins": {"1": ["5V", "5V"], "2": ["GND", "GND"], "3": ["M3_EA_RAW", "M3_EA_RAW"], "4": ["M3_EB_RAW", "M3_EB_RAW"]}, "types": {}, "uuid": "3d2421f9-6cbd-543e-8ced-f43cb7f494e5", "x": -41, "y": -36, "angle": 0, "back": false}, {"ref": "J11", "value": "M4 ENCODER 5V", "footprint": "Bus:Wire4H2.54", "pins": {"1": ["5V", "5V"], "2": ["GND", "GND"], "3": ["M4_EA_RAW", "M4_EA_RAW"], "4": ["M4_EB_RAW", "M4_EB_RAW"]}, "types": {}, "uuid": "32c13a30-6fa8-59b9-8c9a-f0ee136b44b4", "x": -2, "y": 40, "angle": 0, "back": false}, {"ref": "J12", "value": "M5 ENCODER 5V", "footprint": "Bus:Wire4H2.54", "pins": {"1": ["5V", "5V"], "2": ["GND", "GND"], "3": ["M5_EA_RAW", "M5_EA_RAW"], "4": ["M5_EB_RAW", "M5_EB_RAW"]}, "types": {}, "uuid": "fdee3a58-66c1-501f-865f-16a27c73ec48", "x": 0, "y": -40, "angle": 0, "back": false}, {"ref": "J13", "value": "5V LOGIC INPUT", "footprint": "Bus:Wire2H3.5", "pins": {"1": ["5V", "5V"], "2": ["GND", "GND"]}, "types": {}, "uuid": "b92ee261-d50b-5ffc-9174-a62833caae71", "x": -18, "y": 48, "angle": 0, "back": false}, {"ref": "J14", "value": "OPENMV UART ONLY", "footprint": "Bus:Wire3H2.54", "pins": {"1": ["GND", "GND"], "2": ["CAM_RX", "CAM_RX"], "3": ["CAM_TX", "CAM_TX"]}, "types": {}, "uuid": "05c69e9c-a212-5042-a886-15847220bbf2", "x": -4, "y": 13, "angle": 0, "back": false}, {"ref": "J15", "value": "IMU 3V3", "footprint": "Bus:Wire4H2.54", "pins": {"1": ["3V3", "3V3"], "2": ["GND", "GND"], "3": ["SDA", "SDA"], "4": ["SCL", "SCL"]}, "types": {}, "uuid": "dc29b199-7aaf-5337-820f-45e0f47e18c9", "x": -4, "y": 6, "angle": 0, "back": false}, {"ref": "J16", "value": "LINE UART 6", "footprint": "Bus:Wire6H2.54", "pins": {"1": ["5V", "5V"], "2": ["GND", "GND"], "3": ["NC", null], "4": ["NC", null], "5": ["RING_TX", "RING_TX"], "6": ["RING_RX", "RING_RX"]}, "types": {}, "uuid": "b27b26bd-6957-5e9d-8c4a-5a3f9b684ce1", "x": -4, "y": 0, "angle": 0, "back": false}, {"ref": "J17", "value": "REFEREE GPIO", "footprint": "Bus:Wire2H2.54", "pins": {"1": ["GND", "GND"], "2": ["REF_RAW", "REF_RAW"]}, "types": {}, "uuid": "b8fa79e6-718a-556f-9dbc-0408e8bd73db", "x": -4, "y": -20, "angle": 0, "back": false}, {"ref": "J18", "value": "BATTERY MONITOR", "footprint": "Bus:Wire2H3.5", "pins": {"1": ["VBAT_SENSE_IN", "VBAT_SENSE_IN"], "2": ["GND", "GND"]}, "types": {}, "uuid": "c7fdee40-21fc-5d05-bc52-f25900a12dd3", "x": -23, "y": -34, "angle": 0, "back": false}, {"ref": "J19", "value": "SERVICE GND HB RUN FAULT", "footprint": "Bus:Wire4H2.54", "pins": {"1": ["GND", "GND"], "2": ["HEARTBEAT", "HEARTBEAT"], "3": ["RUN_OK", "RUN_OK"], "4": ["DRIVER_FAULT", "DRIVER_FAULT"]}, "types": {}, "uuid": "040d0646-67ac-5749-a9a5-311502f1460a", "x": -20, "y": -46, "angle": 0, "back": false}, {"ref": "U1", "value": "SN74LVC1G08DBVR", "footprint": "Package_TO_SOT_SMD:SOT-23-5", "pins": {"1": ["A", "REF_PLAY"], "2": ["B", "MCU_ENABLE"], "3": ["GND", "GND"], "4": ["Y", "RUN_OK"], "5": ["VCC", "3V3"]}, "types": {"1": "input", "2": "input", "4": "output"}, "uuid": "ee00d837-5837-5a88-9704-8e51b3273a3e", "x": -2, "y": -8, "angle": 0, "back": false}, {"ref": "U2", "value": "SN74LVC245APWR", "footprint": "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm", "pins": {"1": ["DIR", "3V3"], "10": ["GND", "GND"], "19": ["OE", "GND"], "20": ["VCC", "3V3"], "2": ["A1", "M1_EA_RAW"], "18": ["B1", "M1_EA"], "3": ["A2", "M1_EB_RAW"], "17": ["B2", "M1_EB"], "4": ["A3", "M2_EA_RAW"], "16": ["B3", "M2_EA"], "5": ["A4", "M2_EB_RAW"], "15": ["B4", "M2_EB"], "6": ["A5", "M3_EA_RAW"], "14": ["B5", "M3_EA"], "7": ["A6", "M3_EB_RAW"], "13": ["B6", "M3_EB"], "8": ["A7", "M4_EA_RAW"], "12": ["B7", "M4_EA"], "9": ["A8", "M4_EB_RAW"], "11": ["B8", "M4_EB"]}, "types": {"2": "input", "3": "input", "4": "input", "5": "input", "6": "input", "7": "input", "8": "input", "9": "input"}, "uuid": "ca58a47d-552d-528e-a90a-c0bb155a2133", "x": -16, "y": 8, "angle": 0, "back": true}, {"ref": "U3", "value": "SN74LVC245APWR", "footprint": "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm", "pins": {"1": ["DIR", "3V3"], "10": ["GND", "GND"], "19": ["OE", "GND"], "20": ["VCC", "3V3"], "2": ["A1", "M5_EA_RAW"], "18": ["B1", "M5_EA"], "3": ["A2", "M5_EB_RAW"], "17": ["B2", "M5_EB"], "4": ["A3", "GND"], "16": ["B3", null], "5": ["A4", "GND"], "15": ["B4", null], "6": ["A5", "GND"], "14": ["B5", null], "7": ["A6", "GND"], "13": ["B6", null], "8": ["A7", "GND"], "12": ["B7", null], "9": ["A8", "GND"], "11": ["B8", null]}, "types": {"2": "input", "3": "input", "4": "input", "5": "input", "6": "input", "7": "input", "8": "input", "9": "input"}, "uuid": "468a3bc7-f5ca-5710-9ecb-43a8f8ecfab3", "x": -16, "y": -10, "angle": 0, "back": true}, {"ref": "R1", "value": "10k", "footprint": "Resistor_SMD:R_0805_2012Metric", "pins": {"1": ["1", "REF_PLAY"], "2": ["2", "GND"]}, "types": {}, "uuid": "f68d6409-1dca-59e1-8692-5c224feb8609", "x": -2, "y": -11, "angle": 0, "back": false}, {"ref": "R2", "value": "10k", "footprint": "Resistor_SMD:R_0805_2012Metric", "pins": {"1": ["1", "MCU_ENABLE"], "2": ["2", "GND"]}, "types": {}, "uuid": "00ce6d74-3931-5e02-b221-b76ec2f79669", "x": -2, "y": -14, "angle": 0, "back": false}, {"ref": "R3", "value": "10k", "footprint": "Resistor_SMD:R_0805_2012Metric", "pins": {"1": ["1", "DRIVE_ENABLE"], "2": ["2", "GND"]}, "types": {}, "uuid": "e7ee69d6-039d-57be-902a-3748022b857b", "x": 7, "y": -12, "angle": 0, "back": false}, {"ref": "R4", "value": "10k", "footprint": "Resistor_SMD:R_0805_2012Metric", "pins": {"1": ["1", "DRIVER_FAULT"], "2": ["2", "3V3"]}, "types": {}, "uuid": "43215aed-622f-5d94-b57f-476d33611048", "x": 12, "y": -12, "angle": 0, "back": false}, {"ref": "R5", "value": "180k 1%", "footprint": "Resistor_SMD:R_0805_2012Metric", "pins": {"1": ["1", "VBAT_SENSE_IN"], "2": ["2", "BAT_SENSE"]}, "types": {}, "uuid": "e5e48ffc-3419-5e50-9d03-647ebe23215f", "x": -19, "y": -39, "angle": 0, "back": false}, {"ref": "R6", "value": "27k 1%", "footprint": "Resistor_SMD:R_0805_2012Metric", "pins": {"1": ["1", "BAT_SENSE"], "2": ["2", "GND"]}, "types": {}, "uuid": "9be29a76-3853-5b7d-9adb-5e59ce3e66e4", "x": -14, "y": -39, "angle": 0, "back": false}, {"ref": "C1", "value": "100n 16V", "footprint": "Capacitor_SMD:C_0805_2012Metric", "pins": {"1": ["1", "3V3"], "2": ["2", "GND"]}, "types": {}, "uuid": "27bbee67-7a14-5694-afaf-f34ba7d363c9", "x": -2, "y": -5, "angle": 0, "back": false}, {"ref": "C2", "value": "100n 16V", "footprint": "Capacitor_SMD:C_0805_2012Metric", "pins": {"1": ["1", "BAT_SENSE"], "2": ["2", "GND"]}, "types": {}, "uuid": "96053774-db0d-5230-9f24-3d8433191bd3", "x": -9, "y": -39, "angle": 0, "back": false}, {"ref": "C3", "value": "10u 10V", "footprint": "Capacitor_SMD:C_0805_2012Metric", "pins": {"1": ["1", "5V"], "2": ["2", "GND"]}, "types": {}, "uuid": "1cca9a22-0fa4-5713-92c1-9e562675333d", "x": -15, "y": 34, "angle": 0, "back": false}, {"ref": "C4", "value": "10u 10V", "footprint": "Capacitor_SMD:C_0805_2012Metric", "pins": {"1": ["1", "3V3"], "2": ["2", "GND"]}, "types": {}, "uuid": "60ecac67-79da-5d2f-8457-6268b37e546c", "x": -10, "y": 34, "angle": 0, "back": false}, {"ref": "C5", "value": "100n 16V", "footprint": "Capacitor_SMD:C_0805_2012Metric", "pins": {"1": ["1", "3V3"], "2": ["2", "GND"]}, "types": {}, "uuid": "c7360acf-5257-5b01-965d-8efcdd0f250b", "x": -17, "y": 11, "angle": 0, "back": false}, {"ref": "C6", "value": "100n 16V", "footprint": "Capacitor_SMD:C_0805_2012Metric", "pins": {"1": ["1", "3V3"], "2": ["2", "GND"]}, "types": {}, "uuid": "c4efdd17-1b58-50b5-b464-d95c946ca6a7", "x": -17, "y": -7, "angle": 0, "back": false}, {"ref": "U4", "value": "SN74LVC1G123DCTR", "footprint": "Package_SO:SSOP-8_2.95x2.8mm_P0.65mm", "pins": {"1": ["A", "GND"], "2": ["B", "HEARTBEAT"], "3": ["CLR_N", "RUN_OK"], "4": ["GND", "GND"], "5": ["Q", "DRIVE_ENABLE"], "6": ["CEXT", "TIME_C"], "7": ["RC", "TIME_RC"], "8": ["VCC", "3V3"]}, "types": {"1": "input", "2": "input", "3": "input", "5": "output"}, "uuid": "e0d2fc43-a1f3-5a60-b59b-de8d6ae40796", "x": 7, "y": -7, "angle": 0, "back": false}, {"ref": "C7", "value": "100n 16V", "footprint": "Capacitor_SMD:C_0805_2012Metric", "pins": {"1": ["1", "3V3"], "2": ["2", "GND"]}, "types": {}, "uuid": "3680b541-e4ae-5902-ada2-d40b323e59ff", "x": 7, "y": -3.7, "angle": 0, "back": false}, {"ref": "C8", "value": "100n X7R 100V", "footprint": "Capacitor_SMD:C_0805_2012Metric", "pins": {"1": ["1", "TIME_C"], "2": ["2", "TIME_RC"]}, "types": {}, "uuid": "0f1b9bf0-455b-57dd-8c43-e884d9e8e4bb", "x": 12, "y": -7, "angle": 90, "back": false}, {"ref": "R7", "value": "100k 1%", "footprint": "Resistor_SMD:R_0805_2012Metric", "pins": {"1": ["1", "TIME_RC"], "2": ["2", "3V3"]}, "types": {}, "uuid": "56578fb5-f4bb-5978-9f12-6593de95dfc4", "x": 12, "y": -4, "angle": 0, "back": false}, {"ref": "R8", "value": "10k", "footprint": "Resistor_SMD:R_0805_2012Metric", "pins": {"1": ["1", "HEARTBEAT"], "2": ["2", "GND"]}, "types": {}, "uuid": "ce1389a4-d5f3-5372-85be-0d111fadd1d0", "x": 3, "y": -12, "angle": 0, "back": false}, {"ref": "J20", "value": "LOCAL RUN CONTACT", "footprint": "Bus:Wire2V2.54", "pins": {"1": ["REF_RAW", "REF_RAW"], "2": ["REF_PLAY", "REF_PLAY"]}, "types": {}, "uuid": "edcb3186-6748-53bc-b567-7bc20b364501", "x": 51, "y": 8, "angle": 90, "back": false}, {"ref": "J21", "value": "ROLE STRAP", "footprint": "Bus:Wire2H2.54", "pins": {"1": ["ROLE", "ROLE"], "2": ["GND", "GND"]}, "types": {}, "uuid": "91004261-e816-56e7-a51d-c0310341c7b7", "x": 10, "y": 14, "angle": 0, "back": false}, {"ref": "J22", "value": "BALL GATE", "footprint": "Bus:Wire3V2.54", "pins": {"1": ["3V3", "3V3"], "2": ["BALL_GATE", "BALL_GATE"], "3": ["GND", "GND"]}, "types": {}, "uuid": "821252f4-3f53-50d2-af7b-69ffada72a2b", "x": 52, "y": -8, "angle": 90, "back": false}, {"ref": "J23", "value": "RADIO UART7 4 WIRES", "footprint": "Bus:Wire4H2.54", "pins": {"1": ["5V", "5V"], "2": ["GND", "GND"], "3": ["AUX_RX7", "AUX_RX7"], "4": ["AUX_TX7", "AUX_TX7"]}, "types": {}, "uuid": "645dcda6-31e9-5158-94f2-ed18d154eeda", "x": -30, "y": 42, "angle": 0, "back": false}, {"ref": "R9", "value": "10k 1%", "footprint": "Resistor_SMD:R_0805_2012Metric", "pins": {"1": ["1", "ROLE"], "2": ["2", "3V3"]}, "types": {}, "uuid": "a1ab2a31-002f-5bc8-a4f7-35ed9c971286", "x": 13, "y": 9, "angle": 0, "back": false}, {"ref": "R10", "value": "10k 1%", "footprint": "Resistor_SMD:R_0805_2012Metric", "pins": {"1": ["1", "BALL_GATE"], "2": ["2", "3V3"]}, "types": {}, "uuid": "46f4cb38-81f3-5b71-a9ca-afa4ef51c1b0", "x": 49, "y": -14, "angle": 0, "back": false}, {"ref": "J29", "uuid": "4a7d4ee9-bd20-5c42-9499-e14b26cb2986", "types": {}, "value": "5V TP", "footprint": "Bus:Wire2H2.54", "x": -7, "y": 49, "pins": {"1": ["5V", "5V"], "2": ["GND", "GND"]}}, {"ref": "J30", "uuid": "5eadbaac-61f1-53ad-b01c-b2aa9bdce1ee", "types": {}, "value": "3V3 TP", "footprint": "Bus:Wire2H2.54", "x": 2, "y": 49, "pins": {"1": ["3V3", "3V3"], "2": ["GND", "GND"]}}, {"ref": "J31", "uuid": "1c70630b-03b4-54f5-986b-700ccf4f61e9", "types": {}, "value": "METER", "footprint": "Bus:Wire2H2.54", "x": -31, "y": -41, "pins": {"1": ["VBAT_SENSE_IN", "VBAT_SENSE_IN"], "2": ["GND", "GND"]}}, {"ref": "J32", "uuid": "57505184-b744-512b-953f-fa210f1eb7af", "types": {}, "value": "FAN 5V", "footprint": "Bus:Wire2H2.54", "x": -25, "y": 50, "pins": {"1": ["5V", "5V"], "2": ["GND", "GND"]}}, {"ref": "J33", "uuid": "7f20ec8a-b548-514b-a91e-4c2583abd782", "types": {}, "value": "DIAG", "footprint": "Bus:Wire6H2.54", "x": -4, "y": -35, "pins": {"1": ["GND", "GND"], "2": ["VREF", "VREF"], "3": ["DRIVE_ENABLE", "DRIVE_ENABLE"], "4": ["DRIVER_FAULT", "DRIVER_FAULT"], "5": ["BAT_SENSE", "BAT_SENSE"], "6": ["HEARTBEAT", "HEARTBEAT"]}}, {"ref": "J34", "uuid": "12285f0d-578b-5310-92f2-228ab93897e0", "types": {}, "value": "I2C", "footprint": "Bus:Wire4H2.54", "x": 9, "y": 44, "pins": {"1": ["3V3", "3V3"], "2": ["GND", "GND"], "3": ["SDA", "SDA"], "4": ["SCL", "SCL"]}}, {"ref": "J24", "uuid": "d5da312c-1901-5782-aa0a-277d416b4f9f", "types": {}, "value": "M1 FUSED INPUT", "footprint": "Bus:Fused_VM", "x": -28.2, "y": 22.9, "pins": {"1": ["M1_VM", "M1_VM"], "2": ["GND", "GND"]}}, {"ref": "U5", "uuid": "7fd4e65a-e6a2-52bc-8d92-92f5e7b03696", "types": {"1": "input", "2": "input", "3": "input", "4": "open_collector", "5": "input", "6": "output", "7": "input", "8": "output", "9": "power_in", "10": "output", "11": "passive", "12": "passive", "13": "passive", "14": "passive", "15": "power_in", "16": "input", "17": "power_in"}, "value": "DRV8874PWPR", "footprint": "Bus:DRV8874_PWP", "x": -39, "y": 24, "pins": {"1": ["EN", "M1_PWM"], "2": ["PH", "M1_DIR"], "3": ["nSLEEP", "DRIVE_ENABLE"], "4": ["nFAULT", "DRIVER_FAULT"], "5": ["VREF", "VREF"], "6": ["IPROPI", "M1_CS"], "7": ["IMODE", "GND"], "8": ["OUT1", "M1_A"], "9": ["PGND", "GND"], "10": ["OUT2", "M1_B"], "11": ["VM", "M1_VM"], "12": ["VCP", "M1_VCP"], "13": ["CPH", "M1_CPH"], "14": ["CPL", "M1_CPL"], "15": ["GND", "GND"], "16": ["PMODE", "GND"], "17": ["EP", "GND"]}}, {"ref": "C10", "uuid": "2ecc5d86-0513-583a-a360-bb69703b5830", "types": {}, "value": "22n 50V", "footprint": "Bus:C0603V", "x": -34.05, "y": 25.799999999999997, "pins": {"1": ["M1_CPL", "M1_CPL"], "2": ["M1_CPH", "M1_CPH"]}}, {"ref": "C11", "uuid": "f87d1d1b-7516-512c-9c21-b37234a095dd", "types": {}, "value": "100n 50V", "footprint": "Bus:C0603V", "x": -32.5, "y": 23.974999999999994, "pins": {"1": ["M1_VCP", "M1_VCP"], "2": ["M1_VM", "M1_VM"]}}, {"ref": "C12", "uuid": "9bf29c94-9218-5ac6-8c6a-1d2f25684145", "types": {}, "value": "100n 50V", "footprint": "Bus:C0603V", "x": -30.8, "y": 23.975, "pins": {"1": ["GND", "GND"], "2": ["M1_VM", "M1_VM"]}}, {"ref": "C13", "uuid": "3263afdf-b38e-5096-aee7-4c3d16105377", "types": {}, "value": "100u 35V", "footprint": "Bus:Bulk_D6.3", "x": -36.5, "y": 31, "pins": {"1": ["M1_VM", "M1_VM"], "2": ["GND", "GND"]}}, {"ref": "R14", "uuid": "3eada2f8-18b2-5e9a-b2fc-88573c7cc16e", "types": {}, "value": "2k49 1%", "footprint": "Bus:R0805", "x": -45.55, "y": 23.025, "pins": {"1": ["GND", "GND"], "2": ["M1_CS", "M1_CS"]}}, {"ref": "J25", "uuid": "774c5e80-bb52-5c9a-b9da-116d42bc191d", "types": {}, "value": "M2 FUSED INPUT", "footprint": "Bus:Fused_VM", "x": -28.2, "y": -1.1, "pins": {"1": ["M2_VM", "M2_VM"], "2": ["GND", "GND"]}}, {"ref": "U6", "uuid": "71a7e301-30fb-513f-a13f-e96f6629842c", "types": {"1": "input", "2": "input", "3": "input", "4": "open_collector", "5": "input", "6": "output", "7": "input", "8": "output", "9": "power_in", "10": "output", "11": "passive", "12": "passive", "13": "passive", "14": "passive", "15": "power_in", "16": "input", "17": "power_in"}, "value": "DRV8874PWPR", "footprint": "Bus:DRV8874_PWP", "x": -39, "y": 0, "pins": {"1": ["EN", "M2_PWM"], "2": ["PH", "M2_DIR"], "3": ["nSLEEP", "DRIVE_ENABLE"], "4": ["nFAULT", "DRIVER_FAULT"], "5": ["VREF", "VREF"], "6": ["IPROPI", "M2_CS"], "7": ["IMODE", "GND"], "8": ["OUT1", "M2_A"], "9": ["PGND", "GND"], "10": ["OUT2", "M2_B"], "11": ["VM", "M2_VM"], "12": ["VCP", "M2_VCP"], "13": ["CPH", "M2_CPH"], "14": ["CPL", "M2_CPL"], "15": ["GND", "GND"], "16": ["PMODE", "GND"], "17": ["EP", "GND"]}}, {"ref": "C14", "uuid": "995d47d5-857e-517c-9f4c-b75388d33a8e", "types": {}, "value": "22n 50V", "footprint": "Bus:C0603V", "x": -34.05, "y": 1.7999999999999972, "pins": {"1": ["M2_CPL", "M2_CPL"], "2": ["M2_CPH", "M2_CPH"]}}, {"ref": "C15", "uuid": "be0c5585-6c93-5ce7-be4f-608b07b440c2", "types": {}, "value": "100n 50V", "footprint": "Bus:C0603V", "x": -32.5, "y": -0.025000000000005684, "pins": {"1": ["M2_VCP", "M2_VCP"], "2": ["M2_VM", "M2_VM"]}}, {"ref": "C16", "uuid": "24992f57-c459-5543-8ab6-ac7240ee3a45", "types": {}, "value": "100n 50V", "footprint": "Bus:C0603V", "x": -30.8, "y": -0.025, "pins": {"1": ["GND", "GND"], "2": ["M2_VM", "M2_VM"]}}, {"ref": "C17", "uuid": "df064ebd-fb74-5a26-914e-8dfe4698611a", "types": {}, "value": "100u 35V", "footprint": "Bus:Bulk_D6.3", "x": -36.5, "y": 7, "pins": {"1": ["M2_VM", "M2_VM"], "2": ["GND", "GND"]}}, {"ref": "R15", "uuid": "5651e01a-c66c-52b4-a241-95a776e69acc", "types": {}, "value": "2k49 1%", "footprint": "Bus:R0805", "x": -45.55, "y": -0.975, "pins": {"1": ["GND", "GND"], "2": ["M2_CS", "M2_CS"]}}, {"ref": "J26", "uuid": "8340f175-1a56-501d-90fc-afb74a3934dd", "types": {}, "value": "M3 FUSED INPUT", "footprint": "Bus:Fused_VM", "x": -28.2, "y": -25.1, "pins": {"1": ["M3_VM", "M3_VM"], "2": ["GND", "GND"]}}, {"ref": "U7", "uuid": "835c3793-3de2-5372-9884-e54c870fa47e", "types": {"1": "input", "2": "input", "3": "input", "4": "open_collector", "5": "input", "6": "output", "7": "input", "8": "output", "9": "power_in", "10": "output", "11": "passive", "12": "passive", "13": "passive", "14": "passive", "15": "power_in", "16": "input", "17": "power_in"}, "value": "DRV8874PWPR", "footprint": "Bus:DRV8874_PWP", "x": -39, "y": -24, "pins": {"1": ["EN", "M3_PWM"], "2": ["PH", "M3_DIR"], "3": ["nSLEEP", "DRIVE_ENABLE"], "4": ["nFAULT", "DRIVER_FAULT"], "5": ["VREF", "VREF"], "6": ["IPROPI", "M3_CS"], "7": ["IMODE", "GND"], "8": ["OUT1", "M3_A"], "9": ["PGND", "GND"], "10": ["OUT2", "M3_B"], "11": ["VM", "M3_VM"], "12": ["VCP", "M3_VCP"], "13": ["CPH", "M3_CPH"], "14": ["CPL", "M3_CPL"], "15": ["GND", "GND"], "16": ["PMODE", "GND"], "17": ["EP", "GND"]}}, {"ref": "C18", "uuid": "22ef68e4-5267-5e37-b154-b6635cac71f7", "types": {}, "value": "22n 50V", "footprint": "Bus:C0603V", "x": -34.05, "y": -22.200000000000003, "pins": {"1": ["M3_CPL", "M3_CPL"], "2": ["M3_CPH", "M3_CPH"]}}, {"ref": "C19", "uuid": "140bb078-940c-53a0-9f3b-85925e85782e", "types": {}, "value": "100n 50V", "footprint": "Bus:C0603V", "x": -32.5, "y": -24.025000000000006, "pins": {"1": ["M3_VCP", "M3_VCP"], "2": ["M3_VM", "M3_VM"]}}, {"ref": "C20", "uuid": "647550ea-0130-5fa0-a10c-574ad8230e8b", "types": {}, "value": "100n 50V", "footprint": "Bus:C0603V", "x": -30.8, "y": -24.025, "pins": {"1": ["GND", "GND"], "2": ["M3_VM", "M3_VM"]}}, {"ref": "C21", "uuid": "30d381ec-4717-557c-99e0-b1322b7b9545", "types": {}, "value": "100u 35V", "footprint": "Bus:Bulk_D6.3", "x": -36.5, "y": -17, "pins": {"1": ["M3_VM", "M3_VM"], "2": ["GND", "GND"]}}, {"ref": "R16", "uuid": "c61f8bda-67b8-5952-a65d-689cdf5af2a0", "types": {}, "value": "2k49 1%", "footprint": "Bus:R0805", "x": -45.55, "y": -24.975, "pins": {"1": ["GND", "GND"], "2": ["M3_CS", "M3_CS"]}}, {"ref": "J27", "uuid": "4944e4f1-b189-5dce-b8ab-02f7bb77109b", "types": {}, "value": "M4 FUSED INPUT", "footprint": "Bus:Fused_VM", "x": 13.8, "y": 24.9, "pins": {"1": ["M4_VM", "M4_VM"], "2": ["GND", "GND"]}}, {"ref": "U8", "uuid": "937b6f59-9f56-54fa-b5b5-54de601a5419", "types": {"1": "input", "2": "input", "3": "input", "4": "open_collector", "5": "input", "6": "output", "7": "input", "8": "output", "9": "power_in", "10": "output", "11": "passive", "12": "passive", "13": "passive", "14": "passive", "15": "power_in", "16": "input", "17": "power_in"}, "value": "DRV8874PWPR", "footprint": "Bus:DRV8874_PWP", "x": 3, "y": 26, "pins": {"1": ["EN", "M4_PWM"], "2": ["PH", "M4_DIR"], "3": ["nSLEEP", "DRIVE_ENABLE"], "4": ["nFAULT", "DRIVER_FAULT"], "5": ["VREF", "VREF"], "6": ["IPROPI", "M4_CS"], "7": ["IMODE", "GND"], "8": ["OUT1", "M4_A"], "9": ["PGND", "GND"], "10": ["OUT2", "M4_B"], "11": ["VM", "M4_VM"], "12": ["VCP", "M4_VCP"], "13": ["CPH", "M4_CPH"], "14": ["CPL", "M4_CPL"], "15": ["GND", "GND"], "16": ["PMODE", "GND"], "17": ["EP", "GND"]}}, {"ref": "C22", "uuid": "73e68ef0-d972-558e-85f4-681a998ff44b", "types": {}, "value": "22n 50V", "footprint": "Bus:C0603V", "x": 7.950000000000003, "y": 27.799999999999997, "pins": {"1": ["M4_CPL", "M4_CPL"], "2": ["M4_CPH", "M4_CPH"]}}, {"ref": "C23", "uuid": "59b96dea-ad94-551e-92d4-d7698b270f36", "types": {}, "value": "100n 50V", "footprint": "Bus:C0603V", "x": 9.5, "y": 25.974999999999994, "pins": {"1": ["M4_VCP", "M4_VCP"], "2": ["M4_VM", "M4_VM"]}}, {"ref": "C24", "uuid": "b050f71b-23ae-551c-9f83-548c60785bfe", "types": {}, "value": "100n 50V", "footprint": "Bus:C0603V", "x": 11.2, "y": 25.975, "pins": {"1": ["GND", "GND"], "2": ["M4_VM", "M4_VM"]}}, {"ref": "C25", "uuid": "a20d1eee-1ddb-550f-93d5-dd444b09be11", "types": {}, "value": "100u 35V", "footprint": "Bus:Bulk_D6.3", "x": 5.5, "y": 33, "pins": {"1": ["M4_VM", "M4_VM"], "2": ["GND", "GND"]}}, {"ref": "R17", "uuid": "16a5c5ff-01aa-5bd2-ba8e-f58d0f14d8e5", "types": {}, "value": "2k49 1%", "footprint": "Bus:R0805", "x": -3.55, "y": 25.025, "pins": {"1": ["GND", "GND"], "2": ["M4_CS", "M4_CS"]}}, {"ref": "J28", "uuid": "0275bcd0-4119-55af-a63a-77c3d138ade8", "types": {}, "value": "M5 FUSED INPUT", "footprint": "Bus:Fused_VM", "x": 13.8, "y": -27.1, "pins": {"1": ["M5_VM", "M5_VM"], "2": ["GND", "GND"]}}, {"ref": "U9", "uuid": "48ca8305-bd4b-5493-a9cd-664ba92dcb73", "types": {"1": "input", "2": "input", "3": "input", "4": "open_collector", "5": "input", "6": "output", "7": "input", "8": "output", "9": "power_in", "10": "output", "11": "passive", "12": "passive", "13": "passive", "14": "passive", "15": "power_in", "16": "input", "17": "power_in"}, "value": "DRV8874PWPR", "footprint": "Bus:DRV8874_PWP", "x": 3, "y": -26, "pins": {"1": ["EN", "M5_PWM"], "2": ["PH", "M5_DIR"], "3": ["nSLEEP", "DRIVE_ENABLE"], "4": ["nFAULT", "DRIVER_FAULT"], "5": ["VREF", "VREF"], "6": ["IPROPI", "M5_CS"], "7": ["IMODE", "GND"], "8": ["OUT1", "M5_A"], "9": ["PGND", "GND"], "10": ["OUT2", "M5_B"], "11": ["VM", "M5_VM"], "12": ["VCP", "M5_VCP"], "13": ["CPH", "M5_CPH"], "14": ["CPL", "M5_CPL"], "15": ["GND", "GND"], "16": ["PMODE", "GND"], "17": ["EP", "GND"]}}, {"ref": "C26", "uuid": "38cc723e-4e02-5904-889f-72b05ea67672", "types": {}, "value": "22n 50V", "footprint": "Bus:C0603V", "x": 7.950000000000003, "y": -24.200000000000003, "pins": {"1": ["M5_CPL", "M5_CPL"], "2": ["M5_CPH", "M5_CPH"]}}, {"ref": "C27", "uuid": "2cbada62-121f-56fa-96b1-fef2c5d56309", "types": {}, "value": "100n 50V", "footprint": "Bus:C0603V", "x": 9.5, "y": -26.025000000000006, "pins": {"1": ["M5_VCP", "M5_VCP"], "2": ["M5_VM", "M5_VM"]}}, {"ref": "C28", "uuid": "2b3b3ec4-338e-523e-ba21-20df8801059e", "types": {}, "value": "100n 50V", "footprint": "Bus:C0603V", "x": 11.2, "y": -26.025, "pins": {"1": ["GND", "GND"], "2": ["M5_VM", "M5_VM"]}}, {"ref": "C29", "uuid": "c10b07a2-50cd-520a-8573-769b3c8f9660", "types": {}, "value": "100u 35V", "footprint": "Bus:Bulk_D6.3", "x": 5.5, "y": -19, "pins": {"1": ["M5_VM", "M5_VM"], "2": ["GND", "GND"]}}, {"ref": "R18", "uuid": "2902f29d-21c1-54f7-8bcf-b77c69242818", "types": {}, "value": "1k21 1%", "footprint": "Bus:R0805", "x": -3.55, "y": -26.975, "pins": {"1": ["GND", "GND"], "2": ["M5_CS", "M5_CS"]}}, {"ref": "R12", "uuid": "fb772928-11f8-5897-b25b-ef768ce0af50", "types": {}, "value": "2k 1%", "footprint": "Bus:R0805", "x": 12, "y": 5, "pins": {"1": ["3V3", "3V3"], "2": ["VREF", "VREF"]}}, {"ref": "R13", "uuid": "5182ed0e-b39d-5356-a8f0-0b7276ab9e33", "types": {}, "value": "1k 1%", "footprint": "Bus:R0805", "x": 12, "y": 2, "pins": {"1": ["VREF", "VREF"], "2": ["GND", "GND"]}}, {"ref": "C9", "uuid": "b9200af1-8fa5-579a-8b4f-d99a1fdcadde", "types": {}, "value": "100n 16V", "footprint": "Bus:C0805", "x": 12, "y": -1, "pins": {"1": ["VREF", "VREF"], "2": ["GND", "GND"]}}, {"ref": "D1", "uuid": "b9bb0560-ab9f-4768-b167-188a22e795e0", "types": {}, "value": "SMBJ13A", "footprint": "Diode_SMD:D_SMB", "x": -34.55, "y": 27.799999999999997, "pins": {"1": ["K", "M1_VM"], "2": ["A", "GND"]}}, {"ref": "D2", "uuid": "eed19142-115a-4553-b8ad-0391c08bd6b1", "types": {}, "value": "SMBJ13A", "footprint": "Diode_SMD:D_SMB", "x": -34.55, "y": 3.799999999999997, "pins": {"1": ["K", "M2_VM"], "2": ["A", "GND"]}}, {"ref": "D3", "uuid": "5b706430-a9e8-4d48-9615-e233d294689b", "types": {}, "value": "SMBJ13A", "footprint": "Diode_SMD:D_SMB", "x": -34.55, "y": -20.200000000000003, "pins": {"1": ["K", "M3_VM"], "2": ["A", "GND"]}}, {"ref": "D4", "uuid": "672aeba7-143a-4028-ac3c-cb77626cbe4d", "types": {}, "value": "SMBJ13A", "footprint": "Diode_SMD:D_SMB", "x": 7.450000000000003, "y": 29.799999999999997, "pins": {"1": ["K", "M4_VM"], "2": ["A", "GND"]}}, {"ref": "D5", "uuid": "882cc260-f23f-4714-934e-aa26b79e4d8d", "types": {}, "value": "SMBJ13A", "footprint": "Diode_SMD:D_SMB", "x": 7.450000000000003, "y": -22.200000000000003, "pins": {"1": ["K", "M5_VM"], "2": ["A", "GND"]}}, {"ref": "U10", "uuid": "e2e2c344-847a-4ff2-b593-0bffcf2e97ff", "value": "TMP1075DR", "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm", "x": -45, "y": 30, "types": {}, "pins": {"1": ["SDA", "SDA"], "2": ["SCL", "SCL"], "3": ["DRIVER_FAULT", "DRIVER_FAULT"], "4": ["GND", "GND"], "5": ["GND", "GND"], "6": ["GND", "GND"], "7": ["GND", "GND"], "8": ["3V3", "3V3"]}}, {"ref": "C30", "uuid": "0d01ec0c-3524-4408-83d1-e5fcf3b1fdcb", "value": "100n 16V", "footprint": "Capacitor_SMD:C_0805_2012Metric", "x": -47, "y": 25, "types": {}, "pins": {"1": ["3V3", "3V3"], "2": ["GND", "GND"]}}, {"ref": "U11", "uuid": "0c5dfde7-8e34-4bd2-be8f-e404d26305f6", "value": "TMP1075DR", "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm", "x": -45, "y": 6, "types": {}, "pins": {"1": ["SDA", "SDA"], "2": ["SCL", "SCL"], "3": ["DRIVER_FAULT", "DRIVER_FAULT"], "4": ["GND", "GND"], "5": ["GND", "GND"], "6": ["GND", "GND"], "7": ["3V3", "3V3"], "8": ["3V3", "3V3"]}}, {"ref": "C31", "uuid": "9860e01b-e2f1-4bb1-8be6-28de54054475", "value": "100n 16V", "footprint": "Capacitor_SMD:C_0805_2012Metric", "x": -47, "y": 1, "types": {}, "pins": {"1": ["3V3", "3V3"], "2": ["GND", "GND"]}}, {"ref": "U12", "uuid": "1feaacc8-1eb9-478a-a98e-6f7badb95334", "value": "TMP1075DR", "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm", "x": -45, "y": -18, "types": {}, "pins": {"1": ["SDA", "SDA"], "2": ["SCL", "SCL"], "3": ["DRIVER_FAULT", "DRIVER_FAULT"], "4": ["GND", "GND"], "5": ["GND", "GND"], "6": ["3V3", "3V3"], "7": ["GND", "GND"], "8": ["3V3", "3V3"]}}, {"ref": "C32", "uuid": "02e190b3-7dd0-48f2-b731-514f4c2fb420", "value": "100n 16V", "footprint": "Capacitor_SMD:C_0805_2012Metric", "x": -47, "y": -23, "types": {}, "pins": {"1": ["3V3", "3V3"], "2": ["GND", "GND"]}}, {"ref": "U13", "uuid": "de2ea0a4-b2f0-476c-8514-efca818ce5b4", "value": "TMP1075DR", "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm", "x": -3, "y": 34, "types": {}, "pins": {"1": ["SDA", "SDA"], "2": ["SCL", "SCL"], "3": ["DRIVER_FAULT", "DRIVER_FAULT"], "4": ["GND", "GND"], "5": ["GND", "GND"], "6": ["3V3", "3V3"], "7": ["3V3", "3V3"], "8": ["3V3", "3V3"]}}, {"ref": "C33", "uuid": "30efecfe-f957-4ee9-9e1c-1aabc70553b0", "value": "100n 16V", "footprint": "Capacitor_SMD:C_0805_2012Metric", "x": -4, "y": 29.5, "types": {}, "pins": {"1": ["3V3", "3V3"], "2": ["GND", "GND"]}}, {"ref": "U14", "uuid": "f8e702ca-de0b-4b4c-bf07-a9504c73c6b0", "value": "TMP1075DR", "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm", "x": -3, "y": -15, "types": {}, "pins": {"1": ["SDA", "SDA"], "2": ["SCL", "SCL"], "3": ["DRIVER_FAULT", "DRIVER_FAULT"], "4": ["GND", "GND"], "5": ["3V3", "3V3"], "6": ["GND", "GND"], "7": ["GND", "GND"], "8": ["3V3", "3V3"]}}, {"ref": "C34", "uuid": "ccc96442-a743-4960-861c-06088c15fda5", "value": "100n 16V", "footprint": "Capacitor_SMD:C_0805_2012Metric", "x": -5, "y": -23, "types": {}, "pins": {"1": ["3V3", "3V3"], "2": ["GND", "GND"]}}, {"ref": "U15", "uuid": "abe0e23b-6757-4873-b928-95e7140f0273", "value": "MCP23008-E/SO", "footprint": "Package_SO:SOIC-18W_7.5x11.6mm_P1.27mm", "x": 18.5, "y": -40, "types": {}, "pins": {"1": ["SCL", "SCL"], "2": ["SDA", "SDA"], "3": ["GND", "GND"], "4": ["GND", "GND"], "5": ["GND", "GND"], "6": ["IO_RESET", "IO_RESET"], "7": ["NC", null], "8": ["IO_INT", "IO_INT"], "9": ["GND", "GND"], "10": ["KICK_REQUEST", "KICK_REQUEST"], "11": ["CHARGE_ENABLE", "CHARGE_ENABLE"], "12": ["GPIO2", "GPIO2"], "13": ["GPIO3", "GPIO3"], "14": ["GPIO4", "GPIO4"], "15": ["GPIO5", "GPIO5"], "16": ["GPIO6", "GPIO6"], "17": ["GPIO7", "GPIO7"], "18": ["3V3", "3V3"]}}, {"ref": "C35", "uuid": "484d940e-289b-43a5-a01e-0f8380e0416b", "value": "100n 16V", "footprint": "Capacitor_SMD:C_0805_2012Metric", "x": 8, "y": -48, "types": {}, "pins": {"1": ["3V3", "3V3"], "2": ["GND", "GND"]}}, {"ref": "R19", "uuid": "47a13034-aa7d-40dc-ae0a-992a3862fee7", "value": "10k", "footprint": "Resistor_SMD:R_0805_2012Metric", "x": 6.5, "y": -42, "types": {}, "pins": {"1": ["3V3", "3V3"], "2": ["IO_RESET", "IO_RESET"]}}, {"ref": "U16", "uuid": "07289fa8-dcac-4703-af64-2d08b08bf528", "value": "SN74LVC1G123DCTR", "footprint": "Package_SO:SSOP-8_2.95x2.8mm_P0.65mm", "x": 30, "y": -37, "types": {}, "pins": {"1": ["GND", "GND"], "2": ["KICK_REQUEST", "KICK_REQUEST"], "3": ["DRIVE_ENABLE", "DRIVE_ENABLE"], "4": ["GND", "GND"], "5": ["KICK_FIRE", "KICK_FIRE"], "6": ["KICK_C", "KICK_C"], "7": ["KICK_RC", "KICK_RC"], "8": ["3V3", "3V3"]}}, {"ref": "R20", "uuid": "abf72d5a-4bb0-447a-a5dd-95c4733d72a1", "value": "10k", "footprint": "Resistor_SMD:R_0805_2012Metric", "x": 24, "y": -33, "types": {}, "pins": {"1": ["KICK_REQUEST", "KICK_REQUEST"], "2": ["GND", "GND"]}}, {"ref": "R21", "uuid": "f58349ae-a2ba-48e4-bb56-709d23242c2f", "value": "100k 1%", "footprint": "Resistor_SMD:R_0805_2012Metric", "x": 33, "y": -33, "types": {}, "pins": {"1": ["KICK_RC", "KICK_RC"], "2": ["3V3", "3V3"]}}, {"ref": "C36", "uuid": "2d82e4e8-4543-48af-a2ab-af76d5ebd17b", "value": "100n X7R 100V", "footprint": "Capacitor_SMD:C_0805_2012Metric", "x": 35, "y": -37, "types": {}, "pins": {"1": ["KICK_C", "KICK_C"], "2": ["KICK_RC", "KICK_RC"]}}, {"ref": "C37", "uuid": "cdd8883b-51a7-4435-809d-f00bafdbe1ec", "value": "100n 16V", "footprint": "Capacitor_SMD:C_0805_2012Metric", "x": 30, "y": -41, "types": {}, "pins": {"1": ["3V3", "3V3"], "2": ["GND", "GND"]}}, {"ref": "R22", "uuid": "e689aa1b-0c2a-4193-8b7d-d30780b62017", "value": "10k", "footprint": "Resistor_SMD:R_0805_2012Metric", "x": 25, "y": -40, "types": {}, "pins": {"1": ["KICK_FIRE", "KICK_FIRE"], "2": ["GND", "GND"]}}, {"ref": "R23", "uuid": "f525bed9-fa2f-4cde-96bc-9bbd32c52739", "value": "10k", "footprint": "Resistor_SMD:R_0805_2012Metric", "x": 29, "y": -46, "types": {}, "pins": {"1": ["CHARGE_ENABLE", "CHARGE_ENABLE"], "2": ["GND", "GND"]}}, {"ref": "J35", "uuid": "4d721e13-55bd-494d-9bbf-fc40e76ff714", "value": "KICK CONTROL 3V3 ONLY", "footprint": "Bus:Wire6H2.54", "x": 16, "y": -51, "types": {}, "pins": {"1": ["3V3", "3V3"], "2": ["GND", "GND"], "3": ["KICK_FIRE", "KICK_FIRE"], "4": ["DRIVE_ENABLE", "DRIVE_ENABLE"], "5": ["CHARGE_ENABLE", "CHARGE_ENABLE"], "6": ["IO_INT", "IO_INT"]}}, {"ref": "J36", "uuid": "99353333-172a-4183-b260-c51e1a8d5775", "value": "EXPANSION GPIO 3V3", "footprint": "Bus:Wire10_2x5", "x": 36, "y": -26, "types": {}, "pins": {"1": ["3V3", "3V3"], "2": ["GND", "GND"], "3": ["GPIO2", "GPIO2"], "4": ["GPIO3", "GPIO3"], "5": ["GPIO4", "GPIO4"], "6": ["GPIO5", "GPIO5"], "7": ["GPIO6", "GPIO6"], "8": ["GPIO7", "GPIO7"], "9": ["SDA", "SDA"], "10": ["SCL", "SCL"]}}, {"ref": "J37", "uuid": "926a4dfc-33e1-4b88-8850-cfe1c7005c7c", "value": "NAV I2C 3V3", "footprint": "Bus:Wire4H2.54", "x": 8, "y": 46.5, "types": {}, "pins": {"1": ["3V3", "3V3"], "2": ["GND", "GND"], "3": ["SDA", "SDA"], "4": ["SCL", "SCL"]}}, {"ref": "Q1", "uuid": "e5ae9591-d7f2-4bfb-99f0-b781a24824a5", "value": "BC817-40,215", "footprint": "Package_TO_SOT_SMD:SOT-23", "x": -16, "y": 41, "types": {}, "pins": {"1": ["FAN_BASE", "FAN_BASE"], "2": ["GND", "GND"], "3": ["FAN_PWM", "FAN_PWM"]}}, {"ref": "R24", "uuid": "75b65c5d-2733-4fc1-a621-3205b937b8e1", "value": "4k7 1%", "footprint": "Resistor_SMD:R_0805_2012Metric", "x": -20, "y": 38, "types": {}, "pins": {"1": ["FAN_DRIVE", "FAN_DRIVE"], "2": ["FAN_BASE", "FAN_BASE"]}}, {"ref": "R25", "uuid": "701ab869-a823-4380-b769-062dcb565f79", "value": "100k 1%", "footprint": "Resistor_SMD:R_0805_2012Metric", "x": -16, "y": 38, "types": {}, "pins": {"1": ["FAN_BASE", "FAN_BASE"], "2": ["GND", "GND"]}}, {"ref": "R26", "uuid": "42223254-0885-45c7-8f94-d2acacd926f6", "value": "10k", "footprint": "Resistor_SMD:R_0805_2012Metric", "x": -10, "y": 46, "types": {}, "pins": {"1": ["FAN_TACH", "FAN_TACH"], "2": ["3V3", "3V3"]}}, {"ref": "R27", "uuid": "103b75ac-98ac-4117-b6e8-56db6f9f618a", "value": "1k 1%", "footprint": "Resistor_SMD:R_0805_2012Metric", "x": -7, "y": 43, "types": {}, "pins": {"1": ["FAN_TACH", "FAN_TACH"], "2": ["FAN_TACH_IN", "FAN_TACH_IN"]}}, {"ref": "J38", "uuid": "3b4c974e-22e1-49fb-b2a8-b9a00414196b", "value": "FAN GND 5V TACH PWM", "footprint": "Bus:Wire4H2.54", "x": -15, "y": 51.5, "types": {}, "pins": {"1": ["GND", "GND"], "2": ["5V", "5V"], "3": ["FAN_TACH", "FAN_TACH"], "4": ["FAN_PWM", "FAN_PWM"]}}, {"ref": "R28", "uuid": "b05dcc66-6569-47e4-9298-2d512e83f8aa", "types": {}, "value": "4k7 1%", "footprint": "Resistor_SMD:R_0805_2012Metric", "x": 10, "y": 38, "pins": {"1": ["SDA", "SDA"], "2": ["3V3", "3V3"]}}, {"ref": "R29", "uuid": "b10b9c12-0753-4c16-bf3b-a5d175cf0394", "types": {}, "value": "4k7 1%", "footprint": "Resistor_SMD:R_0805_2012Metric", "x": 14, "y": 38, "pins": {"1": ["SCL", "SCL"], "2": ["3V3", "3V3"]}}], "outline": [{"outer": true, "segments": [{"kind": "arc", "start": [44.49466101903625, -40.25202033191695], "mid": [60.0, 0.0], "end": [44.49466101903625, 40.25202033191695], "center": [0, 0], "radius": 60}, {"kind": "line", "start": [44.49466101903625, 40.25202033191695], "end": [46.669047558312144, 42.426406871192846]}, {"kind": "arc", "start": [46.669047558312144, 42.426406871192846], "mid": [46.669047558312144, 46.66904755831214], "end": [42.42640687119285, 46.66904755831214], "center": [44.5477272147525, 44.54772721475249], "radius": 3}, {"kind": "line", "start": [42.42640687119285, 46.66904755831214], "end": [40.25202033191695, 44.49466101903625]}, {"kind": "arc", "start": [40.25202033191695, 44.49466101903625], "mid": [3.67394039744206e-15, 60.0], "end": [-40.252020331916945, 44.49466101903626], "center": [0, 0], "radius": 60}, {"kind": "line", "start": [-40.252020331916945, 44.49466101903626], "end": [-42.426406871192846, 46.669047558312144]}, {"kind": "arc", "start": [-42.426406871192846, 46.669047558312144], "mid": [-46.66904755831214, 46.669047558312144], "end": [-46.66904755831214, 42.42640687119285], "center": [-44.54772721475249, 44.5477272147525], "radius": 3}, {"kind": "line", "start": [-46.66904755831214, 42.42640687119285], "end": [-44.49466101903625, 40.25202033191695]}, {"kind": "arc", "start": [-44.49466101903625, 40.25202033191695], "mid": [-60.0, 7.34788079488412e-15], "end": [-44.494661019036265, -40.25202033191694], "center": [0, 0], "radius": 60}, {"kind": "line", "start": [-44.494661019036265, -40.25202033191694], "end": [-46.66904755831215, -42.426406871192846]}, {"kind": "arc", "start": [-46.66904755831215, -42.426406871192846], "mid": [-46.66904755831215, -46.66904755831214], "end": [-42.42640687119287, -46.66904755831214], "center": [-44.547727214752506, -44.54772721475249], "radius": 3}, {"kind": "line", "start": [-42.42640687119287, -46.66904755831214], "end": [-40.25202033191695, -44.49466101903625]}, {"kind": "arc", "start": [-40.25202033191695, -44.49466101903625], "mid": [-1.1021821192326178e-14, -60.0], "end": [40.25202033191694, -44.494661019036265], "center": [0, 0], "radius": 60}, {"kind": "line", "start": [40.25202033191694, -44.494661019036265], "end": [42.42640687119284, -46.66904755831215]}, {"kind": "arc", "start": [42.42640687119284, -46.66904755831215], "mid": [46.66904755831213, -46.66904755831215], "end": [46.66904755831213, -42.42640687119287], "center": [44.547727214752484, -44.547727214752506], "radius": 3}, {"kind": "line", "start": [46.66904755831213, -42.42640687119287], "end": [44.49466101903625, -40.25202033191696]}]}, {"outer": false, "segments": [{"kind": "line", "start": [18.5, -32], "end": [24.547875144394, -32]}, {"kind": "line", "start": [24.547875144394, -32], "end": [24.547875144394, -19]}, {"kind": "line", "start": [24.547875144394, -19], "end": [40, -19]}, {"kind": "arc", "start": [40.000000000000014, -19.00000000000002], "mid": [46.59820526781424, 2.773937572197], "end": [40.000000000000014, 24.54787514439402], "center": [7.37233632742414, 2.773937572197], "radius": 39.2258689403901}, {"kind": "line", "start": [40, 24.547875144394], "end": [24.547875144394, 24.547875144394]}, {"kind": "line", "start": [24.547875144394, 24.547875144394], "end": [24.547875144394, 39]}, {"kind": "line", "start": [24.547875144394, 39], "end": [18.5, 39]}, {"kind": "line", "start": [18.5, 39], "end": [18.5, -32]}]}]}
+{
+  "name": "main-control",
+  "parts": [
+    {
+      "ref": "J1",
+      "value": "Teensy 4.1 left wire row",
+      "footprint": "Bus:Wire_main-control_J1",
+      "pins": {
+        "1": [
+          "GND",
+          "GND"
+        ],
+        "2": [
+          "0",
+          "CAM_TX"
+        ],
+        "3": [
+          "1",
+          "CAM_RX"
+        ],
+        "4": [
+          "2",
+          "M1_PWM"
+        ],
+        "5": [
+          "3",
+          "M2_PWM"
+        ],
+        "6": [
+          "4",
+          "M3_PWM"
+        ],
+        "7": [
+          "5",
+          "M4_PWM"
+        ],
+        "8": [
+          "6",
+          "M5_PWM"
+        ],
+        "9": [
+          "7",
+          "M1_DIR"
+        ],
+        "10": [
+          "8",
+          "M2_DIR"
+        ],
+        "11": [
+          "9",
+          "M3_DIR"
+        ],
+        "12": [
+          "10",
+          "M4_DIR"
+        ],
+        "13": [
+          "11",
+          "M5_DIR"
+        ],
+        "14": [
+          "12",
+          "HEARTBEAT"
+        ],
+        "15": [
+          "3V3",
+          "3V3"
+        ],
+        "16": [
+          "24",
+          "M2_EA"
+        ],
+        "17": [
+          "25",
+          "M2_EB"
+        ],
+        "18": [
+          "26",
+          "M3_EA"
+        ],
+        "19": [
+          "27",
+          "M3_EB"
+        ],
+        "20": [
+          "28",
+          "AUX_RX7"
+        ],
+        "21": [
+          "29",
+          "AUX_TX7"
+        ],
+        "22": [
+          "30",
+          "M5_EA"
+        ],
+        "23": [
+          "31",
+          "M5_EB"
+        ],
+        "24": [
+          "32",
+          "REF_PLAY"
+        ]
+      },
+      "types": {},
+      "uuid": "8475e5b4-8c1b-5195-b09d-7f988239b785",
+      "x": -24,
+      "y": 29.21,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "J2",
+      "value": "Teensy 4.1 right wire row",
+      "footprint": "Bus:Wire_main-control_J2",
+      "pins": {
+        "1": [
+          "5V",
+          "5V"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ],
+        "3": [
+          "3V3",
+          "3V3"
+        ],
+        "4": [
+          "23",
+          "M1_EB"
+        ],
+        "5": [
+          "22",
+          "M1_EA"
+        ],
+        "6": [
+          "21",
+          "M5_CS"
+        ],
+        "7": [
+          "20",
+          "M4_CS"
+        ],
+        "8": [
+          "19",
+          "SCL"
+        ],
+        "9": [
+          "18",
+          "SDA"
+        ],
+        "10": [
+          "17",
+          "M3_CS"
+        ],
+        "11": [
+          "16",
+          "M2_CS"
+        ],
+        "12": [
+          "15",
+          "M1_CS"
+        ],
+        "13": [
+          "14",
+          "M4_EA"
+        ],
+        "14": [
+          "13",
+          "FAN_DRIVE"
+        ],
+        "15": [
+          "GND",
+          "GND"
+        ],
+        "16": [
+          "41",
+          "DRIVER_FAULT"
+        ],
+        "17": [
+          "40",
+          "BALL_GATE"
+        ],
+        "18": [
+          "39",
+          "ROLE"
+        ],
+        "19": [
+          "38",
+          "BAT_SENSE"
+        ],
+        "20": [
+          "37",
+          "M4_EB"
+        ],
+        "21": [
+          "36",
+          "FAN_TACH_IN"
+        ],
+        "22": [
+          "35",
+          "RING_RX"
+        ],
+        "23": [
+          "34",
+          "RING_TX"
+        ],
+        "24": [
+          "33",
+          "MCU_ENABLE"
+        ]
+      },
+      "types": {},
+      "uuid": "e3ece15f-60e1-5d7d-8c27-c658ab55f73a",
+      "x": -8.76,
+      "y": 29.21,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "J3",
+      "value": "M1 MOTOR A B",
+      "footprint": "Bus:Motor_AB",
+      "pins": {
+        "1": [
+          "M1_A",
+          "M1_A"
+        ],
+        "2": [
+          "M1_B",
+          "M1_B"
+        ]
+      },
+      "types": {},
+      "uuid": "e9b93968-7ab4-5457-8330-138e5c35455a",
+      "x": -42,
+      "y": 18.2,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "J4",
+      "value": "M2 MOTOR A B",
+      "footprint": "Bus:Motor_AB",
+      "pins": {
+        "1": [
+          "M2_A",
+          "M2_A"
+        ],
+        "2": [
+          "M2_B",
+          "M2_B"
+        ]
+      },
+      "types": {},
+      "uuid": "35c3c318-9fc3-524a-9534-a9bf17e311b2",
+      "x": -42,
+      "y": -5.8,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "J5",
+      "value": "M3 MOTOR A B",
+      "footprint": "Bus:Motor_AB",
+      "pins": {
+        "1": [
+          "M3_A",
+          "M3_A"
+        ],
+        "2": [
+          "M3_B",
+          "M3_B"
+        ]
+      },
+      "types": {},
+      "uuid": "f1341fcd-9260-5885-ba4b-6e1915d84ddf",
+      "x": -42,
+      "y": -29.8,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "J6",
+      "value": "M4 MOTOR A B",
+      "footprint": "Bus:Motor_AB",
+      "pins": {
+        "1": [
+          "M4_A",
+          "M4_A"
+        ],
+        "2": [
+          "M4_B",
+          "M4_B"
+        ]
+      },
+      "types": {},
+      "uuid": "5b63e3a7-425a-5eeb-a916-8c9c908ab247",
+      "x": 0,
+      "y": 20.2,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "J7",
+      "value": "M5 MOTOR A B",
+      "footprint": "Bus:Motor_AB",
+      "pins": {
+        "1": [
+          "M5_A",
+          "M5_A"
+        ],
+        "2": [
+          "M5_B",
+          "M5_B"
+        ]
+      },
+      "types": {},
+      "uuid": "6fe3863c-fdb1-512b-bddc-896de7be8d3f",
+      "x": 0,
+      "y": -31.8,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "J8",
+      "value": "M1 ENCODER 5V",
+      "footprint": "Bus:Wire4H2.54",
+      "pins": {
+        "1": [
+          "5V",
+          "5V"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ],
+        "3": [
+          "M1_EA_RAW",
+          "M1_EA_RAW"
+        ],
+        "4": [
+          "M1_EB_RAW",
+          "M1_EB_RAW"
+        ]
+      },
+      "types": {},
+      "uuid": "3bee1e5f-6734-5e9d-9f0e-74d4d3a552c5",
+      "x": -41,
+      "y": 37,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "J9",
+      "value": "M2 ENCODER 5V",
+      "footprint": "Bus:Wire4H2.54",
+      "pins": {
+        "1": [
+          "5V",
+          "5V"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ],
+        "3": [
+          "M2_EA_RAW",
+          "M2_EA_RAW"
+        ],
+        "4": [
+          "M2_EB_RAW",
+          "M2_EB_RAW"
+        ]
+      },
+      "types": {},
+      "uuid": "f8d6caf1-0deb-5e5b-b90f-0a1300550db7",
+      "x": -54,
+      "y": 12,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "J10",
+      "value": "M3 ENCODER 5V",
+      "footprint": "Bus:Wire4H2.54",
+      "pins": {
+        "1": [
+          "5V",
+          "5V"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ],
+        "3": [
+          "M3_EA_RAW",
+          "M3_EA_RAW"
+        ],
+        "4": [
+          "M3_EB_RAW",
+          "M3_EB_RAW"
+        ]
+      },
+      "types": {},
+      "uuid": "3d2421f9-6cbd-543e-8ced-f43cb7f494e5",
+      "x": -41,
+      "y": -36,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "J11",
+      "value": "M4 ENCODER 5V",
+      "footprint": "Bus:Wire4H2.54",
+      "pins": {
+        "1": [
+          "5V",
+          "5V"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ],
+        "3": [
+          "M4_EA_RAW",
+          "M4_EA_RAW"
+        ],
+        "4": [
+          "M4_EB_RAW",
+          "M4_EB_RAW"
+        ]
+      },
+      "types": {},
+      "uuid": "32c13a30-6fa8-59b9-8c9a-f0ee136b44b4",
+      "x": -2,
+      "y": 40,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "J12",
+      "value": "M5 ENCODER 5V",
+      "footprint": "Bus:Wire4H2.54",
+      "pins": {
+        "1": [
+          "5V",
+          "5V"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ],
+        "3": [
+          "M5_EA_RAW",
+          "M5_EA_RAW"
+        ],
+        "4": [
+          "M5_EB_RAW",
+          "M5_EB_RAW"
+        ]
+      },
+      "types": {},
+      "uuid": "fdee3a58-66c1-501f-865f-16a27c73ec48",
+      "x": 0,
+      "y": -40,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "J13",
+      "value": "5V LOGIC INPUT",
+      "footprint": "Bus:Wire2H3.5",
+      "pins": {
+        "1": [
+          "5V",
+          "5V"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      },
+      "types": {},
+      "uuid": "b92ee261-d50b-5ffc-9174-a62833caae71",
+      "x": -18,
+      "y": 48,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "J14",
+      "value": "OPENMV UART ONLY",
+      "footprint": "Bus:Wire3H2.54",
+      "pins": {
+        "1": [
+          "GND",
+          "GND"
+        ],
+        "2": [
+          "CAM_RX",
+          "CAM_RX"
+        ],
+        "3": [
+          "CAM_TX",
+          "CAM_TX"
+        ]
+      },
+      "types": {},
+      "uuid": "05c69e9c-a212-5042-a886-15847220bbf2",
+      "x": -4,
+      "y": 13,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "J15",
+      "value": "IMU 3V3",
+      "footprint": "Bus:Wire4H2.54",
+      "pins": {
+        "1": [
+          "3V3",
+          "3V3"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ],
+        "3": [
+          "SDA",
+          "SDA"
+        ],
+        "4": [
+          "SCL",
+          "SCL"
+        ]
+      },
+      "types": {},
+      "uuid": "dc29b199-7aaf-5337-820f-45e0f47e18c9",
+      "x": -4,
+      "y": 6,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "J16",
+      "value": "LINE UART 6",
+      "footprint": "Bus:Wire6H2.54",
+      "pins": {
+        "1": [
+          "5V",
+          "5V"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ],
+        "3": [
+          "NC",
+          null
+        ],
+        "4": [
+          "NC",
+          null
+        ],
+        "5": [
+          "RING_TX",
+          "RING_TX"
+        ],
+        "6": [
+          "RING_RX",
+          "RING_RX"
+        ]
+      },
+      "types": {},
+      "uuid": "b27b26bd-6957-5e9d-8c4a-5a3f9b684ce1",
+      "x": -4,
+      "y": 0,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "J17",
+      "value": "REFEREE GPIO",
+      "footprint": "Bus:Wire2H2.54",
+      "pins": {
+        "1": [
+          "GND",
+          "GND"
+        ],
+        "2": [
+          "REF_RAW",
+          "REF_RAW"
+        ]
+      },
+      "types": {},
+      "uuid": "b8fa79e6-718a-556f-9dbc-0408e8bd73db",
+      "x": -4,
+      "y": -20,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "J18",
+      "value": "BATTERY MONITOR",
+      "footprint": "Bus:Wire2H3.5",
+      "pins": {
+        "1": [
+          "VBAT_SENSE_IN",
+          "VBAT_SENSE_IN"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      },
+      "types": {},
+      "uuid": "c7fdee40-21fc-5d05-bc52-f25900a12dd3",
+      "x": -23,
+      "y": -34,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "J19",
+      "value": "SERVICE GND HB RUN FAULT",
+      "footprint": "Bus:Wire4H2.54",
+      "pins": {
+        "1": [
+          "GND",
+          "GND"
+        ],
+        "2": [
+          "HEARTBEAT",
+          "HEARTBEAT"
+        ],
+        "3": [
+          "RUN_OK",
+          "RUN_OK"
+        ],
+        "4": [
+          "DRIVER_FAULT",
+          "DRIVER_FAULT"
+        ]
+      },
+      "types": {},
+      "uuid": "040d0646-67ac-5749-a9a5-311502f1460a",
+      "x": -20,
+      "y": -46,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "U1",
+      "value": "SN74LVC1G08DBVR",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+      "pins": {
+        "1": [
+          "A",
+          "REF_PLAY"
+        ],
+        "2": [
+          "B",
+          "MCU_ENABLE"
+        ],
+        "3": [
+          "GND",
+          "GND"
+        ],
+        "4": [
+          "Y",
+          "RUN_OK"
+        ],
+        "5": [
+          "VCC",
+          "3V3"
+        ]
+      },
+      "types": {
+        "1": "input",
+        "2": "input",
+        "4": "output"
+      },
+      "uuid": "ee00d837-5837-5a88-9704-8e51b3273a3e",
+      "x": -2,
+      "y": -8,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "U2",
+      "value": "SN74LVC245APWR",
+      "footprint": "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm",
+      "pins": {
+        "1": [
+          "DIR",
+          "3V3"
+        ],
+        "10": [
+          "GND",
+          "GND"
+        ],
+        "19": [
+          "OE",
+          "GND"
+        ],
+        "20": [
+          "VCC",
+          "3V3"
+        ],
+        "2": [
+          "A1",
+          "M1_EA_RAW"
+        ],
+        "18": [
+          "B1",
+          "M1_EA"
+        ],
+        "3": [
+          "A2",
+          "M1_EB_RAW"
+        ],
+        "17": [
+          "B2",
+          "M1_EB"
+        ],
+        "4": [
+          "A3",
+          "M2_EA_RAW"
+        ],
+        "16": [
+          "B3",
+          "M2_EA"
+        ],
+        "5": [
+          "A4",
+          "M2_EB_RAW"
+        ],
+        "15": [
+          "B4",
+          "M2_EB"
+        ],
+        "6": [
+          "A5",
+          "M3_EA_RAW"
+        ],
+        "14": [
+          "B5",
+          "M3_EA"
+        ],
+        "7": [
+          "A6",
+          "M3_EB_RAW"
+        ],
+        "13": [
+          "B6",
+          "M3_EB"
+        ],
+        "8": [
+          "A7",
+          "M4_EA_RAW"
+        ],
+        "12": [
+          "B7",
+          "M4_EA"
+        ],
+        "9": [
+          "A8",
+          "M4_EB_RAW"
+        ],
+        "11": [
+          "B8",
+          "M4_EB"
+        ]
+      },
+      "types": {
+        "2": "input",
+        "3": "input",
+        "4": "input",
+        "5": "input",
+        "6": "input",
+        "7": "input",
+        "8": "input",
+        "9": "input"
+      },
+      "uuid": "ca58a47d-552d-528e-a90a-c0bb155a2133",
+      "x": -16,
+      "y": 8,
+      "angle": 0,
+      "back": true
+    },
+    {
+      "ref": "U3",
+      "value": "SN74LVC245APWR",
+      "footprint": "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm",
+      "pins": {
+        "1": [
+          "DIR",
+          "3V3"
+        ],
+        "10": [
+          "GND",
+          "GND"
+        ],
+        "19": [
+          "OE",
+          "GND"
+        ],
+        "20": [
+          "VCC",
+          "3V3"
+        ],
+        "2": [
+          "A1",
+          "M5_EA_RAW"
+        ],
+        "18": [
+          "B1",
+          "M5_EA"
+        ],
+        "3": [
+          "A2",
+          "M5_EB_RAW"
+        ],
+        "17": [
+          "B2",
+          "M5_EB"
+        ],
+        "4": [
+          "A3",
+          "GND"
+        ],
+        "16": [
+          "B3",
+          null
+        ],
+        "5": [
+          "A4",
+          "GND"
+        ],
+        "15": [
+          "B4",
+          null
+        ],
+        "6": [
+          "A5",
+          "GND"
+        ],
+        "14": [
+          "B5",
+          null
+        ],
+        "7": [
+          "A6",
+          "GND"
+        ],
+        "13": [
+          "B6",
+          null
+        ],
+        "8": [
+          "A7",
+          "GND"
+        ],
+        "12": [
+          "B7",
+          null
+        ],
+        "9": [
+          "A8",
+          "GND"
+        ],
+        "11": [
+          "B8",
+          null
+        ]
+      },
+      "types": {
+        "2": "input",
+        "3": "input",
+        "4": "input",
+        "5": "input",
+        "6": "input",
+        "7": "input",
+        "8": "input",
+        "9": "input"
+      },
+      "uuid": "468a3bc7-f5ca-5710-9ecb-43a8f8ecfab3",
+      "x": -16,
+      "y": -10,
+      "angle": 0,
+      "back": true
+    },
+    {
+      "ref": "R1",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": [
+          "1",
+          "REF_PLAY"
+        ],
+        "2": [
+          "2",
+          "GND"
+        ]
+      },
+      "types": {},
+      "uuid": "f68d6409-1dca-59e1-8692-5c224feb8609",
+      "x": -2,
+      "y": -11,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "R2",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": [
+          "1",
+          "MCU_ENABLE"
+        ],
+        "2": [
+          "2",
+          "GND"
+        ]
+      },
+      "types": {},
+      "uuid": "00ce6d74-3931-5e02-b221-b76ec2f79669",
+      "x": -2,
+      "y": -14,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "R3",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": [
+          "1",
+          "DRIVE_ENABLE"
+        ],
+        "2": [
+          "2",
+          "GND"
+        ]
+      },
+      "types": {},
+      "uuid": "e7ee69d6-039d-57be-902a-3748022b857b",
+      "x": 7,
+      "y": -12,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "R4",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": [
+          "1",
+          "DRIVER_FAULT"
+        ],
+        "2": [
+          "2",
+          "3V3"
+        ]
+      },
+      "types": {},
+      "uuid": "43215aed-622f-5d94-b57f-476d33611048",
+      "x": 12,
+      "y": -12,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "R5",
+      "value": "180k 1%",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": [
+          "1",
+          "VBAT_SENSE_IN"
+        ],
+        "2": [
+          "2",
+          "BAT_SENSE"
+        ]
+      },
+      "types": {},
+      "uuid": "e5e48ffc-3419-5e50-9d03-647ebe23215f",
+      "x": -19,
+      "y": -39,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "R6",
+      "value": "27k 1%",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": [
+          "1",
+          "BAT_SENSE"
+        ],
+        "2": [
+          "2",
+          "GND"
+        ]
+      },
+      "types": {},
+      "uuid": "9be29a76-3853-5b7d-9adb-5e59ce3e66e4",
+      "x": -14,
+      "y": -39,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "C1",
+      "value": "100n 16V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "pins": {
+        "1": [
+          "1",
+          "3V3"
+        ],
+        "2": [
+          "2",
+          "GND"
+        ]
+      },
+      "types": {},
+      "uuid": "27bbee67-7a14-5694-afaf-f34ba7d363c9",
+      "x": -2,
+      "y": -5,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "C2",
+      "value": "100n 16V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "pins": {
+        "1": [
+          "1",
+          "BAT_SENSE"
+        ],
+        "2": [
+          "2",
+          "GND"
+        ]
+      },
+      "types": {},
+      "uuid": "96053774-db0d-5230-9f24-3d8433191bd3",
+      "x": -9,
+      "y": -39,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "C3",
+      "value": "10u 10V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "pins": {
+        "1": [
+          "1",
+          "5V"
+        ],
+        "2": [
+          "2",
+          "GND"
+        ]
+      },
+      "types": {},
+      "uuid": "1cca9a22-0fa4-5713-92c1-9e562675333d",
+      "x": -15,
+      "y": 34,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "C4",
+      "value": "10u 10V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "pins": {
+        "1": [
+          "1",
+          "3V3"
+        ],
+        "2": [
+          "2",
+          "GND"
+        ]
+      },
+      "types": {},
+      "uuid": "60ecac67-79da-5d2f-8457-6268b37e546c",
+      "x": -10,
+      "y": 34,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "C5",
+      "value": "100n 16V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "pins": {
+        "1": [
+          "1",
+          "3V3"
+        ],
+        "2": [
+          "2",
+          "GND"
+        ]
+      },
+      "types": {},
+      "uuid": "c7360acf-5257-5b01-965d-8efcdd0f250b",
+      "x": -17,
+      "y": 11,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "C6",
+      "value": "100n 16V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "pins": {
+        "1": [
+          "1",
+          "3V3"
+        ],
+        "2": [
+          "2",
+          "GND"
+        ]
+      },
+      "types": {},
+      "uuid": "c4efdd17-1b58-50b5-b464-d95c946ca6a7",
+      "x": -17,
+      "y": -7,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "U4",
+      "value": "SN74LVC1G123DCTR",
+      "footprint": "Package_SO:SSOP-8_2.95x2.8mm_P0.65mm",
+      "pins": {
+        "1": [
+          "A",
+          "GND"
+        ],
+        "2": [
+          "B",
+          "HEARTBEAT"
+        ],
+        "3": [
+          "CLR_N",
+          "RUN_OK"
+        ],
+        "4": [
+          "GND",
+          "GND"
+        ],
+        "5": [
+          "Q",
+          "DRIVE_ENABLE"
+        ],
+        "6": [
+          "CEXT",
+          "TIME_C"
+        ],
+        "7": [
+          "RC",
+          "TIME_RC"
+        ],
+        "8": [
+          "VCC",
+          "3V3"
+        ]
+      },
+      "types": {
+        "1": "input",
+        "2": "input",
+        "3": "input",
+        "5": "output"
+      },
+      "uuid": "e0d2fc43-a1f3-5a60-b59b-de8d6ae40796",
+      "x": 7,
+      "y": -7,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "C7",
+      "value": "100n 16V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "pins": {
+        "1": [
+          "1",
+          "3V3"
+        ],
+        "2": [
+          "2",
+          "GND"
+        ]
+      },
+      "types": {},
+      "uuid": "3680b541-e4ae-5902-ada2-d40b323e59ff",
+      "x": 7,
+      "y": -3.7,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "C8",
+      "value": "100n X7R 100V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "pins": {
+        "1": [
+          "1",
+          "TIME_C"
+        ],
+        "2": [
+          "2",
+          "TIME_RC"
+        ]
+      },
+      "types": {},
+      "uuid": "0f1b9bf0-455b-57dd-8c43-e884d9e8e4bb",
+      "x": 12,
+      "y": -7,
+      "angle": 90,
+      "back": false
+    },
+    {
+      "ref": "R7",
+      "value": "100k 1%",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": [
+          "1",
+          "TIME_RC"
+        ],
+        "2": [
+          "2",
+          "3V3"
+        ]
+      },
+      "types": {},
+      "uuid": "56578fb5-f4bb-5978-9f12-6593de95dfc4",
+      "x": 12,
+      "y": -4,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "R8",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": [
+          "1",
+          "HEARTBEAT"
+        ],
+        "2": [
+          "2",
+          "GND"
+        ]
+      },
+      "types": {},
+      "uuid": "ce1389a4-d5f3-5372-85be-0d111fadd1d0",
+      "x": 3,
+      "y": -12,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "J20",
+      "value": "LOCAL RUN CONTACT",
+      "footprint": "Bus:Wire2V2.54",
+      "pins": {
+        "1": [
+          "REF_RAW",
+          "REF_RAW"
+        ],
+        "2": [
+          "REF_PLAY",
+          "REF_PLAY"
+        ]
+      },
+      "types": {},
+      "uuid": "edcb3186-6748-53bc-b567-7bc20b364501",
+      "x": 51,
+      "y": 8,
+      "angle": 90,
+      "back": false
+    },
+    {
+      "ref": "J21",
+      "value": "ROLE STRAP",
+      "footprint": "Bus:Wire2H2.54",
+      "pins": {
+        "1": [
+          "ROLE",
+          "ROLE"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      },
+      "types": {},
+      "uuid": "91004261-e816-56e7-a51d-c0310341c7b7",
+      "x": 10,
+      "y": 14,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "J22",
+      "value": "BALL GATE",
+      "footprint": "Bus:Wire3V2.54",
+      "pins": {
+        "1": [
+          "3V3",
+          "3V3"
+        ],
+        "2": [
+          "BALL_GATE",
+          "BALL_GATE"
+        ],
+        "3": [
+          "GND",
+          "GND"
+        ]
+      },
+      "types": {},
+      "uuid": "821252f4-3f53-50d2-af7b-69ffada72a2b",
+      "x": 52,
+      "y": -8,
+      "angle": 90,
+      "back": false
+    },
+    {
+      "ref": "J23",
+      "value": "RADIO 5V GND TX RX STATE",
+      "footprint": "Bus:Radio5_Integrated",
+      "pins": {
+        "1": [
+          "5V",
+          "5V"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ],
+        "3": [
+          "AUX_RX7",
+          "AUX_RX7"
+        ],
+        "4": [
+          "AUX_TX7",
+          "AUX_TX7"
+        ],
+        "5": [
+          "STATE",
+          "GPIO7"
+        ]
+      },
+      "types": {},
+      "uuid": "645dcda6-31e9-5158-94f2-ed18d154eeda",
+      "x": -30,
+      "y": 42,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "R9",
+      "value": "10k 1%",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": [
+          "1",
+          "ROLE"
+        ],
+        "2": [
+          "2",
+          "3V3"
+        ]
+      },
+      "types": {},
+      "uuid": "a1ab2a31-002f-5bc8-a4f7-35ed9c971286",
+      "x": 13,
+      "y": 9,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "R10",
+      "value": "10k 1%",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": [
+          "1",
+          "BALL_GATE"
+        ],
+        "2": [
+          "2",
+          "3V3"
+        ]
+      },
+      "types": {},
+      "uuid": "46f4cb38-81f3-5b71-a9ca-afa4ef51c1b0",
+      "x": 49,
+      "y": -14,
+      "angle": 0,
+      "back": false
+    },
+    {
+      "ref": "J29",
+      "uuid": "4a7d4ee9-bd20-5c42-9499-e14b26cb2986",
+      "types": {},
+      "value": "5V TP",
+      "footprint": "Bus:Wire2H2.54",
+      "x": -7,
+      "y": 49,
+      "pins": {
+        "1": [
+          "5V",
+          "5V"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "J30",
+      "uuid": "5eadbaac-61f1-53ad-b01c-b2aa9bdce1ee",
+      "types": {},
+      "value": "3V3 TP",
+      "footprint": "Bus:Wire2H2.54",
+      "x": 2,
+      "y": 49,
+      "pins": {
+        "1": [
+          "3V3",
+          "3V3"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "J31",
+      "uuid": "1c70630b-03b4-54f5-986b-700ccf4f61e9",
+      "types": {},
+      "value": "METER",
+      "footprint": "Bus:Wire2H2.54",
+      "x": -31,
+      "y": -41,
+      "pins": {
+        "1": [
+          "VBAT_SENSE_IN",
+          "VBAT_SENSE_IN"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "J32",
+      "uuid": "57505184-b744-512b-953f-fa210f1eb7af",
+      "types": {},
+      "value": "FAN 5V",
+      "footprint": "Bus:Wire2H2.54",
+      "x": -25,
+      "y": 50,
+      "pins": {
+        "1": [
+          "5V",
+          "5V"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "J33",
+      "uuid": "7f20ec8a-b548-514b-a91e-4c2583abd782",
+      "types": {},
+      "value": "DIAG",
+      "footprint": "Bus:Wire6H2.54",
+      "x": -4,
+      "y": -35,
+      "pins": {
+        "1": [
+          "GND",
+          "GND"
+        ],
+        "2": [
+          "VREF",
+          "VREF"
+        ],
+        "3": [
+          "DRIVE_ENABLE",
+          "DRIVE_ENABLE"
+        ],
+        "4": [
+          "DRIVER_FAULT",
+          "DRIVER_FAULT"
+        ],
+        "5": [
+          "BAT_SENSE",
+          "BAT_SENSE"
+        ],
+        "6": [
+          "HEARTBEAT",
+          "HEARTBEAT"
+        ]
+      }
+    },
+    {
+      "ref": "J34",
+      "uuid": "12285f0d-578b-5310-92f2-228ab93897e0",
+      "types": {},
+      "value": "I2C",
+      "footprint": "Bus:Wire4H2.54",
+      "x": 9,
+      "y": 44,
+      "pins": {
+        "1": [
+          "3V3",
+          "3V3"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ],
+        "3": [
+          "SDA",
+          "SDA"
+        ],
+        "4": [
+          "SCL",
+          "SCL"
+        ]
+      }
+    },
+    {
+      "ref": "J24",
+      "uuid": "d5da312c-1901-5782-aa0a-277d416b4f9f",
+      "types": {},
+      "value": "M1 FUSED INPUT",
+      "footprint": "Bus:Fused_VM",
+      "x": -28.2,
+      "y": 22.9,
+      "pins": {
+        "1": [
+          "M1_VM",
+          "M1_VM"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "U5",
+      "uuid": "7fd4e65a-e6a2-52bc-8d92-92f5e7b03696",
+      "types": {
+        "1": "input",
+        "2": "input",
+        "3": "input",
+        "4": "open_collector",
+        "5": "input",
+        "6": "output",
+        "7": "input",
+        "8": "output",
+        "9": "power_in",
+        "10": "output",
+        "11": "passive",
+        "12": "passive",
+        "13": "passive",
+        "14": "passive",
+        "15": "power_in",
+        "16": "input",
+        "17": "power_in"
+      },
+      "value": "DRV8874PWPR",
+      "footprint": "Bus:DRV8874_PWP",
+      "x": -39,
+      "y": 24,
+      "pins": {
+        "1": [
+          "EN",
+          "M1_PWM"
+        ],
+        "2": [
+          "PH",
+          "M1_DIR"
+        ],
+        "3": [
+          "nSLEEP",
+          "DRIVE_ENABLE"
+        ],
+        "4": [
+          "nFAULT",
+          "DRIVER_FAULT"
+        ],
+        "5": [
+          "VREF",
+          "VREF"
+        ],
+        "6": [
+          "IPROPI",
+          "M1_CS"
+        ],
+        "7": [
+          "IMODE",
+          "GND"
+        ],
+        "8": [
+          "OUT1",
+          "M1_A"
+        ],
+        "9": [
+          "PGND",
+          "GND"
+        ],
+        "10": [
+          "OUT2",
+          "M1_B"
+        ],
+        "11": [
+          "VM",
+          "M1_VM"
+        ],
+        "12": [
+          "VCP",
+          "M1_VCP"
+        ],
+        "13": [
+          "CPH",
+          "M1_CPH"
+        ],
+        "14": [
+          "CPL",
+          "M1_CPL"
+        ],
+        "15": [
+          "GND",
+          "GND"
+        ],
+        "16": [
+          "PMODE",
+          "GND"
+        ],
+        "17": [
+          "EP",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "C10",
+      "uuid": "2ecc5d86-0513-583a-a360-bb69703b5830",
+      "types": {},
+      "value": "22n 50V",
+      "footprint": "Bus:C0603V",
+      "x": -34.05,
+      "y": 25.799999999999997,
+      "pins": {
+        "1": [
+          "M1_CPL",
+          "M1_CPL"
+        ],
+        "2": [
+          "M1_CPH",
+          "M1_CPH"
+        ]
+      }
+    },
+    {
+      "ref": "C11",
+      "uuid": "f87d1d1b-7516-512c-9c21-b37234a095dd",
+      "types": {},
+      "value": "100n 50V",
+      "footprint": "Bus:C0603V",
+      "x": -32.5,
+      "y": 23.974999999999994,
+      "pins": {
+        "1": [
+          "M1_VCP",
+          "M1_VCP"
+        ],
+        "2": [
+          "M1_VM",
+          "M1_VM"
+        ]
+      }
+    },
+    {
+      "ref": "C12",
+      "uuid": "9bf29c94-9218-5ac6-8c6a-1d2f25684145",
+      "types": {},
+      "value": "100n 50V",
+      "footprint": "Bus:C0603V",
+      "x": -30.8,
+      "y": 23.975,
+      "pins": {
+        "1": [
+          "GND",
+          "GND"
+        ],
+        "2": [
+          "M1_VM",
+          "M1_VM"
+        ]
+      }
+    },
+    {
+      "ref": "C13",
+      "uuid": "3263afdf-b38e-5096-aee7-4c3d16105377",
+      "types": {},
+      "value": "100u 35V",
+      "footprint": "Bus:Bulk_D6.3",
+      "x": -36.5,
+      "y": 31,
+      "pins": {
+        "1": [
+          "M1_VM",
+          "M1_VM"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "R14",
+      "uuid": "3eada2f8-18b2-5e9a-b2fc-88573c7cc16e",
+      "types": {},
+      "value": "2k49 1%",
+      "footprint": "Bus:R0805",
+      "x": -45.55,
+      "y": 23.025,
+      "pins": {
+        "1": [
+          "GND",
+          "GND"
+        ],
+        "2": [
+          "M1_CS",
+          "M1_CS"
+        ]
+      }
+    },
+    {
+      "ref": "J25",
+      "uuid": "774c5e80-bb52-5c9a-b9da-116d42bc191d",
+      "types": {},
+      "value": "M2 FUSED INPUT",
+      "footprint": "Bus:Fused_VM",
+      "x": -28.2,
+      "y": -1.1,
+      "pins": {
+        "1": [
+          "M2_VM",
+          "M2_VM"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "U6",
+      "uuid": "71a7e301-30fb-513f-a13f-e96f6629842c",
+      "types": {
+        "1": "input",
+        "2": "input",
+        "3": "input",
+        "4": "open_collector",
+        "5": "input",
+        "6": "output",
+        "7": "input",
+        "8": "output",
+        "9": "power_in",
+        "10": "output",
+        "11": "passive",
+        "12": "passive",
+        "13": "passive",
+        "14": "passive",
+        "15": "power_in",
+        "16": "input",
+        "17": "power_in"
+      },
+      "value": "DRV8874PWPR",
+      "footprint": "Bus:DRV8874_PWP",
+      "x": -39,
+      "y": 0,
+      "pins": {
+        "1": [
+          "EN",
+          "M2_PWM"
+        ],
+        "2": [
+          "PH",
+          "M2_DIR"
+        ],
+        "3": [
+          "nSLEEP",
+          "DRIVE_ENABLE"
+        ],
+        "4": [
+          "nFAULT",
+          "DRIVER_FAULT"
+        ],
+        "5": [
+          "VREF",
+          "VREF"
+        ],
+        "6": [
+          "IPROPI",
+          "M2_CS"
+        ],
+        "7": [
+          "IMODE",
+          "GND"
+        ],
+        "8": [
+          "OUT1",
+          "M2_A"
+        ],
+        "9": [
+          "PGND",
+          "GND"
+        ],
+        "10": [
+          "OUT2",
+          "M2_B"
+        ],
+        "11": [
+          "VM",
+          "M2_VM"
+        ],
+        "12": [
+          "VCP",
+          "M2_VCP"
+        ],
+        "13": [
+          "CPH",
+          "M2_CPH"
+        ],
+        "14": [
+          "CPL",
+          "M2_CPL"
+        ],
+        "15": [
+          "GND",
+          "GND"
+        ],
+        "16": [
+          "PMODE",
+          "GND"
+        ],
+        "17": [
+          "EP",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "C14",
+      "uuid": "995d47d5-857e-517c-9f4c-b75388d33a8e",
+      "types": {},
+      "value": "22n 50V",
+      "footprint": "Bus:C0603V",
+      "x": -34.05,
+      "y": 1.7999999999999972,
+      "pins": {
+        "1": [
+          "M2_CPL",
+          "M2_CPL"
+        ],
+        "2": [
+          "M2_CPH",
+          "M2_CPH"
+        ]
+      }
+    },
+    {
+      "ref": "C15",
+      "uuid": "be0c5585-6c93-5ce7-be4f-608b07b440c2",
+      "types": {},
+      "value": "100n 50V",
+      "footprint": "Bus:C0603V",
+      "x": -32.5,
+      "y": -0.025000000000005684,
+      "pins": {
+        "1": [
+          "M2_VCP",
+          "M2_VCP"
+        ],
+        "2": [
+          "M2_VM",
+          "M2_VM"
+        ]
+      }
+    },
+    {
+      "ref": "C16",
+      "uuid": "24992f57-c459-5543-8ab6-ac7240ee3a45",
+      "types": {},
+      "value": "100n 50V",
+      "footprint": "Bus:C0603V",
+      "x": -30.8,
+      "y": -0.025,
+      "pins": {
+        "1": [
+          "GND",
+          "GND"
+        ],
+        "2": [
+          "M2_VM",
+          "M2_VM"
+        ]
+      }
+    },
+    {
+      "ref": "C17",
+      "uuid": "df064ebd-fb74-5a26-914e-8dfe4698611a",
+      "types": {},
+      "value": "100u 35V",
+      "footprint": "Bus:Bulk_D6.3",
+      "x": -36.5,
+      "y": 7,
+      "pins": {
+        "1": [
+          "M2_VM",
+          "M2_VM"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "R15",
+      "uuid": "5651e01a-c66c-52b4-a241-95a776e69acc",
+      "types": {},
+      "value": "2k49 1%",
+      "footprint": "Bus:R0805",
+      "x": -45.55,
+      "y": -0.975,
+      "pins": {
+        "1": [
+          "GND",
+          "GND"
+        ],
+        "2": [
+          "M2_CS",
+          "M2_CS"
+        ]
+      }
+    },
+    {
+      "ref": "J26",
+      "uuid": "8340f175-1a56-501d-90fc-afb74a3934dd",
+      "types": {},
+      "value": "M3 FUSED INPUT",
+      "footprint": "Bus:Fused_VM",
+      "x": -28.2,
+      "y": -25.1,
+      "pins": {
+        "1": [
+          "M3_VM",
+          "M3_VM"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "U7",
+      "uuid": "835c3793-3de2-5372-9884-e54c870fa47e",
+      "types": {
+        "1": "input",
+        "2": "input",
+        "3": "input",
+        "4": "open_collector",
+        "5": "input",
+        "6": "output",
+        "7": "input",
+        "8": "output",
+        "9": "power_in",
+        "10": "output",
+        "11": "passive",
+        "12": "passive",
+        "13": "passive",
+        "14": "passive",
+        "15": "power_in",
+        "16": "input",
+        "17": "power_in"
+      },
+      "value": "DRV8874PWPR",
+      "footprint": "Bus:DRV8874_PWP",
+      "x": -39,
+      "y": -24,
+      "pins": {
+        "1": [
+          "EN",
+          "M3_PWM"
+        ],
+        "2": [
+          "PH",
+          "M3_DIR"
+        ],
+        "3": [
+          "nSLEEP",
+          "DRIVE_ENABLE"
+        ],
+        "4": [
+          "nFAULT",
+          "DRIVER_FAULT"
+        ],
+        "5": [
+          "VREF",
+          "VREF"
+        ],
+        "6": [
+          "IPROPI",
+          "M3_CS"
+        ],
+        "7": [
+          "IMODE",
+          "GND"
+        ],
+        "8": [
+          "OUT1",
+          "M3_A"
+        ],
+        "9": [
+          "PGND",
+          "GND"
+        ],
+        "10": [
+          "OUT2",
+          "M3_B"
+        ],
+        "11": [
+          "VM",
+          "M3_VM"
+        ],
+        "12": [
+          "VCP",
+          "M3_VCP"
+        ],
+        "13": [
+          "CPH",
+          "M3_CPH"
+        ],
+        "14": [
+          "CPL",
+          "M3_CPL"
+        ],
+        "15": [
+          "GND",
+          "GND"
+        ],
+        "16": [
+          "PMODE",
+          "GND"
+        ],
+        "17": [
+          "EP",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "C18",
+      "uuid": "22ef68e4-5267-5e37-b154-b6635cac71f7",
+      "types": {},
+      "value": "22n 50V",
+      "footprint": "Bus:C0603V",
+      "x": -34.05,
+      "y": -22.200000000000003,
+      "pins": {
+        "1": [
+          "M3_CPL",
+          "M3_CPL"
+        ],
+        "2": [
+          "M3_CPH",
+          "M3_CPH"
+        ]
+      }
+    },
+    {
+      "ref": "C19",
+      "uuid": "140bb078-940c-53a0-9f3b-85925e85782e",
+      "types": {},
+      "value": "100n 50V",
+      "footprint": "Bus:C0603V",
+      "x": -32.5,
+      "y": -24.025000000000006,
+      "pins": {
+        "1": [
+          "M3_VCP",
+          "M3_VCP"
+        ],
+        "2": [
+          "M3_VM",
+          "M3_VM"
+        ]
+      }
+    },
+    {
+      "ref": "C20",
+      "uuid": "647550ea-0130-5fa0-a10c-574ad8230e8b",
+      "types": {},
+      "value": "100n 50V",
+      "footprint": "Bus:C0603V",
+      "x": -30.8,
+      "y": -24.025,
+      "pins": {
+        "1": [
+          "GND",
+          "GND"
+        ],
+        "2": [
+          "M3_VM",
+          "M3_VM"
+        ]
+      }
+    },
+    {
+      "ref": "C21",
+      "uuid": "30d381ec-4717-557c-99e0-b1322b7b9545",
+      "types": {},
+      "value": "100u 35V",
+      "footprint": "Bus:Bulk_D6.3",
+      "x": -36.5,
+      "y": -17,
+      "pins": {
+        "1": [
+          "M3_VM",
+          "M3_VM"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "R16",
+      "uuid": "c61f8bda-67b8-5952-a65d-689cdf5af2a0",
+      "types": {},
+      "value": "2k49 1%",
+      "footprint": "Bus:R0805",
+      "x": -45.55,
+      "y": -24.975,
+      "pins": {
+        "1": [
+          "GND",
+          "GND"
+        ],
+        "2": [
+          "M3_CS",
+          "M3_CS"
+        ]
+      }
+    },
+    {
+      "ref": "J27",
+      "uuid": "4944e4f1-b189-5dce-b8ab-02f7bb77109b",
+      "types": {},
+      "value": "M4 FUSED INPUT",
+      "footprint": "Bus:Fused_VM",
+      "x": 13.8,
+      "y": 24.9,
+      "pins": {
+        "1": [
+          "M4_VM",
+          "M4_VM"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "U8",
+      "uuid": "937b6f59-9f56-54fa-b5b5-54de601a5419",
+      "types": {
+        "1": "input",
+        "2": "input",
+        "3": "input",
+        "4": "open_collector",
+        "5": "input",
+        "6": "output",
+        "7": "input",
+        "8": "output",
+        "9": "power_in",
+        "10": "output",
+        "11": "passive",
+        "12": "passive",
+        "13": "passive",
+        "14": "passive",
+        "15": "power_in",
+        "16": "input",
+        "17": "power_in"
+      },
+      "value": "DRV8874PWPR",
+      "footprint": "Bus:DRV8874_PWP",
+      "x": 3,
+      "y": 26,
+      "pins": {
+        "1": [
+          "EN",
+          "M4_PWM"
+        ],
+        "2": [
+          "PH",
+          "M4_DIR"
+        ],
+        "3": [
+          "nSLEEP",
+          "DRIVE_ENABLE"
+        ],
+        "4": [
+          "nFAULT",
+          "DRIVER_FAULT"
+        ],
+        "5": [
+          "VREF",
+          "VREF"
+        ],
+        "6": [
+          "IPROPI",
+          "M4_CS"
+        ],
+        "7": [
+          "IMODE",
+          "GND"
+        ],
+        "8": [
+          "OUT1",
+          "M4_A"
+        ],
+        "9": [
+          "PGND",
+          "GND"
+        ],
+        "10": [
+          "OUT2",
+          "M4_B"
+        ],
+        "11": [
+          "VM",
+          "M4_VM"
+        ],
+        "12": [
+          "VCP",
+          "M4_VCP"
+        ],
+        "13": [
+          "CPH",
+          "M4_CPH"
+        ],
+        "14": [
+          "CPL",
+          "M4_CPL"
+        ],
+        "15": [
+          "GND",
+          "GND"
+        ],
+        "16": [
+          "PMODE",
+          "GND"
+        ],
+        "17": [
+          "EP",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "C22",
+      "uuid": "73e68ef0-d972-558e-85f4-681a998ff44b",
+      "types": {},
+      "value": "22n 50V",
+      "footprint": "Bus:C0603V",
+      "x": 7.950000000000003,
+      "y": 27.799999999999997,
+      "pins": {
+        "1": [
+          "M4_CPL",
+          "M4_CPL"
+        ],
+        "2": [
+          "M4_CPH",
+          "M4_CPH"
+        ]
+      }
+    },
+    {
+      "ref": "C23",
+      "uuid": "59b96dea-ad94-551e-92d4-d7698b270f36",
+      "types": {},
+      "value": "100n 50V",
+      "footprint": "Bus:C0603V",
+      "x": 9.5,
+      "y": 25.974999999999994,
+      "pins": {
+        "1": [
+          "M4_VCP",
+          "M4_VCP"
+        ],
+        "2": [
+          "M4_VM",
+          "M4_VM"
+        ]
+      }
+    },
+    {
+      "ref": "C24",
+      "uuid": "b050f71b-23ae-551c-9f83-548c60785bfe",
+      "types": {},
+      "value": "100n 50V",
+      "footprint": "Bus:C0603V",
+      "x": 11.2,
+      "y": 25.975,
+      "pins": {
+        "1": [
+          "GND",
+          "GND"
+        ],
+        "2": [
+          "M4_VM",
+          "M4_VM"
+        ]
+      }
+    },
+    {
+      "ref": "C25",
+      "uuid": "a20d1eee-1ddb-550f-93d5-dd444b09be11",
+      "types": {},
+      "value": "100u 35V",
+      "footprint": "Bus:Bulk_D6.3",
+      "x": 5.5,
+      "y": 33,
+      "pins": {
+        "1": [
+          "M4_VM",
+          "M4_VM"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "R17",
+      "uuid": "16a5c5ff-01aa-5bd2-ba8e-f58d0f14d8e5",
+      "types": {},
+      "value": "2k49 1%",
+      "footprint": "Bus:R0805",
+      "x": -3.55,
+      "y": 25.025,
+      "pins": {
+        "1": [
+          "GND",
+          "GND"
+        ],
+        "2": [
+          "M4_CS",
+          "M4_CS"
+        ]
+      }
+    },
+    {
+      "ref": "J28",
+      "uuid": "0275bcd0-4119-55af-a63a-77c3d138ade8",
+      "types": {},
+      "value": "M5 FUSED INPUT",
+      "footprint": "Bus:Fused_VM",
+      "x": 13.8,
+      "y": -27.1,
+      "pins": {
+        "1": [
+          "M5_VM",
+          "M5_VM"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "U9",
+      "uuid": "48ca8305-bd4b-5493-a9cd-664ba92dcb73",
+      "types": {
+        "1": "input",
+        "2": "input",
+        "3": "input",
+        "4": "open_collector",
+        "5": "input",
+        "6": "output",
+        "7": "input",
+        "8": "output",
+        "9": "power_in",
+        "10": "output",
+        "11": "passive",
+        "12": "passive",
+        "13": "passive",
+        "14": "passive",
+        "15": "power_in",
+        "16": "input",
+        "17": "power_in"
+      },
+      "value": "DRV8874PWPR",
+      "footprint": "Bus:DRV8874_PWP",
+      "x": 3,
+      "y": -26,
+      "pins": {
+        "1": [
+          "EN",
+          "M5_PWM"
+        ],
+        "2": [
+          "PH",
+          "M5_DIR"
+        ],
+        "3": [
+          "nSLEEP",
+          "DRIVE_ENABLE"
+        ],
+        "4": [
+          "nFAULT",
+          "DRIVER_FAULT"
+        ],
+        "5": [
+          "VREF",
+          "VREF"
+        ],
+        "6": [
+          "IPROPI",
+          "M5_CS"
+        ],
+        "7": [
+          "IMODE",
+          "GND"
+        ],
+        "8": [
+          "OUT1",
+          "M5_A"
+        ],
+        "9": [
+          "PGND",
+          "GND"
+        ],
+        "10": [
+          "OUT2",
+          "M5_B"
+        ],
+        "11": [
+          "VM",
+          "M5_VM"
+        ],
+        "12": [
+          "VCP",
+          "M5_VCP"
+        ],
+        "13": [
+          "CPH",
+          "M5_CPH"
+        ],
+        "14": [
+          "CPL",
+          "M5_CPL"
+        ],
+        "15": [
+          "GND",
+          "GND"
+        ],
+        "16": [
+          "PMODE",
+          "GND"
+        ],
+        "17": [
+          "EP",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "C26",
+      "uuid": "38cc723e-4e02-5904-889f-72b05ea67672",
+      "types": {},
+      "value": "22n 50V",
+      "footprint": "Bus:C0603V",
+      "x": 7.950000000000003,
+      "y": -24.200000000000003,
+      "pins": {
+        "1": [
+          "M5_CPL",
+          "M5_CPL"
+        ],
+        "2": [
+          "M5_CPH",
+          "M5_CPH"
+        ]
+      }
+    },
+    {
+      "ref": "C27",
+      "uuid": "2cbada62-121f-56fa-96b1-fef2c5d56309",
+      "types": {},
+      "value": "100n 50V",
+      "footprint": "Bus:C0603V",
+      "x": 9.5,
+      "y": -26.025000000000006,
+      "pins": {
+        "1": [
+          "M5_VCP",
+          "M5_VCP"
+        ],
+        "2": [
+          "M5_VM",
+          "M5_VM"
+        ]
+      }
+    },
+    {
+      "ref": "C28",
+      "uuid": "2b3b3ec4-338e-523e-ba21-20df8801059e",
+      "types": {},
+      "value": "100n 50V",
+      "footprint": "Bus:C0603V",
+      "x": 11.2,
+      "y": -26.025,
+      "pins": {
+        "1": [
+          "GND",
+          "GND"
+        ],
+        "2": [
+          "M5_VM",
+          "M5_VM"
+        ]
+      }
+    },
+    {
+      "ref": "C29",
+      "uuid": "c10b07a2-50cd-520a-8573-769b3c8f9660",
+      "types": {},
+      "value": "100u 35V",
+      "footprint": "Bus:Bulk_D6.3",
+      "x": 5.5,
+      "y": -19,
+      "pins": {
+        "1": [
+          "M5_VM",
+          "M5_VM"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "R18",
+      "uuid": "2902f29d-21c1-54f7-8bcf-b77c69242818",
+      "types": {},
+      "value": "1k21 1%",
+      "footprint": "Bus:R0805",
+      "x": -3.55,
+      "y": -26.975,
+      "pins": {
+        "1": [
+          "GND",
+          "GND"
+        ],
+        "2": [
+          "M5_CS",
+          "M5_CS"
+        ]
+      }
+    },
+    {
+      "ref": "R12",
+      "uuid": "fb772928-11f8-5897-b25b-ef768ce0af50",
+      "types": {},
+      "value": "2k 1%",
+      "footprint": "Bus:R0805",
+      "x": 12,
+      "y": 5,
+      "pins": {
+        "1": [
+          "3V3",
+          "3V3"
+        ],
+        "2": [
+          "VREF",
+          "VREF"
+        ]
+      }
+    },
+    {
+      "ref": "R13",
+      "uuid": "5182ed0e-b39d-5356-a8f0-0b7276ab9e33",
+      "types": {},
+      "value": "1k 1%",
+      "footprint": "Bus:R0805",
+      "x": 12,
+      "y": 2,
+      "pins": {
+        "1": [
+          "VREF",
+          "VREF"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "C9",
+      "uuid": "b9200af1-8fa5-579a-8b4f-d99a1fdcadde",
+      "types": {},
+      "value": "100n 16V",
+      "footprint": "Bus:C0805",
+      "x": 12,
+      "y": -1,
+      "pins": {
+        "1": [
+          "VREF",
+          "VREF"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "D1",
+      "uuid": "b9bb0560-ab9f-4768-b167-188a22e795e0",
+      "types": {},
+      "value": "SMBJ13A",
+      "footprint": "Diode_SMD:D_SMB",
+      "x": -34.55,
+      "y": 27.799999999999997,
+      "pins": {
+        "1": [
+          "K",
+          "M1_VM"
+        ],
+        "2": [
+          "A",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "D2",
+      "uuid": "eed19142-115a-4553-b8ad-0391c08bd6b1",
+      "types": {},
+      "value": "SMBJ13A",
+      "footprint": "Diode_SMD:D_SMB",
+      "x": -34.55,
+      "y": 3.799999999999997,
+      "pins": {
+        "1": [
+          "K",
+          "M2_VM"
+        ],
+        "2": [
+          "A",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "D3",
+      "uuid": "5b706430-a9e8-4d48-9615-e233d294689b",
+      "types": {},
+      "value": "SMBJ13A",
+      "footprint": "Diode_SMD:D_SMB",
+      "x": -34.55,
+      "y": -20.200000000000003,
+      "pins": {
+        "1": [
+          "K",
+          "M3_VM"
+        ],
+        "2": [
+          "A",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "D4",
+      "uuid": "672aeba7-143a-4028-ac3c-cb77626cbe4d",
+      "types": {},
+      "value": "SMBJ13A",
+      "footprint": "Diode_SMD:D_SMB",
+      "x": 7.450000000000003,
+      "y": 29.799999999999997,
+      "pins": {
+        "1": [
+          "K",
+          "M4_VM"
+        ],
+        "2": [
+          "A",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "D5",
+      "uuid": "882cc260-f23f-4714-934e-aa26b79e4d8d",
+      "types": {},
+      "value": "SMBJ13A",
+      "footprint": "Diode_SMD:D_SMB",
+      "x": 7.450000000000003,
+      "y": -22.200000000000003,
+      "pins": {
+        "1": [
+          "K",
+          "M5_VM"
+        ],
+        "2": [
+          "A",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "U10",
+      "uuid": "e2e2c344-847a-4ff2-b593-0bffcf2e97ff",
+      "value": "TMP1075DR",
+      "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+      "x": -45,
+      "y": 30,
+      "types": {},
+      "pins": {
+        "1": [
+          "SDA",
+          "SDA"
+        ],
+        "2": [
+          "SCL",
+          "SCL"
+        ],
+        "3": [
+          "DRIVER_FAULT",
+          "DRIVER_FAULT"
+        ],
+        "4": [
+          "GND",
+          "GND"
+        ],
+        "5": [
+          "GND",
+          "GND"
+        ],
+        "6": [
+          "GND",
+          "GND"
+        ],
+        "7": [
+          "GND",
+          "GND"
+        ],
+        "8": [
+          "3V3",
+          "3V3"
+        ]
+      }
+    },
+    {
+      "ref": "C30",
+      "uuid": "0d01ec0c-3524-4408-83d1-e5fcf3b1fdcb",
+      "value": "100n 16V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": -47,
+      "y": 25,
+      "types": {},
+      "pins": {
+        "1": [
+          "3V3",
+          "3V3"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "U11",
+      "uuid": "0c5dfde7-8e34-4bd2-be8f-e404d26305f6",
+      "value": "TMP1075DR",
+      "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+      "x": -45,
+      "y": 6,
+      "types": {},
+      "pins": {
+        "1": [
+          "SDA",
+          "SDA"
+        ],
+        "2": [
+          "SCL",
+          "SCL"
+        ],
+        "3": [
+          "DRIVER_FAULT",
+          "DRIVER_FAULT"
+        ],
+        "4": [
+          "GND",
+          "GND"
+        ],
+        "5": [
+          "GND",
+          "GND"
+        ],
+        "6": [
+          "GND",
+          "GND"
+        ],
+        "7": [
+          "3V3",
+          "3V3"
+        ],
+        "8": [
+          "3V3",
+          "3V3"
+        ]
+      }
+    },
+    {
+      "ref": "C31",
+      "uuid": "9860e01b-e2f1-4bb1-8be6-28de54054475",
+      "value": "100n 16V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": -47,
+      "y": 1,
+      "types": {},
+      "pins": {
+        "1": [
+          "3V3",
+          "3V3"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "U12",
+      "uuid": "1feaacc8-1eb9-478a-a98e-6f7badb95334",
+      "value": "TMP1075DR",
+      "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+      "x": -45,
+      "y": -18,
+      "types": {},
+      "pins": {
+        "1": [
+          "SDA",
+          "SDA"
+        ],
+        "2": [
+          "SCL",
+          "SCL"
+        ],
+        "3": [
+          "DRIVER_FAULT",
+          "DRIVER_FAULT"
+        ],
+        "4": [
+          "GND",
+          "GND"
+        ],
+        "5": [
+          "GND",
+          "GND"
+        ],
+        "6": [
+          "3V3",
+          "3V3"
+        ],
+        "7": [
+          "GND",
+          "GND"
+        ],
+        "8": [
+          "3V3",
+          "3V3"
+        ]
+      }
+    },
+    {
+      "ref": "C32",
+      "uuid": "02e190b3-7dd0-48f2-b731-514f4c2fb420",
+      "value": "100n 16V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": -47,
+      "y": -23,
+      "types": {},
+      "pins": {
+        "1": [
+          "3V3",
+          "3V3"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "U13",
+      "uuid": "de2ea0a4-b2f0-476c-8514-efca818ce5b4",
+      "value": "TMP1075DR",
+      "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+      "x": -3,
+      "y": 34,
+      "types": {},
+      "pins": {
+        "1": [
+          "SDA",
+          "SDA"
+        ],
+        "2": [
+          "SCL",
+          "SCL"
+        ],
+        "3": [
+          "DRIVER_FAULT",
+          "DRIVER_FAULT"
+        ],
+        "4": [
+          "GND",
+          "GND"
+        ],
+        "5": [
+          "GND",
+          "GND"
+        ],
+        "6": [
+          "3V3",
+          "3V3"
+        ],
+        "7": [
+          "3V3",
+          "3V3"
+        ],
+        "8": [
+          "3V3",
+          "3V3"
+        ]
+      }
+    },
+    {
+      "ref": "C33",
+      "uuid": "30efecfe-f957-4ee9-9e1c-1aabc70553b0",
+      "value": "100n 16V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": -4,
+      "y": 29.5,
+      "types": {},
+      "pins": {
+        "1": [
+          "3V3",
+          "3V3"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "U14",
+      "uuid": "f8e702ca-de0b-4b4c-bf07-a9504c73c6b0",
+      "value": "TMP1075DR",
+      "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+      "x": -3,
+      "y": -15,
+      "types": {},
+      "pins": {
+        "1": [
+          "SDA",
+          "SDA"
+        ],
+        "2": [
+          "SCL",
+          "SCL"
+        ],
+        "3": [
+          "DRIVER_FAULT",
+          "DRIVER_FAULT"
+        ],
+        "4": [
+          "GND",
+          "GND"
+        ],
+        "5": [
+          "3V3",
+          "3V3"
+        ],
+        "6": [
+          "GND",
+          "GND"
+        ],
+        "7": [
+          "GND",
+          "GND"
+        ],
+        "8": [
+          "3V3",
+          "3V3"
+        ]
+      }
+    },
+    {
+      "ref": "C34",
+      "uuid": "ccc96442-a743-4960-861c-06088c15fda5",
+      "value": "100n 16V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": -5,
+      "y": -23,
+      "types": {},
+      "pins": {
+        "1": [
+          "3V3",
+          "3V3"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "U15",
+      "uuid": "abe0e23b-6757-4873-b928-95e7140f0273",
+      "value": "MCP23008-E/SO",
+      "footprint": "Package_SO:SOIC-18W_7.5x11.6mm_P1.27mm",
+      "x": 18.5,
+      "y": -40,
+      "types": {},
+      "pins": {
+        "1": [
+          "SCL",
+          "SCL"
+        ],
+        "2": [
+          "SDA",
+          "SDA"
+        ],
+        "3": [
+          "GND",
+          "GND"
+        ],
+        "4": [
+          "GND",
+          "GND"
+        ],
+        "5": [
+          "GND",
+          "GND"
+        ],
+        "6": [
+          "IO_RESET",
+          "IO_RESET"
+        ],
+        "7": [
+          "NC",
+          null
+        ],
+        "8": [
+          "IO_INT",
+          "IO_INT"
+        ],
+        "9": [
+          "GND",
+          "GND"
+        ],
+        "10": [
+          "KICK_REQUEST",
+          "KICK_REQUEST"
+        ],
+        "11": [
+          "CHARGE_ENABLE",
+          "CHARGE_ENABLE"
+        ],
+        "12": [
+          "GPIO2",
+          "GPIO2"
+        ],
+        "13": [
+          "GPIO3",
+          "GPIO3"
+        ],
+        "14": [
+          "GPIO4",
+          "GPIO4"
+        ],
+        "15": [
+          "GPIO5",
+          "GPIO5"
+        ],
+        "16": [
+          "GPIO6",
+          "GPIO6"
+        ],
+        "17": [
+          "GPIO7",
+          "GPIO7"
+        ],
+        "18": [
+          "3V3",
+          "3V3"
+        ]
+      }
+    },
+    {
+      "ref": "C35",
+      "uuid": "484d940e-289b-43a5-a01e-0f8380e0416b",
+      "value": "100n 16V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 8,
+      "y": -48,
+      "types": {},
+      "pins": {
+        "1": [
+          "3V3",
+          "3V3"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "R19",
+      "uuid": "47a13034-aa7d-40dc-ae0a-992a3862fee7",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 10.8,
+      "y": -37.8,
+      "types": {},
+      "pins": {
+        "1": [
+          "3V3",
+          "3V3"
+        ],
+        "2": [
+          "IO_RESET",
+          "IO_RESET"
+        ]
+      }
+    },
+    {
+      "ref": "U16",
+      "uuid": "07289fa8-dcac-4703-af64-2d08b08bf528",
+      "value": "SN74LVC1G123DCTR",
+      "footprint": "Package_SO:SSOP-8_2.95x2.8mm_P0.65mm",
+      "x": 30,
+      "y": -37,
+      "types": {},
+      "pins": {
+        "1": [
+          "GND",
+          "GND"
+        ],
+        "2": [
+          "KICK_REQUEST",
+          "KICK_REQUEST"
+        ],
+        "3": [
+          "DRIVE_ENABLE",
+          "DRIVE_ENABLE"
+        ],
+        "4": [
+          "GND",
+          "GND"
+        ],
+        "5": [
+          "KICK_FIRE",
+          "KICK_FIRE"
+        ],
+        "6": [
+          "KICK_C",
+          "KICK_C"
+        ],
+        "7": [
+          "KICK_RC",
+          "KICK_RC"
+        ],
+        "8": [
+          "3V3",
+          "3V3"
+        ]
+      }
+    },
+    {
+      "ref": "R20",
+      "uuid": "abf72d5a-4bb0-447a-a5dd-95c4733d72a1",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 24,
+      "y": -33,
+      "types": {},
+      "pins": {
+        "1": [
+          "KICK_REQUEST",
+          "KICK_REQUEST"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "R21",
+      "uuid": "f58349ae-a2ba-48e4-bb56-709d23242c2f",
+      "value": "100k 1%",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 33,
+      "y": -33,
+      "types": {},
+      "pins": {
+        "1": [
+          "KICK_RC",
+          "KICK_RC"
+        ],
+        "2": [
+          "3V3",
+          "3V3"
+        ]
+      }
+    },
+    {
+      "ref": "C36",
+      "uuid": "2d82e4e8-4543-48af-a2ab-af76d5ebd17b",
+      "value": "100n X7R 100V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 35,
+      "y": -37,
+      "types": {},
+      "pins": {
+        "1": [
+          "KICK_C",
+          "KICK_C"
+        ],
+        "2": [
+          "KICK_RC",
+          "KICK_RC"
+        ]
+      }
+    },
+    {
+      "ref": "C37",
+      "uuid": "cdd8883b-51a7-4435-809d-f00bafdbe1ec",
+      "value": "100n 16V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 30,
+      "y": -41,
+      "types": {},
+      "pins": {
+        "1": [
+          "3V3",
+          "3V3"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "R22",
+      "uuid": "e689aa1b-0c2a-4193-8b7d-d30780b62017",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 25,
+      "y": -40,
+      "types": {},
+      "pins": {
+        "1": [
+          "KICK_FIRE",
+          "KICK_FIRE"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "R23",
+      "uuid": "f525bed9-fa2f-4cde-96bc-9bbd32c52739",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 29,
+      "y": -46,
+      "types": {},
+      "pins": {
+        "1": [
+          "CHARGE_ENABLE",
+          "CHARGE_ENABLE"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "J35",
+      "uuid": "4d721e13-55bd-494d-9bbf-fc40e76ff714",
+      "value": "KICK CONTROL 3V3 ONLY",
+      "footprint": "Bus:Wire6H2.54",
+      "x": 16,
+      "y": -51,
+      "types": {},
+      "pins": {
+        "1": [
+          "3V3",
+          "3V3"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ],
+        "3": [
+          "KICK_FIRE",
+          "KICK_FIRE"
+        ],
+        "4": [
+          "DRIVE_ENABLE",
+          "DRIVE_ENABLE"
+        ],
+        "5": [
+          "CHARGE_ENABLE",
+          "CHARGE_ENABLE"
+        ],
+        "6": [
+          "IO_INT",
+          "IO_INT"
+        ]
+      }
+    },
+    {
+      "ref": "J36",
+      "uuid": "99353333-172a-4183-b260-c51e1a8d5775",
+      "value": "EXPANSION GPIO 3V3",
+      "footprint": "Bus:Wire10_2x5",
+      "x": 36,
+      "y": -26,
+      "types": {},
+      "pins": {
+        "1": [
+          "3V3",
+          "3V3"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ],
+        "3": [
+          "GPIO2",
+          "GPIO2"
+        ],
+        "4": [
+          "GPIO3",
+          "GPIO3"
+        ],
+        "5": [
+          "GPIO4",
+          "GPIO4"
+        ],
+        "6": [
+          "GPIO5",
+          "GPIO5"
+        ],
+        "7": [
+          "GPIO6",
+          "GPIO6"
+        ],
+        "8": [
+          "GPIO7",
+          "GPIO7"
+        ],
+        "9": [
+          "SDA",
+          "SDA"
+        ],
+        "10": [
+          "SCL",
+          "SCL"
+        ]
+      }
+    },
+    {
+      "ref": "J37",
+      "uuid": "926a4dfc-33e1-4b88-8850-cfe1c7005c7c",
+      "value": "NAV I2C 3V3",
+      "footprint": "Bus:Wire4H2.54",
+      "x": 8,
+      "y": 46.5,
+      "types": {},
+      "pins": {
+        "1": [
+          "3V3",
+          "3V3"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ],
+        "3": [
+          "SDA",
+          "SDA"
+        ],
+        "4": [
+          "SCL",
+          "SCL"
+        ]
+      }
+    },
+    {
+      "ref": "Q1",
+      "uuid": "e5ae9591-d7f2-4bfb-99f0-b781a24824a5",
+      "value": "BC817-40,215",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "x": -16,
+      "y": 41,
+      "types": {},
+      "pins": {
+        "1": [
+          "FAN_BASE",
+          "FAN_BASE"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ],
+        "3": [
+          "FAN_PWM",
+          "FAN_PWM"
+        ]
+      }
+    },
+    {
+      "ref": "R24",
+      "uuid": "75b65c5d-2733-4fc1-a621-3205b937b8e1",
+      "value": "4k7 1%",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": -20,
+      "y": 38,
+      "types": {},
+      "pins": {
+        "1": [
+          "FAN_DRIVE",
+          "FAN_DRIVE"
+        ],
+        "2": [
+          "FAN_BASE",
+          "FAN_BASE"
+        ]
+      }
+    },
+    {
+      "ref": "R25",
+      "uuid": "701ab869-a823-4380-b769-062dcb565f79",
+      "value": "100k 1%",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": -16,
+      "y": 38,
+      "types": {},
+      "pins": {
+        "1": [
+          "FAN_BASE",
+          "FAN_BASE"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      }
+    },
+    {
+      "ref": "R26",
+      "uuid": "42223254-0885-45c7-8f94-d2acacd926f6",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": -10,
+      "y": 46,
+      "types": {},
+      "pins": {
+        "1": [
+          "FAN_TACH",
+          "FAN_TACH"
+        ],
+        "2": [
+          "3V3",
+          "3V3"
+        ]
+      }
+    },
+    {
+      "ref": "R27",
+      "uuid": "103b75ac-98ac-4117-b6e8-56db6f9f618a",
+      "value": "1k 1%",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": -7,
+      "y": 43,
+      "types": {},
+      "pins": {
+        "1": [
+          "FAN_TACH",
+          "FAN_TACH"
+        ],
+        "2": [
+          "FAN_TACH_IN",
+          "FAN_TACH_IN"
+        ]
+      }
+    },
+    {
+      "ref": "J38",
+      "uuid": "3b4c974e-22e1-49fb-b2a8-b9a00414196b",
+      "value": "FAN GND 5V TACH PWM",
+      "footprint": "Bus:Wire4H2.54",
+      "x": -15,
+      "y": 51.5,
+      "types": {},
+      "pins": {
+        "1": [
+          "GND",
+          "GND"
+        ],
+        "2": [
+          "5V",
+          "5V"
+        ],
+        "3": [
+          "FAN_TACH",
+          "FAN_TACH"
+        ],
+        "4": [
+          "FAN_PWM",
+          "FAN_PWM"
+        ]
+      }
+    },
+    {
+      "ref": "R28",
+      "uuid": "b05dcc66-6569-47e4-9298-2d512e83f8aa",
+      "types": {},
+      "value": "4k7 1%",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 10,
+      "y": 38,
+      "pins": {
+        "1": [
+          "SDA",
+          "SDA"
+        ],
+        "2": [
+          "3V3",
+          "3V3"
+        ]
+      }
+    },
+    {
+      "ref": "R29",
+      "uuid": "b10b9c12-0753-4c16-bf3b-a5d175cf0394",
+      "types": {},
+      "value": "4k7 1%",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 14,
+      "y": 38,
+      "pins": {
+        "1": [
+          "SCL",
+          "SCL"
+        ],
+        "2": [
+          "3V3",
+          "3V3"
+        ]
+      }
+    },
+    {
+      "ref": "J39",
+      "value": "PROTECTED 3S IN - 5A FUSE",
+      "footprint": "Bus:Power2",
+      "x": -65,
+      "y": 23,
+      "pins": {
+        "1": [
+          "PACK_3S",
+          "PACK_3S"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      },
+      "uuid": "298721fd-9a4d-4d17-afae-bc7fbec6fc7e",
+      "types": {},
+      "body": null,
+      "old_ref": "J1"
+    },
+    {
+      "ref": "Q2",
+      "value": "IRF4905PBF",
+      "footprint": "Package_TO_SOT_THT:TO-220-3_Vertical",
+      "x": -70,
+      "y": 6,
+      "pins": {
+        "1": [
+          "G",
+          "POWER_GATE"
+        ],
+        "2": [
+          "D",
+          "SWITCHED_3S"
+        ],
+        "3": [
+          "S",
+          "PACK_3S"
+        ]
+      },
+      "uuid": "9c13ce3d-8623-4f0e-8df5-312fbdada4fa",
+      "types": {},
+      "body": null,
+      "old_ref": "Q1"
+    },
+    {
+      "ref": "R30",
+      "value": "100k 1%",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": -70,
+      "y": -2,
+      "pins": {
+        "1": [
+          "POWER_GATE",
+          "POWER_GATE"
+        ],
+        "2": [
+          "PACK_3S",
+          "PACK_3S"
+        ]
+      },
+      "uuid": "12b4b444-2082-428b-a223-e09c898af617",
+      "types": {},
+      "body": null,
+      "old_ref": "R1"
+    },
+    {
+      "ref": "R31",
+      "value": "1k 1%",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": -73,
+      "y": -6,
+      "pins": {
+        "1": [
+          "POWER_GATE",
+          "POWER_GATE"
+        ],
+        "2": [
+          "SWITCH_CONTACT",
+          "SWITCH_CONTACT"
+        ]
+      },
+      "uuid": "b60149cd-ac37-46cc-8224-7a1e08240ec9",
+      "types": {},
+      "body": null,
+      "old_ref": "R2"
+    },
+    {
+      "ref": "C38",
+      "value": "100n 50V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": -68,
+      "y": -6,
+      "pins": {
+        "1": [
+          "POWER_GATE",
+          "POWER_GATE"
+        ],
+        "2": [
+          "PACK_3S",
+          "PACK_3S"
+        ]
+      },
+      "uuid": "aa9ec431-a539-43e5-bd73-18ea1dc6c789",
+      "types": {},
+      "body": null,
+      "old_ref": "C1"
+    },
+    {
+      "ref": "D6",
+      "value": "BZT52C12-7-F",
+      "footprint": "Diode_SMD:D_SOD-123",
+      "x": -72,
+      "y": -19,
+      "pins": {
+        "1": [
+          "PACK_3S",
+          "PACK_3S"
+        ],
+        "2": [
+          "POWER_GATE",
+          "POWER_GATE"
+        ]
+      },
+      "uuid": "dae8fe86-4102-42e4-b2d5-4da536ec4274",
+      "types": {},
+      "body": null,
+      "old_ref": "D1"
+    },
+    {
+      "ref": "J40",
+      "value": "COMPUTE RUN - CLOSE TO ENABLE",
+      "footprint": "Bus:Wire2",
+      "x": -71,
+      "y": -12,
+      "pins": {
+        "1": [
+          "SWITCH_CONTACT",
+          "SWITCH_CONTACT"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      },
+      "uuid": "88a9ba61-dbcb-4702-9d3e-4fddd83eca4f",
+      "types": {},
+      "body": null,
+      "old_ref": "J2"
+    },
+    {
+      "ref": "D7",
+      "value": "SMBJ13A",
+      "footprint": "Diode_SMD:D_SMB",
+      "x": -53,
+      "y": 24,
+      "pins": {
+        "1": [
+          "PACK_3S",
+          "PACK_3S"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      },
+      "uuid": "ee3af39c-4cb7-493c-baa1-67d600a2969d",
+      "types": {},
+      "body": null,
+      "old_ref": "D2"
+    },
+    {
+      "ref": "C39",
+      "value": "100u 35V",
+      "footprint": "Bus:Bulk_D6.3",
+      "x": -60,
+      "y": 40,
+      "pins": {
+        "1": [
+          "PACK_3S",
+          "PACK_3S"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      },
+      "uuid": "151fda4b-9944-4a95-a411-93894356c585",
+      "types": {},
+      "body": null,
+      "old_ref": "C2"
+    },
+    {
+      "ref": "U17",
+      "value": "Pololu D42V55F5 #5571",
+      "footprint": "Bus:D42_Integrated",
+      "x": -43,
+      "y": -28,
+      "pins": {
+        "1": [
+          "VIN",
+          "SWITCHED_3S"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ],
+        "3": [
+          "VOUT",
+          "REG_5V"
+        ]
+      },
+      "uuid": "d0017b33-8430-403b-a02e-3c97ac137c70",
+      "types": {},
+      "body": [
+        25.4,
+        25.4,
+        12
+      ],
+      "old_ref": "U1"
+    },
+    {
+      "ref": "U18",
+      "value": "Pololu D24V5F3 #2842",
+      "footprint": "Bus:D24_Integrated",
+      "x": -12,
+      "y": 44,
+      "pins": {
+        "1": [
+          "VIN",
+          "SWITCHED_3S"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ],
+        "3": [
+          "VOUT",
+          "AUX_3V3"
+        ],
+        "4": [
+          "SHDN NC",
+          null
+        ]
+      },
+      "uuid": "2d601afc-9014-4a1e-8c7f-cd62cff53854",
+      "types": {},
+      "body": [
+        13,
+        10,
+        6
+      ],
+      "old_ref": "U2"
+    },
+    {
+      "ref": "J41",
+      "value": "5V SERVICE LINK - OPEN FOR USB FLASH",
+      "footprint": "Bus:Power2",
+      "x": -38,
+      "y": -60,
+      "pins": {
+        "1": [
+          "REG_5V",
+          "REG_5V"
+        ],
+        "2": [
+          "CM5_5V",
+          "CM5_5V"
+        ]
+      },
+      "uuid": "0a22efdd-c9de-4420-9f50-45684af5a4db",
+      "types": {},
+      "body": null,
+      "old_ref": "J3"
+    },
+    {
+      "ref": "U19",
+      "value": "Waveshare CM5-NANO-B + CM5",
+      "footprint": "Bus:CM5_Integrated",
+      "x": -10,
+      "y": 12,
+      "pins": {
+        "1": [
+          "GPIO40.1",
+          null
+        ],
+        "2": [
+          "GPIO40.2",
+          "CM5_5V"
+        ],
+        "3": [
+          "GPIO40.3",
+          null
+        ],
+        "4": [
+          "GPIO40.4",
+          "CM5_5V"
+        ],
+        "5": [
+          "GPIO40.5",
+          null
+        ],
+        "6": [
+          "GPIO40.6",
+          "GND"
+        ],
+        "7": [
+          "GPIO40.7",
+          null
+        ],
+        "8": [
+          "GPIO40.8",
+          "CM5_TX"
+        ],
+        "9": [
+          "GPIO40.9",
+          "GND"
+        ],
+        "10": [
+          "GPIO40.10",
+          "CM5_RX"
+        ],
+        "11": [
+          "GPIO40.11",
+          null
+        ],
+        "12": [
+          "GPIO40.12",
+          null
+        ],
+        "13": [
+          "GPIO40.13",
+          null
+        ],
+        "14": [
+          "GPIO40.14",
+          "GND"
+        ],
+        "15": [
+          "GPIO40.15",
+          null
+        ],
+        "16": [
+          "GPIO40.16",
+          null
+        ],
+        "17": [
+          "GPIO40.17",
+          null
+        ],
+        "18": [
+          "GPIO40.18",
+          null
+        ],
+        "19": [
+          "GPIO40.19",
+          null
+        ],
+        "20": [
+          "GPIO40.20",
+          "GND"
+        ],
+        "21": [
+          "GPIO40.21",
+          null
+        ],
+        "22": [
+          "GPIO40.22",
+          null
+        ],
+        "23": [
+          "GPIO40.23",
+          null
+        ],
+        "24": [
+          "GPIO40.24",
+          null
+        ],
+        "25": [
+          "GPIO40.25",
+          "GND"
+        ],
+        "26": [
+          "GPIO40.26",
+          null
+        ],
+        "27": [
+          "GPIO40.27",
+          null
+        ],
+        "28": [
+          "GPIO40.28",
+          null
+        ],
+        "29": [
+          "GPIO40.29",
+          null
+        ],
+        "30": [
+          "GPIO40.30",
+          "GND"
+        ],
+        "31": [
+          "GPIO40.31",
+          null
+        ],
+        "32": [
+          "GPIO40.32",
+          null
+        ],
+        "33": [
+          "GPIO40.33",
+          null
+        ],
+        "34": [
+          "GPIO40.34",
+          "GND"
+        ],
+        "35": [
+          "GPIO40.35",
+          null
+        ],
+        "36": [
+          "GPIO40.36",
+          null
+        ],
+        "37": [
+          "GPIO40.37",
+          null
+        ],
+        "38": [
+          "GPIO40.38",
+          null
+        ],
+        "39": [
+          "GPIO40.39",
+          "GND"
+        ],
+        "40": [
+          "GPIO40.40",
+          null
+        ],
+        "41": [
+          "H2.2 IO VREF",
+          "CM5_IO_3V3"
+        ]
+      },
+      "uuid": "d688784b-4fed-421b-95d9-e2079b7b8d19",
+      "types": {},
+      "body": [
+        55,
+        41,
+        35
+      ],
+      "old_ref": "U3"
+    },
+    {
+      "ref": "U20",
+      "value": "TCA9517ADGKR",
+      "footprint": "Bus:TCA9517_DGK",
+      "x": -5,
+      "y": 68,
+      "pins": {
+        "1": [
+          "VCCA",
+          "3V3"
+        ],
+        "2": [
+          "SCLA",
+          "SCL"
+        ],
+        "3": [
+          "SDAA",
+          "SDA"
+        ],
+        "4": [
+          "GND",
+          "GND"
+        ],
+        "5": [
+          "EN",
+          "3V3"
+        ],
+        "6": [
+          "SDAB",
+          "AUX_SDA"
+        ],
+        "7": [
+          "SCLB",
+          "AUX_SCL"
+        ],
+        "8": [
+          "VCCB",
+          "AUX_3V3"
+        ]
+      },
+      "uuid": "93525dc9-4d74-448e-9e98-c88fbcbb76eb",
+      "types": {},
+      "body": null,
+      "old_ref": "U4"
+    },
+    {
+      "ref": "C40",
+      "value": "100n 16V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": -11,
+      "y": 69,
+      "pins": {
+        "1": [
+          "GND",
+          "GND"
+        ],
+        "2": [
+          "MAIN_3V3",
+          "3V3"
+        ]
+      },
+      "uuid": "bdc094fe-fbc9-48e3-8e8b-8493044a1548",
+      "types": {},
+      "body": null,
+      "old_ref": "C3"
+    },
+    {
+      "ref": "C41",
+      "value": "100n 16V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 1,
+      "y": 69,
+      "pins": {
+        "1": [
+          "AUX_3V3",
+          "AUX_3V3"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      },
+      "uuid": "cf066615-9219-4fd3-9c51-06668005b744",
+      "types": {},
+      "body": null,
+      "old_ref": "C4"
+    },
+    {
+      "ref": "R32",
+      "value": "4k7 1%",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": -10,
+      "y": 63,
+      "pins": {
+        "1": [
+          "AUX_SDA",
+          "AUX_SDA"
+        ],
+        "2": [
+          "AUX_3V3",
+          "AUX_3V3"
+        ]
+      },
+      "uuid": "0c9b1d0a-c6ac-4a84-91d1-536a6b5d4e1b",
+      "types": {},
+      "body": null,
+      "old_ref": "R3"
+    },
+    {
+      "ref": "R33",
+      "value": "4k7 1%",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": -1,
+      "y": 63,
+      "pins": {
+        "1": [
+          "AUX_SCL",
+          "AUX_SCL"
+        ],
+        "2": [
+          "AUX_3V3",
+          "AUX_3V3"
+        ]
+      },
+      "uuid": "85e57e39-eb1a-4302-9c16-ef8c99335c86",
+      "types": {},
+      "body": null,
+      "old_ref": "R4"
+    },
+    {
+      "ref": "U21",
+      "value": "SN74LVC2G125DCTR",
+      "footprint": "Package_SO:SSOP-8_2.95x2.8mm_P0.65mm",
+      "x": 43,
+      "y": -55,
+      "pins": {
+        "1": [
+          "1OE_N",
+          "UART_OE_N"
+        ],
+        "2": [
+          "1A",
+          "AUX_RX_RAW"
+        ],
+        "3": [
+          "2Y",
+          "BUF_TX"
+        ],
+        "4": [
+          "GND",
+          "GND"
+        ],
+        "5": [
+          "2A",
+          "CM5_TX"
+        ],
+        "6": [
+          "1Y",
+          "CM5_RX"
+        ],
+        "7": [
+          "2OE_N",
+          "UART_OE_N"
+        ],
+        "8": [
+          "VCC",
+          "CM5_IO_3V3"
+        ]
+      },
+      "uuid": "0d7e3cb3-5f42-4034-b73b-23618fa015c8",
+      "types": {},
+      "body": null,
+      "old_ref": "U5"
+    },
+    {
+      "ref": "C42",
+      "value": "100n 16V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 49,
+      "y": -54,
+      "pins": {
+        "1": [
+          "CM5_IO_3V3",
+          "CM5_IO_3V3"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      },
+      "uuid": "d73f67c2-fae8-40e5-83ec-8b6edd7c0161",
+      "types": {},
+      "body": null,
+      "old_ref": "C5"
+    },
+    {
+      "ref": "R34",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": -20,
+      "y": 65,
+      "pins": {
+        "1": [
+          "RADIO_STATE",
+          "GPIO7"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      },
+      "uuid": "fd3dc260-a598-4db1-a4c2-4e4567a222d7",
+      "types": {},
+      "body": null,
+      "old_ref": "R5"
+    },
+    {
+      "ref": "R35",
+      "value": "1k 1%",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 45,
+      "y": -59,
+      "pins": {
+        "1": [
+          "AUX_RX",
+          "AUX_RX"
+        ],
+        "2": [
+          "AUX_RX_RAW",
+          "AUX_RX_RAW"
+        ]
+      },
+      "uuid": "86867f3e-0a7d-41c4-8bd8-6fa7909ff0e6",
+      "types": {},
+      "body": null,
+      "old_ref": "R6"
+    },
+    {
+      "ref": "J42",
+      "value": "AUX UART 5V POWER / 3V3 SIGNALS",
+      "footprint": "Bus:Wire4",
+      "x": 42,
+      "y": -49,
+      "pins": {
+        "1": [
+          "REG_5V",
+          "REG_5V"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ],
+        "3": [
+          "AUX_TX",
+          "AUX_TX"
+        ],
+        "4": [
+          "AUX_RX",
+          "AUX_RX"
+        ]
+      },
+      "uuid": "89f46b64-a691-4ff5-b5c8-515cc7597364",
+      "types": {},
+      "body": null,
+      "old_ref": "J6"
+    },
+    {
+      "ref": "J43",
+      "value": "BNO055 / MINIMU",
+      "footprint": "Bus:Wire4",
+      "x": 7,
+      "y": 72,
+      "pins": {
+        "1": [
+          "AUX_3V3",
+          "AUX_3V3"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ],
+        "3": [
+          "AUX_SDA",
+          "AUX_SDA"
+        ],
+        "4": [
+          "AUX_SCL",
+          "AUX_SCL"
+        ]
+      },
+      "uuid": "df68e5b1-a788-40c9-972d-813ef02065cf",
+      "types": {},
+      "body": null,
+      "old_ref": "J8"
+    },
+    {
+      "ref": "J44",
+      "value": "OTOS / I2C FLOW",
+      "footprint": "Bus:Wire4",
+      "x": 23,
+      "y": 70,
+      "pins": {
+        "1": [
+          "OTOS_3V0",
+          "OTOS_3V0"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ],
+        "3": [
+          "OTOS_SDA",
+          "OTOS_SDA"
+        ],
+        "4": [
+          "OTOS_SCL",
+          "OTOS_SCL"
+        ]
+      },
+      "uuid": "4a2536f5-572a-4bdf-9e96-0b95dd77fb8f",
+      "types": {},
+      "body": null,
+      "old_ref": "J9"
+    },
+    {
+      "ref": "J45",
+      "value": "KICKER FUSED 3S INPUT 1A MAX",
+      "footprint": "Bus:Power2",
+      "x": 54,
+      "y": -43,
+      "pins": {
+        "1": [
+          "KICK_3S",
+          "KICK_3S"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      },
+      "uuid": "ccd4a1a9-ccd9-4f9e-afb0-2c8c53c3cf5f",
+      "types": {},
+      "body": null,
+      "old_ref": "J10"
+    },
+    {
+      "ref": "U22",
+      "value": "SN74LVC1G08DBVR",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+      "x": 66,
+      "y": -32,
+      "pins": {
+        "1": [
+          "A",
+          "KICK_FIRE"
+        ],
+        "2": [
+          "B",
+          "DRIVE_ENABLE"
+        ],
+        "3": [
+          "GND",
+          "GND"
+        ],
+        "4": [
+          "Y",
+          "KICK_FIRE_OUT"
+        ],
+        "5": [
+          "VCC",
+          "AUX_3V3"
+        ]
+      },
+      "uuid": "b1d33a09-13f7-4820-a5b9-e1c16ccd1f42",
+      "types": {},
+      "body": null,
+      "old_ref": "U6"
+    },
+    {
+      "ref": "R36",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 63,
+      "y": -26,
+      "pins": {
+        "1": [
+          "KICK_FIRE",
+          "KICK_FIRE_OUT"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      },
+      "uuid": "753bea57-5d73-4de3-8a39-0920ba435382",
+      "types": {},
+      "body": null,
+      "old_ref": "R7"
+    },
+    {
+      "ref": "C43",
+      "value": "100n 16V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 70,
+      "y": -27,
+      "pins": {
+        "1": [
+          "AUX_3V3",
+          "AUX_3V3"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      },
+      "uuid": "569390b1-3eb9-4ff4-af5c-144bd9c6a25e",
+      "types": {},
+      "body": null,
+      "old_ref": "C6"
+    },
+    {
+      "ref": "D8",
+      "value": "SMBJ13A",
+      "footprint": "Diode_SMD:D_SMB",
+      "x": 59,
+      "y": -37,
+      "pins": {
+        "1": [
+          "KICK_3S",
+          "KICK_3S"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      },
+      "uuid": "2fc49100-43ad-452e-9800-44c854036e4e",
+      "types": {},
+      "body": null,
+      "old_ref": "D3"
+    },
+    {
+      "ref": "J46",
+      "value": "LEGACY KICK - FIRE 3S GND",
+      "footprint": "Bus:Power3",
+      "x": 61,
+      "y": -9,
+      "pins": {
+        "1": [
+          "KICK_FIRE",
+          "KICK_FIRE_OUT"
+        ],
+        "2": [
+          "KICK_3S",
+          "KICK_3S"
+        ],
+        "3": [
+          "GND",
+          "GND"
+        ]
+      },
+      "uuid": "f15eef99-e5fe-4b44-975b-d63214d6e0c7",
+      "types": {},
+      "body": null,
+      "old_ref": "J12"
+    },
+    {
+      "ref": "J47",
+      "value": "KICK CHARGE READY 3V3",
+      "footprint": "Bus:Wire4",
+      "x": 65,
+      "y": -21,
+      "pins": {
+        "1": [
+          "GND",
+          "GND"
+        ],
+        "2": [
+          "CHARGE_ENABLE",
+          "CHARGE_ENABLE"
+        ],
+        "3": [
+          "READY_RAW",
+          "READY_RAW"
+        ],
+        "4": [
+          "DRIVE_PERMIT",
+          "DRIVE_ENABLE"
+        ]
+      },
+      "uuid": "78aca0a7-58a2-49e4-9672-87c4b94c648b",
+      "types": {},
+      "body": null,
+      "old_ref": "J13"
+    },
+    {
+      "ref": "D9",
+      "value": "LTST-C170KGKT",
+      "footprint": "LED_SMD:LED_0805_2012Metric",
+      "x": -39,
+      "y": 60,
+      "pins": {
+        "1": [
+          "GND",
+          "GND"
+        ],
+        "2": [
+          "LED_5V",
+          "LED_5V"
+        ]
+      },
+      "uuid": "6ad7fc87-2638-4d94-a140-013e6307dbe7",
+      "types": {},
+      "body": null,
+      "old_ref": "D4"
+    },
+    {
+      "ref": "R37",
+      "value": "1k 1%",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": -43,
+      "y": 57,
+      "pins": {
+        "1": [
+          "REG_5V",
+          "REG_5V"
+        ],
+        "2": [
+          "LED_5V",
+          "LED_5V"
+        ]
+      },
+      "uuid": "7805c92d-1c5f-4313-b416-7adb7fee326b",
+      "types": {},
+      "body": null,
+      "old_ref": "R8"
+    },
+    {
+      "ref": "D10",
+      "value": "LTST-C170KGKT",
+      "footprint": "LED_SMD:LED_0805_2012Metric",
+      "x": -32,
+      "y": 64,
+      "pins": {
+        "1": [
+          "GND",
+          "GND"
+        ],
+        "2": [
+          "LED_3V3",
+          "LED_3V3"
+        ]
+      },
+      "uuid": "bd3a5a2f-fe6c-4d78-9edc-8e43e5e960cf",
+      "types": {},
+      "body": null,
+      "old_ref": "D5"
+    },
+    {
+      "ref": "R38",
+      "value": "1k 1%",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": -30,
+      "y": 60,
+      "pins": {
+        "1": [
+          "AUX_3V3",
+          "AUX_3V3"
+        ],
+        "2": [
+          "LED_3V3",
+          "LED_3V3"
+        ]
+      },
+      "uuid": "544e8cfb-9a88-4ae6-a1d7-66528cc8db3a",
+      "types": {},
+      "body": null,
+      "old_ref": "R9"
+    },
+    {
+      "ref": "R39",
+      "value": "1k 1%",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 63,
+      "y": -2,
+      "pins": {
+        "1": [
+          "READY_RAW",
+          "READY_RAW"
+        ],
+        "2": [
+          "KICK_READY",
+          "GPIO2"
+        ]
+      },
+      "uuid": "5fe4abf8-26e0-4629-8467-fffbea8f6444",
+      "types": {},
+      "body": null,
+      "old_ref": "R10"
+    },
+    {
+      "ref": "R40",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 69,
+      "y": -2,
+      "pins": {
+        "1": [
+          "KICK_READY",
+          "GPIO2"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      },
+      "uuid": "8757a86e-bf8d-4d88-9482-38d894097a72",
+      "types": {},
+      "body": null,
+      "old_ref": "R11"
+    },
+    {
+      "ref": "U23",
+      "value": "TPS7A2030PDBVR",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+      "x": 27,
+      "y": 60,
+      "pins": {
+        "1": [
+          "IN",
+          "REG_5V"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ],
+        "3": [
+          "EN",
+          "REG_5V"
+        ],
+        "4": [
+          "NC",
+          null
+        ],
+        "5": [
+          "OUT",
+          "OTOS_3V0"
+        ]
+      },
+      "uuid": "3478490d-d07f-4321-848b-1b10c90808b0",
+      "types": {},
+      "body": null,
+      "old_ref": "U7"
+    },
+    {
+      "ref": "C44",
+      "value": "10u 10V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 23,
+      "y": 61,
+      "pins": {
+        "1": [
+          "REG_5V",
+          "REG_5V"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      },
+      "uuid": "19f1e252-ee63-43d6-8441-ab3a9391f0df",
+      "types": {},
+      "body": null,
+      "old_ref": "C7"
+    },
+    {
+      "ref": "C45",
+      "value": "10u 10V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 31,
+      "y": 61,
+      "pins": {
+        "1": [
+          "OTOS_3V0",
+          "OTOS_3V0"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      },
+      "uuid": "fbe41893-954b-4071-9c45-9f268ae82400",
+      "types": {},
+      "body": null,
+      "old_ref": "C8"
+    },
+    {
+      "ref": "U24",
+      "value": "TCA9517ADGKR",
+      "footprint": "Bus:TCA9517_DGK",
+      "x": 38,
+      "y": 58,
+      "pins": {
+        "1": [
+          "VCCA",
+          "3V3"
+        ],
+        "2": [
+          "SCLA",
+          "SCL"
+        ],
+        "3": [
+          "SDAA",
+          "SDA"
+        ],
+        "4": [
+          "GND",
+          "GND"
+        ],
+        "5": [
+          "EN",
+          "3V3"
+        ],
+        "6": [
+          "SDAB",
+          "OTOS_SDA"
+        ],
+        "7": [
+          "SCLB",
+          "OTOS_SCL"
+        ],
+        "8": [
+          "VCCB",
+          "OTOS_3V0"
+        ]
+      },
+      "uuid": "2c21387c-9ea7-405c-b682-36e1e52fba5e",
+      "types": {},
+      "body": null,
+      "old_ref": "U8"
+    },
+    {
+      "ref": "C46",
+      "value": "100n 16V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 43,
+      "y": 61,
+      "pins": {
+        "1": [
+          "OTOS_3V0",
+          "OTOS_3V0"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      },
+      "uuid": "c866c93b-3ad8-4a92-b1d1-10ebbc12cda1",
+      "types": {},
+      "body": null,
+      "old_ref": "C9"
+    },
+    {
+      "ref": "R41",
+      "value": "4k7 1%",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 44,
+      "y": 55,
+      "pins": {
+        "1": [
+          "OTOS_SDA",
+          "OTOS_SDA"
+        ],
+        "2": [
+          "OTOS_3V0",
+          "OTOS_3V0"
+        ]
+      },
+      "uuid": "3f1fb33a-2a21-4dd9-af0b-6e73fd86a01a",
+      "types": {},
+      "body": null,
+      "old_ref": "R12"
+    },
+    {
+      "ref": "R42",
+      "value": "4k7 1%",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 49,
+      "y": 55,
+      "pins": {
+        "1": [
+          "OTOS_SCL",
+          "OTOS_SCL"
+        ],
+        "2": [
+          "OTOS_3V0",
+          "OTOS_3V0"
+        ]
+      },
+      "uuid": "abc9ff55-6f20-4d14-9b7d-8051a62a4606",
+      "types": {},
+      "body": null,
+      "old_ref": "R13"
+    },
+    {
+      "ref": "C47",
+      "value": "100n 16V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 33,
+      "y": 55,
+      "pins": {
+        "1": [
+          "GND",
+          "GND"
+        ],
+        "2": [
+          "MAIN_3V3",
+          "3V3"
+        ]
+      },
+      "uuid": "b2fd1d37-3b88-4a19-b86e-313f9715a232",
+      "types": {},
+      "body": null,
+      "old_ref": "C10"
+    },
+    {
+      "ref": "R43",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 61,
+      "y": -31,
+      "pins": {
+        "1": [
+          "KICK_REQUEST",
+          "KICK_FIRE"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      },
+      "uuid": "60e76834-ab5c-4e13-897c-502f9006d77d",
+      "types": {},
+      "body": null,
+      "old_ref": "R14"
+    },
+    {
+      "ref": "R44",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 66,
+      "y": -38,
+      "pins": {
+        "1": [
+          "DRIVE_PERMIT",
+          "DRIVE_ENABLE"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      },
+      "uuid": "382e86d0-2e46-48ce-b8eb-c8a48d8f168b",
+      "types": {},
+      "body": null,
+      "old_ref": "R15"
+    },
+    {
+      "ref": "R45",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 71,
+      "y": -16,
+      "pins": {
+        "1": [
+          "CHARGE_ENABLE",
+          "CHARGE_ENABLE"
+        ],
+        "2": [
+          "GND",
+          "GND"
+        ]
+      },
+      "uuid": "8c7f9030-ec05-4199-9eb0-9657c8d3b2b4",
+      "types": {},
+      "body": null,
+      "old_ref": "R16"
+    },
+    {
+      "ref": "Q3",
+      "old_ref": "Q3",
+      "value": "BC817-40,215",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "x": 35,
+      "y": -54.5,
+      "pins": {
+        "1": [
+          "B",
+          "UART_OE_BASE"
+        ],
+        "2": [
+          "E",
+          "GND"
+        ],
+        "3": [
+          "C",
+          "UART_OE_N"
+        ]
+      },
+      "uuid": "0536d896-d900-4574-a025-ec0f84cd7608",
+      "body": null,
+      "types": {}
+    },
+    {
+      "ref": "R46",
+      "old_ref": "R46",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 31,
+      "y": -54.5,
+      "pins": {
+        "1": [
+          "REG_5V",
+          "REG_5V"
+        ],
+        "2": [
+          "BASE",
+          "UART_OE_BASE"
+        ]
+      },
+      "uuid": "051515bd-e343-484e-ba2b-5a9927f8ba21",
+      "body": null,
+      "types": {}
+    },
+    {
+      "ref": "R47",
+      "old_ref": "R47",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 35,
+      "y": -60,
+      "pins": {
+        "1": [
+          "OE_N",
+          "UART_OE_N"
+        ],
+        "2": [
+          "IO_VREF",
+          "CM5_IO_3V3"
+        ]
+      },
+      "uuid": "89e63867-4846-4616-82ee-cf050af4f87d",
+      "body": null,
+      "types": {}
+    },
+    {
+      "ref": "R48",
+      "old_ref": "R48",
+      "value": "1k 1%",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "x": 40,
+      "y": -60.5,
+      "pins": {
+        "1": [
+          "BUF_TX",
+          "BUF_TX"
+        ],
+        "2": [
+          "AUX_TX",
+          "AUX_TX"
+        ]
+      },
+      "uuid": "d3ac39bb-1cef-4e91-bb1e-7bb9f39278c3",
+      "body": null,
+      "types": {}
+    }
+  ],
+  "outline": [
+    {
+      "outer": true,
+      "segments": [
+        {
+          "kind": "arc",
+          "start": [
+            78.0,
+            0.0
+          ],
+          "mid": [
+            55.15432893255071,
+            55.154328932550705
+          ],
+          "end": [
+            4.776122516674678e-15,
+            78.0
+          ],
+          "center": [
+            0,
+            0
+          ],
+          "radius": 78
+        },
+        {
+          "kind": "arc",
+          "start": [
+            4.776122516674678e-15,
+            78.0
+          ],
+          "mid": [
+            -55.154328932550705,
+            55.15432893255071
+          ],
+          "end": [
+            -78.0,
+            9.552245033349356e-15
+          ],
+          "center": [
+            0,
+            0
+          ],
+          "radius": 78
+        },
+        {
+          "kind": "arc",
+          "start": [
+            -78.0,
+            9.552245033349356e-15
+          ],
+          "mid": [
+            -55.15432893255072,
+            -55.154328932550705
+          ],
+          "end": [
+            -1.432836755002403e-14,
+            -78.0
+          ],
+          "center": [
+            0,
+            0
+          ],
+          "radius": 78
+        },
+        {
+          "kind": "arc",
+          "start": [
+            -1.432836755002403e-14,
+            -78.0
+          ],
+          "mid": [
+            55.15432893255069,
+            -55.15432893255072
+          ],
+          "end": [
+            78.0,
+            -1.910449006669871e-14
+          ],
+          "center": [
+            0,
+            0
+          ],
+          "radius": 78
+        }
+      ]
+    },
+    {
+      "outer": false,
+      "segments": [
+        {
+          "kind": "line",
+          "start": [
+            18.5,
+            -32
+          ],
+          "end": [
+            24.547875144394,
+            -32
+          ]
+        },
+        {
+          "kind": "line",
+          "start": [
+            24.547875144394,
+            -32
+          ],
+          "end": [
+            24.547875144394,
+            -19
+          ]
+        },
+        {
+          "kind": "line",
+          "start": [
+            24.547875144394,
+            -19
+          ],
+          "end": [
+            40,
+            -19
+          ]
+        },
+        {
+          "kind": "arc",
+          "start": [
+            40.000000000000014,
+            -19.00000000000002
+          ],
+          "mid": [
+            46.59820526781424,
+            2.773937572197
+          ],
+          "end": [
+            40.000000000000014,
+            24.54787514439402
+          ],
+          "center": [
+            7.37233632742414,
+            2.773937572197
+          ],
+          "radius": 39.2258689403901
+        },
+        {
+          "kind": "line",
+          "start": [
+            40,
+            24.547875144394
+          ],
+          "end": [
+            24.547875144394,
+            24.547875144394
+          ]
+        },
+        {
+          "kind": "line",
+          "start": [
+            24.547875144394,
+            24.547875144394
+          ],
+          "end": [
+            24.547875144394,
+            39
+          ]
+        },
+        {
+          "kind": "line",
+          "start": [
+            24.547875144394,
+            39
+          ],
+          "end": [
+            18.5,
+            39
+          ]
+        },
+        {
+          "kind": "line",
+          "start": [
+            18.5,
+            39
+          ],
+          "end": [
+            18.5,
+            -32
+          ]
+        }
+      ]
+    }
+  ],
+  "preintegration_outer_outline": {
+    "outer": true,
+    "segments": [
+      {
+        "kind": "arc",
+        "start": [
+          44.49466101903625,
+          -40.25202033191695
+        ],
+        "mid": [
+          60.0,
+          0.0
+        ],
+        "end": [
+          44.49466101903625,
+          40.25202033191695
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "radius": 60
+      },
+      {
+        "kind": "line",
+        "start": [
+          44.49466101903625,
+          40.25202033191695
+        ],
+        "end": [
+          46.669047558312144,
+          42.426406871192846
+        ]
+      },
+      {
+        "kind": "arc",
+        "start": [
+          46.669047558312144,
+          42.426406871192846
+        ],
+        "mid": [
+          46.669047558312144,
+          46.66904755831214
+        ],
+        "end": [
+          42.42640687119285,
+          46.66904755831214
+        ],
+        "center": [
+          44.5477272147525,
+          44.54772721475249
+        ],
+        "radius": 3
+      },
+      {
+        "kind": "line",
+        "start": [
+          42.42640687119285,
+          46.66904755831214
+        ],
+        "end": [
+          40.25202033191695,
+          44.49466101903625
+        ]
+      },
+      {
+        "kind": "arc",
+        "start": [
+          40.25202033191695,
+          44.49466101903625
+        ],
+        "mid": [
+          3.67394039744206e-15,
+          60.0
+        ],
+        "end": [
+          -40.252020331916945,
+          44.49466101903626
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "radius": 60
+      },
+      {
+        "kind": "line",
+        "start": [
+          -40.252020331916945,
+          44.49466101903626
+        ],
+        "end": [
+          -42.426406871192846,
+          46.669047558312144
+        ]
+      },
+      {
+        "kind": "arc",
+        "start": [
+          -42.426406871192846,
+          46.669047558312144
+        ],
+        "mid": [
+          -46.66904755831214,
+          46.669047558312144
+        ],
+        "end": [
+          -46.66904755831214,
+          42.42640687119285
+        ],
+        "center": [
+          -44.54772721475249,
+          44.5477272147525
+        ],
+        "radius": 3
+      },
+      {
+        "kind": "line",
+        "start": [
+          -46.66904755831214,
+          42.42640687119285
+        ],
+        "end": [
+          -44.49466101903625,
+          40.25202033191695
+        ]
+      },
+      {
+        "kind": "arc",
+        "start": [
+          -44.49466101903625,
+          40.25202033191695
+        ],
+        "mid": [
+          -60.0,
+          7.34788079488412e-15
+        ],
+        "end": [
+          -44.494661019036265,
+          -40.25202033191694
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "radius": 60
+      },
+      {
+        "kind": "line",
+        "start": [
+          -44.494661019036265,
+          -40.25202033191694
+        ],
+        "end": [
+          -46.66904755831215,
+          -42.426406871192846
+        ]
+      },
+      {
+        "kind": "arc",
+        "start": [
+          -46.66904755831215,
+          -42.426406871192846
+        ],
+        "mid": [
+          -46.66904755831215,
+          -46.66904755831214
+        ],
+        "end": [
+          -42.42640687119287,
+          -46.66904755831214
+        ],
+        "center": [
+          -44.547727214752506,
+          -44.54772721475249
+        ],
+        "radius": 3
+      },
+      {
+        "kind": "line",
+        "start": [
+          -42.42640687119287,
+          -46.66904755831214
+        ],
+        "end": [
+          -40.25202033191695,
+          -44.49466101903625
+        ]
+      },
+      {
+        "kind": "arc",
+        "start": [
+          -40.25202033191695,
+          -44.49466101903625
+        ],
+        "mid": [
+          -1.1021821192326178e-14,
+          -60.0
+        ],
+        "end": [
+          40.25202033191694,
+          -44.494661019036265
+        ],
+        "center": [
+          0,
+          0
+        ],
+        "radius": 60
+      },
+      {
+        "kind": "line",
+        "start": [
+          40.25202033191694,
+          -44.494661019036265
+        ],
+        "end": [
+          42.42640687119284,
+          -46.66904755831215
+        ]
+      },
+      {
+        "kind": "arc",
+        "start": [
+          42.42640687119284,
+          -46.66904755831215
+        ],
+        "mid": [
+          46.66904755831213,
+          -46.66904755831215
+        ],
+        "end": [
+          46.66904755831213,
+          -42.42640687119287
+        ],
+        "center": [
+          44.547727214752484,
+          -44.547727214752506
+        ],
+        "radius": 3
+      },
+      {
+        "kind": "line",
+        "start": [
+          46.66904755831213,
+          -42.42640687119287
+        ],
+        "end": [
+          44.49466101903625,
+          -40.25202033191696
+        ]
+      }
+    ]
+  },
+  "module_base_above_main_top_mm": 31
+}

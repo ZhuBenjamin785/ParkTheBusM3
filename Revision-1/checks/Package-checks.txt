@@ -1,0 +1,6 @@
+All 18 tracked firmware files, including both HEX files, byte-identical to corrected 30b5e76.
+16 static local documentation/image links resolve. Interactive map JavaScript syntax checked; browser runtime unavailable locally, so no browser interaction result is claimed.
+Schematic PDFs: main 30 pages, line 12; integrated UART page rendered for visual inspection.
+Four retained KiCad JSON reports are clear of configured violations, opens and parity errors; fresh read-only check passed.
+Native PCB model paths are portable. Two PCB projects only; no obsolete compute PCB remains.
+Both fabrication ZIPs pass CRC and exclude drill-map artwork.

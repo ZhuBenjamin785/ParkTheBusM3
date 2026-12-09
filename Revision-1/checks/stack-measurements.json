@@ -12,12 +12,12 @@
     6.295
   ],
   "main_bbox_at_floor_datum": [
-    -60.0,
-    -60.0,
-    59.715,
-    60.0,
-    60.0,
-    70.445
+    -78.0,
+    -78.0,
+    54.395,
+    78.0,
+    78.0,
+    130.145
   ],
   "carrier_bbox": [
     -65.6,
@@ -28,7 +28,7 @@
     52.55
   ],
   "ring_to_carrier_mm": 44.398,
-  "carrier_to_main_mm": 7.165,
+  "carrier_to_main_mm": 2.264,
   "line_holes": [
     [
       -62,
@@ -66,6 +66,17 @@
   "bulk_top_floor_mm": 77.14999999999999,
   "bulk_extension_to_controller_mm": 6.8,
   "ring_head_floor_min_mm": 1.65,
+  "integrated_compute": {
+    "main_outline_diameter_mm": 156,
+    "tray_underside_floor_mm": 89.14999999999999,
+    "tray_top_floor_mm": 91.14999999999999,
+    "module_base_above_main_top_mm": 31,
+    "module_envelope_top_floor_mm": 130.145,
+    "tray_to_legacy_controller_mm": 13.0,
+    "tray_to_main_with_compute_mm": 3.995,
+    "tray_material_area_mm2": 4577.45,
+    "scope": "Open frame tray blank has registered M3 mounting holes and front cutout. Module fastening, cooler/port overhang and cables require actual-parts fit before power."
+  },
   "proposed_drive": {
     "motor_to_adjacent_module_min_mm": 12.021,
     "module_to_populated_ring_min_mm": 1.5,

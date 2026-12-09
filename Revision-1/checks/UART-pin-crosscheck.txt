@@ -1,7 +1,8 @@
 SN74LVC2G125DCTR, TI SCES204Q page 4, DCT top view; independently cross-checked against KiCad 10 74xGxx:74LVC2G125 electrical pin types and buffer units.
 1=/1OE, 2=1A, 3=2Y, 4=GND, 5=2A, 6=1Y, 7=/2OE, 8=VCC.
-Peripheral TX -> J6.4 -> R6 -> U5.2 (1A) -> U5.6 (1Y) -> CM5 RX/GPIO15.
-CM5 TX/GPIO14 -> U5.5 (2A) -> U5.3 (2Y) -> J6.3 peripheral RX.
-Both enables are grounded; VCC follows CM5 H2.2 I/O reference. No output-to-output connection.
+Peripheral TX -> J42.4 -> R35 -> U21.2 (1A) -> U21.6 (1Y) -> CM5 RX/GPIO15.
+CM5 TX/GPIO14 -> U21.5 (2A) -> U21.3 (2Y) -> R48 (1 kΩ) -> J42.3 peripheral RX.
+Both enables use Q3/R46/R47 supply-controlled inactive bias; VCC follows CM5 H2.2 I/O reference. No output-to-output connection.
 Source: https://www.ti.com/lit/ds/symlink/sn74lvc2g125.pdf
 The intermediate fb588b6 pin assignment is superseded and must not be fabricated.
+Supply-off contract: REG_5V off -> Q3 off -> OE pulled to CM5_IO_3V3; outputs disabled while CM5 is USB-powered. Confirm actual ramps/leakage/loading on the first article.

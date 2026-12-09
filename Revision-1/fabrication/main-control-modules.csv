@@ -1,0 +1,4 @@
+Reference,Quantity per robot,Purchased module,Installation
+U17,1,Pololu #5571 D42V55F5,Dedicated compute 5 V; supported above main; direct 3-wire links
+U18,1,Pololu #2842 D24V5F3,Auxiliary 3.3 V; supported above main; SHDN NC
+U19,1,Waveshare CM5-NANO-B + CM5002016,Factory carrier + eMMC module; GPIO40 wires and H2.2 I/O-reference link

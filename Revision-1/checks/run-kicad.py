@@ -18,7 +18,7 @@ if not cli:
 if not cli:
     raise SystemExit('Set KICAD_CLI to the KiCad 10 CLI executable.')
 with TemporaryDirectory() as temp:
-    for name in ['main-control', 'line-ring', 'compute-expansion']:
+    for name in ['main-control', 'line-ring']:
         for kind, check, extension, extra in [
             ('pcb', 'drc', 'kicad_pcb', ['--schematic-parity']),
             ('sch', 'erc', 'kicad_sch', []),

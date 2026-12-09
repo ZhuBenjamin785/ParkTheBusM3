@@ -1,19 +1,19 @@
 Status,Issue,Resolution or remaining work
-Fixed,Compute interfaces,"Factory CM5-NANO-B companion adds MIPI, Ethernet, HDMI, USB, controls, LEDs and fan; no custom high-speed carrier claimed."
+Fixed,Compute interfaces,"Factory CM5-NANO-B integrated main adds MIPI, Ethernet, HDMI, USB, controls, LEDs and fan; no custom high-speed carrier claimed."
 Fixed,Power-switch and independent rails,Default-off IRF4905 high-side compute switch; separate 5 V and 3.3 V modules; protected branch wiring.
 Fixed,OTOS overvoltage tolerance,Dedicated 5 V-fed 3.0 V LDO and separate I2C buffer; never power OTOS directly from the ±4% 3.3 V module.
 Fixed,CM5 shutdown backfeed,UART buffer follows H2.2 GPIO_VREF. Always-on GPIO40 pins 1/17 are disconnected.
-Fixed,Fine-pitch lands and fan-out,Manufacturer TCA DGK pattern and SSOP DCTR UART buffer; strict 0.20 mm clearance and no via-in-pad on companion.
-Fixed,Solder access,Companion minimum wire-land/component-pad gap exceeds 1.1 mm; powered J12 has 6 mm pitch.
-Fixed,Powered daughterboard interface,J12 FIRE/3S/GND supplied from separate <=1 A fused protected branch. External driver remains separate.
+Fixed,Fine-pitch lands and fan-out,Manufacturer TCA DGK pattern and SSOP DCTR UART buffer; strict 0.20 mm clearance and no via-in-pad on integrated main.
+Fixed,Solder access,R19 relocated away from roller encoder lands. Native conservative minimum wire-land/component-pad gap is 0.850 mm (J39.2 to D7.1); assembly solder/insulation/strain-relief acceptance remains.
+Fixed,Powered daughterboard interface,Main J46 FIRE/3S/GND supplied from J45 separate <=1 A fused protected branch. J47 charge/ready/permit. External energy driver remains separate.
 Fixed,Compass implementation,"BNO055 NDOF, calibration/quality gates and optional slow gyro correction; existing gyro retained."
 Fixed,Flow implementation,"OTOS pose, status, nonblocking calibration, reset and scale commands; ring SPI port remains available."
 Fixed,Disconnected control harness,Local 10k pull-downs added on FIRE request/permit/charge so disconnected inputs default inactive. Verify dummy-load and supply-order cases.
 Fixed,UART buffer channel assignment,TI crossed pinout corrected: inputs 2/5 to outputs 6/3; checked against datasheet and independent stock symbol. Earlier commit fb588b6 superseded.
 Fixed,Radio status and independent UART,STATE routed to GPIO7; independent CM5 AUX UART retains the ring front-camera path.
-Fixed,Manufacturing consistency,"Three board fab archives, native schematics/PCBs, placement/BOMs and two-robot workbook reconciled."
-Acceptance required,Power and heat,"Rail tolerance/ripple, inrush, Q1/regulator temperatures, TVS regeneration and fuse coordination need actual measurements."
-Acceptance required,Manual service isolation,J3 is a mandatory manual disconnect for USB-C flashing; no automatic reverse blocker is claimed.
+Fixed,Manufacturing consistency,"Two board fab archives, native schematics/PCBs, placement/BOMs and two-robot workbook reconciled. Standalone compute PCB removed."
+Acceptance required,Power and heat,"Rail tolerance/ripple, inrush, Q2/regulator temperatures, TVS regeneration and fuse coordination need actual measurements."
+Acceptance required,Manual service isolation,J41 is a mandatory manual disconnect for USB-C flashing; no automatic reverse blocker is claimed.
 Acceptance required,Shared I2C faults,Buffers isolate unpowered sides but a stuck bus can affect gyro/temperature. Verify drive inhibition and recovery.
 Acceptance required,Magnetic interference,"Installed yaw sign, calibration, loaded motor/roller field and fusion rejection need physical tests."
 Acceptance required,Optical installation,"OTOS height, carpet, strobe interaction and bracket; N6 optics/mirror/front-camera calibration remain untested."
@@ -26,3 +26,6 @@ Acceptance required,Main thermal-via assembly,Fabricator must accept 30 resin-fi
 Development required,Autonomous field performance,"Commissioning HEX locks MATCH. Boundary recovery, strategy/localization and endurance must pass installed tests before autonomous release."
 Test unavailable,AddressSanitizer,macOS sanitizer initialization failed. UndefinedBehaviorSanitizer and host checks provide results; no ASan result is claimed.
 Unquoted,Purchasing,Blank prices require quotes; no order or purchase has occurred. Validate substitutions against exact packages and voltages.
+Fixed,Reset pull-up solder clearance,R19 moved from the encoder row; two local reset tail segments replaced. Both faces checked.
+Fixed,UART service-power output drive,Q3/R46/R47 disable U21 with REG_5V off; R48 adds output series resistance. Supply ramps/leakage require actual measurement.
+Acceptance required,Integrated module tray,25 mm supports + 2 mm open frame tray + 4 mm module risers. Fit module fastening from actual parts; qualify cooler/ports/cables and whole robot.

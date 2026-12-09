@@ -1,0 +1,5 @@
+695 integrated-main pin contracts, corrected UART direction/supply-off bias, independent rails, I2C/LDO domains and daughterboard orders passed
+main-control: fitted references, positions, separate drills and copper layers passed
+line-ring: fitted references, positions, separate drills and copper layers passed
+OTOS supply corners 2.955..3.045 V; auxiliary 3.3 V +4% is unsuitable for direct OTOS power
+Two custom PCBs; 642 fitted placements for two robots. Factory carrier/regulators are separate wired modules. Digital evidence only; no physical test claimed.

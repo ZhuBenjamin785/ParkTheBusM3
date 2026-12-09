@@ -4,7 +4,7 @@ The [official Soccer draft](https://robocup-junior.github.io/soccer-rules/2027-s
 
 | Inspection item | Revision 1 acceptance |
 |---|---|
-| Vision cylinder and height: 180 mm each | Companion outline radius 76.73 mm; simplified electronics top approximately 140 mm. Whole robot, optics, ports, cables and moving mechanisms remain unmeasured. |
+| Vision cylinder and height: 180 mm each | Integrated main outline radius 78 mm; simplified electronics top approximately 130 mm. Whole robot, optics, ports, cables and moving mechanisms remain unmeasured. |
 | Capture depth <=15 mm; ball accessible | Intake/roller geometry needs a physical straightedge check. |
 | Handle: 50 mm clear hand space | Handle needs mechanical design/measurement; exceeding height cannot support electronics. |
 | Visible white top marker >=40 mm diameter | Add and inspect marker above the final assembly. |

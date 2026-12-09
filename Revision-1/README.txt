@@ -1,9 +1,8 @@
-THEBUS REVISION 1 — THREE-BOARD PROTOTYPE PACKAGE
-Start with Order-guide.md, Review.md and Companion-guide.md.
-Main-control (6 layers), line-ring (4 layers), compute-expansion (6 layers).
-Main/ring PCB copper unchanged. 87/193/37 PCB-fitted components per robot;
-companion U1/U2/U3 are separate wired-module installations.
-CM5 high-speed ports use a factory CM5-NANO-B mounted on the companion.
-The main firmware keeps existing safety logic and locks MATCH/kicker firing.
-Optional BNO055/OTOS drivers default off and require installed calibration.
-No physical PCB test or manufacturing order has occurred.
+THEBUS REVISION 1 — INTEGRATED MAIN + LINE PROTOTYPE PACKAGE
+Read Order-guide.md, Review.md and Integration-guide.md.
+Two custom PCBs per robot: six-layer 156 mm integrated main, four-layer line-ring.
+128 main and 193 ring fitted parts per robot; 642 placements for two.
+U17/U18/U19 are separate supported wired modules, not pick-and-place ICs.
+CM5-NANO-B retains factory high-speed ports. Original controller pin assignments
+and line PCB/firmware remain; J23 adds STATE. Supplied main HEX locks MATCH.
+No PCB was fabricated, flashed, powered or physically tested.

@@ -45,7 +45,7 @@ Wire referee OUT1 through the isolated second master pole to J17.2, ground J17.1
 
 ## Calibration
 
-- Keep the gyro stationary during its initial 128-sample bias estimate. Use imu and yaw. The optional BNO055 companion driver and opt-in compass fusion are implemented; follow Companion-guide.md for installed calibration and interference acceptance.
+- Keep the gyro stationary during its initial 128-sample bias estimate. Use imu and yaw. The optional BNO055 driver and opt-in compass fusion are implemented; follow Integration-guide.md for installed calibration and interference acceptance.
 - At actual floor height, send line green, then line white, then line save from main USB. Confirm acknowledgments and healthy masks. Ring USB g/w/s/?/r/h provides local calibration, raw readings and hit/stuck masks. Bit 0 is Q1 and bit 63 Q64.
 - Tune camera thresholds and mask in the field lighting. Send center X Y, put the ball ahead and send front, then put it to the right and send right. The separate diagnostic command is frontcam. Inspect vision for mirror camera data.
 - Determine four wheel signs using sign N D E, with N=1..4 and D/E each +1 or -1. Save only after four signs and optics calibration. H main settings do not load in Revision 1. Recalibrate both robots separately.
@@ -64,6 +64,7 @@ Only after measured acceptance should the team review a rebuild with THEBUS_VALI
 
 The SN74LVC1G123 is retriggerable: repeated triggers can extend FIRE. It is a pulse shaper, not an independent maximum-energy safeguard. An external kicker driver must enforce energy/pulse limits and safe discharge itself.
 
-## Companion integration
 
-Follow Companion-guide.md after the original main/ring logic tests pass. It supersedes the earlier optional external-compute description. Add the companion alone first, then power-off isolation, compute ports, sensor calibration and dummy-load kicker logic. The original main/ring wiring remains. Current compass/flow/radio-ready commands and service precautions are in that guide. Never use the powered kicker supply as a GPIO rail.
+## Integrated compute acceptance
+
+Integration-guide.md covers the added main circuitry and supersedes the former companion wiring. Start with main/ring commissioning, then U17/U18 rails with J41 open, module supports and U19, power-off isolation/UART enable, compute ports, sensors and dummy-load daughterboard controls. Existing main ports remain; J23 adds STATE at pin 5. J36 GP2/GP7 are reserved. Main R19 has moved for encoder solder access. All code and calibration formats remain unchanged.

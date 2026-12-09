@@ -1,8 +1,0 @@
-U5 manufacturer pin functions/channel direction and local disconnected-control pull-downs passed
-198 companion connections; switch/clamp, power-off buffer, LDO, sensor domains and powered-kicker orders passed
-main-control: assembly reference sets, separate drills and 6 copper layers passed
-line-ring: assembly reference sets, separate drills and 4 copper layers passed
-compute-expansion: assembly reference sets, separate drills and 6 copper layers passed
-OTOS LDO corners 2.955..3.045 V; worst-case dissipation at 5.25 V/100 mA 0.2295 W before Iq
-BNO breakout VIN at auxiliary ±4%: 3.168..3.432 V, within manufacturer Arduino-guide 3..5 V range
-Digital checks only: no physical power, heat, service-isolation, sensor or assembly test claimed

@@ -1,10 +1,11 @@
-main-control: 511 numbered pads, all netlist/PCB/connection nets agree; 87 BOM/placement references, coordinates and sides agree.
-  PCB source byte-identical to the prior Revision 1.
-line-ring: 678 numbered pads, all netlist/PCB/connection nets agree; 193 BOM/placement references, coordinates and sides agree.
-  PCB source byte-identical to the prior Revision 1.
-compute-expansion: 198 numbered pads, all netlist/PCB/connection nets agree; 37 BOM/placement references, coordinates and sides agree.
-  Switch polarity, gate clamp, I2C isolation pins, UART buffer pins, powered kicker order, H2.2 reference and isolated GPIO40 supplies verified.
-  Conservative minimum wire-land/component-pad gap 1.132 mm: J13.4 to C3.1.
-Workbook: 117 purchase rows, 117 native hyperlinks, quantities and priced subtotal USD 1,544.25 verified. Blank prices are unquoted, not zero-cost.
-634 PCB component placements for two robots, plus independently purchased/supported modules. Optional sensor drivers default disabled; MATCH and firing remain locked. No physical test or full legacy equivalence claimed.
-Companion drill screen: 51 through vias checked; no drill intersects an SMT copper land. Main retains only its 30 designated filled/capped thermal vias; ring has none.
+main-control: 695 numbered pads; schematic/PCB/connection nets agree. 128 fitted BOM/placement references; coordinates and sides agree.
+  Original 1557 of 1559 segment objects retained unchanged; only the documented R19 reset tail is replaced. Ground planes extended/refilled and outer outline enlarged.
+  Original 305 of 305 via objects retained unchanged; only the documented R19 reset tail is replaced. Ground planes extended/refilled and outer outline enlarged.
+  Original 511 pad-net assignments retained; only R19 moves for encoder solder clearance. J23 adds STATE as pin 5.
+  Independent compute/logic rails, UART channel directions, I2C/LDO domains, powered-kicker order and inactive bias verified.
+  Conservative minimum wire-land/component-pad gap 0.850 mm: J39.2 to D7.1.
+  Drill screen: exactly the 30 designated bridge thermal vias intersect SMT lands; no added SMT-land holes.
+line-ring: 678 numbered pads; schematic/PCB/connection nets agree. 193 fitted BOM/placement references; coordinates and sides agree.
+  Line PCB source byte-identical to 30b5e76.
+Workbook: 109 purchase rows/native hyperlinks; 642 fitted placements for two robots; priced subtotal USD 1,544.25. Unquoted rows remain blank.
+Two custom PCBs. Factory CM5 carrier and regulators remain supported wired modules. No physical fabrication, flash or operation claimed.

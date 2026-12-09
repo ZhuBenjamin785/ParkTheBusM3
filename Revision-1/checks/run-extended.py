@@ -30,9 +30,9 @@ for i in range(1,6):
  assert components[f'D{i}'].findtext('value')=='SMBJ13A'
  assert [nets[f'D{i}',j] for j in ['1','2']]==[f'M{i}_VM','GND']
 note('All five unidirectional clamps have cathode at local VM and anode at ground. R5/R12 match new scaling.')
-for short in ['main','line','companion']:
+for short in ['main','line']:
  for typ in ['drc','erc']:
   data=json.loads((out/f'{short}-{typ}.json').read_text())
   assert not data.get('violations',[]) and not data.get('unconnected_items',[]) and not data.get('schematic_parity',[]) and not any(x['violations'] for x in data.get('sheets',[]))
-note('All three boards have zero configured DRC/ERC violations, opens and schematic parity issues.')
+note('Both boards have zero configured DRC/ERC violations, opens and schematic parity issues.')
 (out/'Extended-checks.txt').write_text('\n'.join(results)+'\n')

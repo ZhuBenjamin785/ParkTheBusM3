@@ -1,8 +1,8 @@
-Revision 1 companion-restoration checks — December 9, 2026
-Three-board release. Main/ring native PCB source files are byte-identical to prior Revision 1; their manufacturing archives remain byte-preserved.
-Companion is regenerated from its final native KiCad design. No fabrication-ready custom CM5 high-speed circuit is claimed: CM5-NANO-B is a separately purchased factory carrier.
-Configured DRC/ERC, schematic parity, netlist/pad/connection/assembly parity and independent wire-land clearance checks cover all three boards. See Verification.txt and KiCad reports for final counts.
-Both Teensy HEX files are built from delivered source. Four portable C++ variants and four UndefinedBehaviorSanitizer variants, plus OpenMV synthetic tests, pass. AddressSanitizer supplied no result.
-Optional BNO/OTOS navigation defaults off. Core motor/encoder/camera/line protocols and interlocks are retained. No enabled match/energy driver release is supplied.
-Workbook has recalculated formulas, exact two-robot fitted quantities and native purchase hyperlinks. Unknown prices remain blank.
-No physical acceptance, flash, purchase or manufacturing order occurred. Review.md, Rules-check.md and Bench-record.txt identify remaining acceptance work.
+Integrated Revision 1 digital checks — December 9, 2026
+Two custom PCBs. Integrated main is 156 mm; line PCB is byte-preserved. Main source is changed; do not mix earlier main fabrication files.
+All original 511 main pad-net assignments retained. Motor/encoder/control routing retained except two local reset-tail segments replaced for R19 solder clearance. Ground planes extended/refilled.
+Factory CM5 carrier/regulators remain supported modules. High-speed circuitry is factory hardware, not a new custom CM5 carrier.
+Configured DRC/ERC/parity, independent functional pin contracts, netlist/PCB/connection/assembly parity and solder/drill screens pass; see Verification.txt and JSON reports.
+Firmware source and HEX unchanged from 30b5e76; real build evidence retained. Four host and four UBSan variants plus synthetic OpenMV tests repeat successfully. No ASan result.
+Workbook quantities, native links, formulas and priced subtotal reconcile. Unknown prices remain blank.
+No fabrication, flash, power, physical test, purchase or order. Integration-guide.md and Bench-record.txt define first-article acceptance.

@@ -1,24 +1,23 @@
 # ParkTheBusM3 — Revision 1
 
-Revision 1 is the sole current PCB package for two TheBus RoboCupJunior Soccer Vision robots.
+Revision 1 is the sole active package for two TheBus RoboCupJunior Soccer Vision robots.
 
-- [Browse the complete package](Revision-1/)
+Each robot uses **two custom PCBs**: a 156 mm six-layer main-control with five onboard motor bridges and integrated compute support, and the unchanged four-layer line-ring with 64 floor-facing sensors. The purchased CM5-NANO-B/CM5 and regulators mount on an insulating open frame tray above main-control. Factory hardware provides HDMI, Ethernet, USB and MIPI; its high-speed carrier is retained as a replaceable module.
+
+- [Integrated wiring, power and mounting](Revision-1/Integration-guide.md)
+- [Interactive assembly and solder map](Revision-1/Wiring.html)
 - [Ordering and fabrication](Revision-1/Order-guide.md)
-- [Engineering review and remaining acceptance work](Revision-1/Review.md)
-- [Companion wiring and calibration](Revision-1/Companion-guide.md)
-- [Interactive companion assembly map](Revision-1/Companion-wiring.html)
-- [Main and line assembly/testing](Revision-1/Build-and-test.md)
+- [Engineering review and remaining acceptance](Revision-1/Review.md)
+- [Assembly and physical tests](Revision-1/Build-and-test.md)
 - [Two-robot purchasing workbook](Revision-1/Revision-1-parts.xlsx)
-- [Consolidated issue list](Revision-1/Issues.csv)
-- [Rules and inspection check](Revision-1/Rules-check.md)
+- [All issues and remaining work](Revision-1/Issues.csv)
+- [Rules and inspection](Revision-1/Rules-check.md)
 
-Each robot uses three PCBs: six-layer main-control with five onboard bridges; four-layer line-ring with 64 floor-facing sensors; and six-layer compute-expansion. The companion mounts a purchased CM5-NANO-B carrier and restores compute ports/controls, independent regulators and switch, radio STATE, auxiliary UART, BNO055/OTOS connections and a powered kicker-daughterboard interface. CM5 high-speed circuitry belongs to the factory carrier. The main and ring PCB files remain unchanged from the prior Revision 1.
+All original main pad assignments remain; R19 moves for solder clearance. Independent compute supplies, default-off switch, UART supply isolation, BNO055/3.0 V OTOS ports, radio STATE and a powered external kicker interface are integrated. Main firmware and line source are unchanged from corrected commit 30b5e76. Compass/flow features default off; supplied firmware locks MATCH and firing.
 
-Optional BNO055 calibration/quality checks and gyro correction, plus OTOS acquisition/calibration/scaling, are implemented and disabled at boot. The original motor, encoder, camera and line paths remain. Native KiCad projects, footprints, firmware, schematic PDFs, CAD studies, fabrication archives, assembly files and checks are in the package.
+**GO for one instrumented first article; NO-GO for production or autonomous match use.** No board was fabricated, powered, flashed or physically tested. Main exposed-pad vias require filled/capped processing. Rail, inrush, thermal, transient, USB service, sensor, mechanical and field tests remain. The external kicker energy/driver circuit is not included, and factory-port ESD equivalence is unestablished.
 
-This is an **instrumented first-article fabrication package**. No PCB was fabricated, powered, flashed or physically tested. Supplied main firmware locks MATCH and kicker firing. Main exposed-pad vias require filled/capped processing. Complete the rail/thermal/transient, service-isolation, sensor, mechanical and field acceptance records before autonomous use. The external kicker driver/energy circuit is not included. The review documents factory-carrier substitutions and ESD limits.
-
-`Revision-1/` is the only active release. `reference/` preserves the original 2026 projects. Superseded development releases remain in Git history and the dated external local archive.
+`Revision-1/` is the only active release. `reference/` preserves the original 2026 projects. Superseded packages remain in Git history and the dated external local archive. Do not mix earlier Revision-1 main fabrication files with this integration.
 
 ## Repeat checks
 
@@ -27,13 +26,13 @@ With Python 3 and a C++17 compiler:
 ```sh
 python3 Revision-1/checks/run-simulation.py
 python3 Revision-1/checks/run-extended.py
-python3 Revision-1/checks/run-companion.py
+python3 Revision-1/checks/run-integration.py
 ```
 
-With KiCad 10 installed:
+With KiCad 10:
 
 ```sh
 python3 Revision-1/checks/run-kicad.py
 ```
 
-The KiCad checker is read-only. Refill/save zones and regenerate all derived fabrication files after any native CAD edit. Checks are digital evidence; see the review for physical acceptance gates and the unavailable AddressSanitizer result.
+The KiCad checker is read-only. Refill/save and regenerate fabrication files after any native CAD change. Checks are digital evidence; see Review.md for physical gates and the unavailable AddressSanitizer result.

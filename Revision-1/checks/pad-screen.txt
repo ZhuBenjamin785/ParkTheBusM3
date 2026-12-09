@@ -1,13 +1,4 @@
-main-control: Native KiCad pad centers/orientations and copper sides. Conservative rectangular pad bounds include rounded corners. Smallest wire-land to fitted-part copper gap: 1.000 mm, J16.6 to C9.1. Via drills intersecting SMT lands: 30, all designated bridge thermal vias. Other SMT land holes: 0.
-  1.000 mm J16.6 to C9.1
-  1.025 mm J24.1 to C12.1
-  1.025 mm J25.1 to C16.1
-  1.025 mm J26.1 to C20.1
-  1.025 mm J27.1 to C24.1
-line-ring: Native KiCad pad centers/orientations and copper sides. Conservative rectangular pad bounds include rounded corners. Smallest wire-land to fitted-part copper gap: 1.925 mm, J2.3 to C9.1. Via drills intersecting SMT lands: 0, all designated bridge thermal vias. Other SMT land holes: 0.
-  1.925 mm J2.3 to C9.1
-  1.925 mm J2.4 to C9.2
-  1.925 mm J2.5 to C10.1
-  1.925 mm J2.5 to C10.2
-  1.927 mm J2.4 to C10.1
-Geometrical screen only. Actual solder fillets, heat exposure, wire insulation, strain relief and access require assembly acceptance. Main exposed-pad vias must use filled/capped process. Through-hole J lands counted on both outer sides.
+Native KiCad pad geometry, both outer sides; conservative rectangular bounds include rounded corners.
+Main: 695 numbered pads. Minimum wire-land/component-pad copper gap 0.850 mm, J39.2 to D7.1. R19 relocated from the roller-encoder solder row. Exactly 30 original bridge thermal vias intersect SMT lands; no new holes in SMT lands. Filled/capped process required.
+Line: 678 numbered pads; unchanged native board. Previous native screen minimum 1.925 mm, J2.3 to C9.1; no SMT-land drill intersections.
+Independent net/assembly parity and main native drill/clearance screen: Verification.txt. This geometrical screen does not qualify solder fillets, insulation, tool access or strain relief; test actual assembly.

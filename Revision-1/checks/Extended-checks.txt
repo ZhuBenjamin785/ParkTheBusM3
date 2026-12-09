@@ -9,4 +9,4 @@ Battery ADC at 21.5 V clamp, resistor corners = 2.756–2.853 V
 TVS clamp is a pulse specification. Lead overshoot, continuous regeneration and heating remain physical tests.
 38 mm / 500 count speed constant matches geometry to <1 nm per count
 All five unidirectional clamps have cathode at local VM and anode at ground. R5/R12 match new scaling.
-All three boards have zero configured DRC/ERC violations, opens and schematic parity issues.
+Both boards have zero configured DRC/ERC violations, opens and schematic parity issues.

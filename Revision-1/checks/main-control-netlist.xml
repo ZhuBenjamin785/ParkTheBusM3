@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <export version="E">
   <design>
-    <source>/Users/benzhu/Documents/Codex/2026-12-07/thebus-final-review/work/Revision-1/pcbs/main-control/main-control.kicad_sch</source>
-    <date>2026-12-08T22:40:50</date>
+    <source>/Users/benzhu/Documents/Codex/2026-12-07/thebus-final-review/work/integrated/Revision-1/pcbs/main-control/main-control.kicad_sch</source>
+    <date>2026-12-09T09:03:24</date>
     <tool>Eeschema 10.0.6</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -281,6 +281,258 @@
         <rev>1</rev>
         <date/>
         <source>Expansion.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="17" name="/Compute-01/" tstamps="/e0ae0241-f623-4b67-8601-a9a7d9a15ab1/">
+      <title_block>
+        <title>Integrated compute / Compute-01</title>
+        <company/>
+        <rev>1</rev>
+        <date/>
+        <source>Compute-01.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="18" name="/Compute-02/" tstamps="/6edd8fc8-b912-45d0-94f3-d2b6f02a238c/">
+      <title_block>
+        <title>Integrated compute / Compute-02</title>
+        <company/>
+        <rev>1</rev>
+        <date/>
+        <source>Compute-02.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="19" name="/Compute-03/" tstamps="/2a3d69b7-6791-4f8c-bffd-937088ada29f/">
+      <title_block>
+        <title>Integrated compute / Compute-03</title>
+        <company/>
+        <rev>1</rev>
+        <date/>
+        <source>Compute-03.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="20" name="/Compute-04/" tstamps="/8d2c3519-c497-4036-bcc4-0e97af795e72/">
+      <title_block>
+        <title>Integrated compute / Compute-04</title>
+        <company/>
+        <rev>1</rev>
+        <date/>
+        <source>Compute-04.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="21" name="/Compute-05/" tstamps="/63eca65f-1468-46ca-8c50-b8438607bf17/">
+      <title_block>
+        <title>Integrated compute / Compute-05</title>
+        <company/>
+        <rev>1</rev>
+        <date/>
+        <source>Compute-05.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="22" name="/Compute-06/" tstamps="/50b04cb9-c85f-415b-b0cd-523d3e4e13c8/">
+      <title_block>
+        <title>Integrated compute / Compute-06</title>
+        <company/>
+        <rev>1</rev>
+        <date/>
+        <source>Compute-06.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="23" name="/Compute-07/" tstamps="/c5127e86-f777-4931-b4a6-4b48c8c24cab/">
+      <title_block>
+        <title>Integrated compute / Compute-07</title>
+        <company/>
+        <rev>1</rev>
+        <date/>
+        <source>Compute-07.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="24" name="/Compute-08/" tstamps="/77a75f1b-cee3-4954-b08a-d41f8064ec4a/">
+      <title_block>
+        <title>Integrated compute / Compute-08</title>
+        <company/>
+        <rev>1</rev>
+        <date/>
+        <source>Compute-08.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="25" name="/Compute-09/" tstamps="/c9164e30-5698-421e-aa2c-25ca9fab8c07/">
+      <title_block>
+        <title>Integrated compute / Compute-09</title>
+        <company/>
+        <rev>1</rev>
+        <date/>
+        <source>Compute-09.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="26" name="/Compute-10/" tstamps="/0c860c76-ce7b-45a8-9e17-c2d9204ab7cc/">
+      <title_block>
+        <title>Integrated compute / Compute-10</title>
+        <company/>
+        <rev>1</rev>
+        <date/>
+        <source>Compute-10.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="27" name="/Compute-11/" tstamps="/c511c65f-c0af-4e13-bd86-92e57f338435/">
+      <title_block>
+        <title>Integrated compute / Compute-11</title>
+        <company/>
+        <rev>1</rev>
+        <date/>
+        <source>Compute-11.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="28" name="/Compute-12/" tstamps="/8c207835-4221-4d6d-9d9f-db1c5af00aeb/">
+      <title_block>
+        <title>Integrated compute / Compute-12</title>
+        <company/>
+        <rev>1</rev>
+        <date/>
+        <source>Compute-12.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="29" name="/Compute-13/" tstamps="/5b03acfb-8bc9-4d91-a507-1fac28af8791/">
+      <title_block>
+        <title>Integrated compute / Compute-13</title>
+        <company/>
+        <rev>1</rev>
+        <date/>
+        <source>Compute-13.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="30" name="/Compute-14/" tstamps="/1b3288cf-e227-454c-b67d-3f16c0f67456/">
+      <title_block>
+        <title>Integrated compute / Compute-14</title>
+        <company/>
+        <rev>1</rev>
+        <date/>
+        <source>Compute-14.kicad_sch</source>
         <comment number="1" value=""/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
@@ -875,10 +1127,10 @@
       </units>
     </comp>
     <comp ref="J23">
-      <value>RADIO UART7 4 WIRES</value>
-      <footprint>Bus:Wire4H2.54</footprint>
+      <value>RADIO 5V GND TX RX STATE</value>
+      <footprint>Bus:Radio5_Integrated</footprint>
       <fields>
-        <field name="Footprint">Bus:Wire4H2.54</field>
+        <field name="Footprint">Bus:Radio5_Integrated</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -895,6 +1147,7 @@
             <pin num="2"/>
             <pin num="3"/>
             <pin num="4"/>
+            <pin num="5"/>
           </pins>
         </unit>
       </units>
@@ -3343,6 +3596,1261 @@
         </unit>
       </units>
     </comp>
+    <comp ref="J39">
+      <value>PROTECTED 3S IN - 5A FUSE</value>
+      <footprint>Bus:Power2</footprint>
+      <fields>
+        <field name="Footprint">Bus:Power2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="J39" description=""/>
+      <property name="Sheetname" value="Compute-01"/>
+      <property name="Sheetfile" value="Compute-01.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/Compute-01/" tstamps="/e0ae0241-f623-4b67-8601-a9a7d9a15ab1/"/>
+      <tstamps>298721fd-9a4d-4d17-afae-bc7fbec6fc7e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q2">
+      <value>IRF4905PBF</value>
+      <footprint>Package_TO_SOT_THT:TO-220-3_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_THT:TO-220-3_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="Q2" description=""/>
+      <property name="Sheetname" value="Compute-01"/>
+      <property name="Sheetfile" value="Compute-01.kicad_sch"/>
+      <sheetpath names="/Compute-01/" tstamps="/e0ae0241-f623-4b67-8601-a9a7d9a15ab1/"/>
+      <tstamps>9c13ce3d-8623-4f0e-8df5-312fbdada4fa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R30">
+      <value>100k 1%</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="R30" description=""/>
+      <property name="Sheetname" value="Compute-01"/>
+      <property name="Sheetfile" value="Compute-01.kicad_sch"/>
+      <sheetpath names="/Compute-01/" tstamps="/e0ae0241-f623-4b67-8601-a9a7d9a15ab1/"/>
+      <tstamps>12b4b444-2082-428b-a223-e09c898af617</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R31">
+      <value>1k 1%</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="R31" description=""/>
+      <property name="Sheetname" value="Compute-01"/>
+      <property name="Sheetfile" value="Compute-01.kicad_sch"/>
+      <sheetpath names="/Compute-01/" tstamps="/e0ae0241-f623-4b67-8601-a9a7d9a15ab1/"/>
+      <tstamps>b60149cd-ac37-46cc-8224-7a1e08240ec9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C38">
+      <value>100n 50V</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="C38" description=""/>
+      <property name="Sheetname" value="Compute-02"/>
+      <property name="Sheetfile" value="Compute-02.kicad_sch"/>
+      <sheetpath names="/Compute-02/" tstamps="/6edd8fc8-b912-45d0-94f3-d2b6f02a238c/"/>
+      <tstamps>aa9ec431-a539-43e5-bd73-18ea1dc6c789</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D6">
+      <value>BZT52C12-7-F</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="D6" description=""/>
+      <property name="Sheetname" value="Compute-02"/>
+      <property name="Sheetfile" value="Compute-02.kicad_sch"/>
+      <sheetpath names="/Compute-02/" tstamps="/6edd8fc8-b912-45d0-94f3-d2b6f02a238c/"/>
+      <tstamps>dae8fe86-4102-42e4-b2d5-4da536ec4274</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D7">
+      <value>SMBJ13A</value>
+      <footprint>Diode_SMD:D_SMB</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SMB</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="D7" description=""/>
+      <property name="Sheetname" value="Compute-02"/>
+      <property name="Sheetfile" value="Compute-02.kicad_sch"/>
+      <sheetpath names="/Compute-02/" tstamps="/6edd8fc8-b912-45d0-94f3-d2b6f02a238c/"/>
+      <tstamps>ee3af39c-4cb7-493c-baa1-67d600a2969d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J40">
+      <value>COMPUTE RUN - CLOSE TO ENABLE</value>
+      <footprint>Bus:Wire2</footprint>
+      <fields>
+        <field name="Footprint">Bus:Wire2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="J40" description=""/>
+      <property name="Sheetname" value="Compute-02"/>
+      <property name="Sheetfile" value="Compute-02.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/Compute-02/" tstamps="/6edd8fc8-b912-45d0-94f3-d2b6f02a238c/"/>
+      <tstamps>88a9ba61-dbcb-4702-9d3e-4fddd83eca4f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C39">
+      <value>100u 35V</value>
+      <footprint>Bus:Bulk_D6.3</footprint>
+      <fields>
+        <field name="Footprint">Bus:Bulk_D6.3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="C39" description=""/>
+      <property name="Sheetname" value="Compute-03"/>
+      <property name="Sheetfile" value="Compute-03.kicad_sch"/>
+      <sheetpath names="/Compute-03/" tstamps="/2a3d69b7-6791-4f8c-bffd-937088ada29f/"/>
+      <tstamps>151fda4b-9944-4a95-a411-93894356c585</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J41">
+      <value>5V SERVICE LINK - OPEN FOR USB FLASH</value>
+      <footprint>Bus:Power2</footprint>
+      <fields>
+        <field name="Footprint">Bus:Power2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="J41" description=""/>
+      <property name="Sheetname" value="Compute-03"/>
+      <property name="Sheetfile" value="Compute-03.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/Compute-03/" tstamps="/2a3d69b7-6791-4f8c-bffd-937088ada29f/"/>
+      <tstamps>0a22efdd-c9de-4420-9f50-45684af5a4db</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U17">
+      <value>Pololu D42V55F5 #5571</value>
+      <footprint>Bus:D42_Integrated</footprint>
+      <fields>
+        <field name="Footprint">Bus:D42_Integrated</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="U17" description=""/>
+      <property name="Sheetname" value="Compute-03"/>
+      <property name="Sheetfile" value="Compute-03.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/Compute-03/" tstamps="/2a3d69b7-6791-4f8c-bffd-937088ada29f/"/>
+      <tstamps>d0017b33-8430-403b-a02e-3c97ac137c70</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U18">
+      <value>Pololu D24V5F3 #2842</value>
+      <footprint>Bus:D24_Integrated</footprint>
+      <fields>
+        <field name="Footprint">Bus:D24_Integrated</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="U18" description=""/>
+      <property name="Sheetname" value="Compute-03"/>
+      <property name="Sheetfile" value="Compute-03.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/Compute-03/" tstamps="/2a3d69b7-6791-4f8c-bffd-937088ada29f/"/>
+      <tstamps>2d601afc-9014-4a1e-8c7f-cd62cff53854</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C40">
+      <value>100n 16V</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="C40" description=""/>
+      <property name="Sheetname" value="Compute-04"/>
+      <property name="Sheetfile" value="Compute-04.kicad_sch"/>
+      <sheetpath names="/Compute-04/" tstamps="/8d2c3519-c497-4036-bcc4-0e97af795e72/"/>
+      <tstamps>bdc094fe-fbc9-48e3-8e8b-8493044a1548</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C41">
+      <value>100n 16V</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="C41" description=""/>
+      <property name="Sheetname" value="Compute-04"/>
+      <property name="Sheetfile" value="Compute-04.kicad_sch"/>
+      <sheetpath names="/Compute-04/" tstamps="/8d2c3519-c497-4036-bcc4-0e97af795e72/"/>
+      <tstamps>cf066615-9219-4fd3-9c51-06668005b744</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U19">
+      <value>Waveshare CM5-NANO-B + CM5</value>
+      <footprint>Bus:CM5_Integrated</footprint>
+      <fields>
+        <field name="Footprint">Bus:CM5_Integrated</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="U19" description=""/>
+      <property name="Sheetname" value="Compute-04"/>
+      <property name="Sheetfile" value="Compute-04.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/Compute-04/" tstamps="/8d2c3519-c497-4036-bcc4-0e97af795e72/"/>
+      <tstamps>d688784b-4fed-421b-95d9-e2079b7b8d19</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="26"/>
+            <pin num="27"/>
+            <pin num="28"/>
+            <pin num="29"/>
+            <pin num="30"/>
+            <pin num="31"/>
+            <pin num="32"/>
+            <pin num="33"/>
+            <pin num="34"/>
+            <pin num="35"/>
+            <pin num="36"/>
+            <pin num="37"/>
+            <pin num="38"/>
+            <pin num="39"/>
+            <pin num="40"/>
+            <pin num="41"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U20">
+      <value>TCA9517ADGKR</value>
+      <footprint>Bus:TCA9517_DGK</footprint>
+      <fields>
+        <field name="Footprint">Bus:TCA9517_DGK</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="U20" description=""/>
+      <property name="Sheetname" value="Compute-04"/>
+      <property name="Sheetfile" value="Compute-04.kicad_sch"/>
+      <sheetpath names="/Compute-04/" tstamps="/8d2c3519-c497-4036-bcc4-0e97af795e72/"/>
+      <tstamps>93525dc9-4d74-448e-9e98-c88fbcbb76eb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C42">
+      <value>100n 16V</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="C42" description=""/>
+      <property name="Sheetname" value="Compute-05"/>
+      <property name="Sheetfile" value="Compute-05.kicad_sch"/>
+      <sheetpath names="/Compute-05/" tstamps="/63eca65f-1468-46ca-8c50-b8438607bf17/"/>
+      <tstamps>d73f67c2-fae8-40e5-83ec-8b6edd7c0161</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R32">
+      <value>4k7 1%</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="R32" description=""/>
+      <property name="Sheetname" value="Compute-05"/>
+      <property name="Sheetfile" value="Compute-05.kicad_sch"/>
+      <sheetpath names="/Compute-05/" tstamps="/63eca65f-1468-46ca-8c50-b8438607bf17/"/>
+      <tstamps>0c9b1d0a-c6ac-4a84-91d1-536a6b5d4e1b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R33">
+      <value>4k7 1%</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="R33" description=""/>
+      <property name="Sheetname" value="Compute-05"/>
+      <property name="Sheetfile" value="Compute-05.kicad_sch"/>
+      <sheetpath names="/Compute-05/" tstamps="/63eca65f-1468-46ca-8c50-b8438607bf17/"/>
+      <tstamps>85e57e39-eb1a-4302-9c16-ef8c99335c86</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U21">
+      <value>SN74LVC2G125DCTR</value>
+      <footprint>Package_SO:SSOP-8_2.95x2.8mm_P0.65mm</footprint>
+      <fields>
+        <field name="Footprint">Package_SO:SSOP-8_2.95x2.8mm_P0.65mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="U21" description=""/>
+      <property name="Sheetname" value="Compute-05"/>
+      <property name="Sheetfile" value="Compute-05.kicad_sch"/>
+      <sheetpath names="/Compute-05/" tstamps="/63eca65f-1468-46ca-8c50-b8438607bf17/"/>
+      <tstamps>0d7e3cb3-5f42-4034-b73b-23618fa015c8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J42">
+      <value>AUX UART 5V POWER / 3V3 SIGNALS</value>
+      <footprint>Bus:Wire4</footprint>
+      <fields>
+        <field name="Footprint">Bus:Wire4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="J42" description=""/>
+      <property name="Sheetname" value="Compute-06"/>
+      <property name="Sheetfile" value="Compute-06.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/Compute-06/" tstamps="/50b04cb9-c85f-415b-b0cd-523d3e4e13c8/"/>
+      <tstamps>89f46b64-a691-4ff5-b5c8-515cc7597364</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J43">
+      <value>BNO055 / MINIMU</value>
+      <footprint>Bus:Wire4</footprint>
+      <fields>
+        <field name="Footprint">Bus:Wire4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="J43" description=""/>
+      <property name="Sheetname" value="Compute-06"/>
+      <property name="Sheetfile" value="Compute-06.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/Compute-06/" tstamps="/50b04cb9-c85f-415b-b0cd-523d3e4e13c8/"/>
+      <tstamps>df68e5b1-a788-40c9-972d-813ef02065cf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R34">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="R34" description=""/>
+      <property name="Sheetname" value="Compute-06"/>
+      <property name="Sheetfile" value="Compute-06.kicad_sch"/>
+      <sheetpath names="/Compute-06/" tstamps="/50b04cb9-c85f-415b-b0cd-523d3e4e13c8/"/>
+      <tstamps>fd3dc260-a598-4db1-a4c2-4e4567a222d7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R35">
+      <value>1k 1%</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="R35" description=""/>
+      <property name="Sheetname" value="Compute-06"/>
+      <property name="Sheetfile" value="Compute-06.kicad_sch"/>
+      <sheetpath names="/Compute-06/" tstamps="/50b04cb9-c85f-415b-b0cd-523d3e4e13c8/"/>
+      <tstamps>86867f3e-0a7d-41c4-8bd8-6fa7909ff0e6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J44">
+      <value>OTOS / I2C FLOW</value>
+      <footprint>Bus:Wire4</footprint>
+      <fields>
+        <field name="Footprint">Bus:Wire4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="J44" description=""/>
+      <property name="Sheetname" value="Compute-07"/>
+      <property name="Sheetfile" value="Compute-07.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/Compute-07/" tstamps="/c5127e86-f777-4931-b4a6-4b48c8c24cab/"/>
+      <tstamps>4a2536f5-572a-4bdf-9e96-0b95dd77fb8f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J45">
+      <value>KICKER FUSED 3S INPUT 1A MAX</value>
+      <footprint>Bus:Power2</footprint>
+      <fields>
+        <field name="Footprint">Bus:Power2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="J45" description=""/>
+      <property name="Sheetname" value="Compute-07"/>
+      <property name="Sheetfile" value="Compute-07.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/Compute-07/" tstamps="/c5127e86-f777-4931-b4a6-4b48c8c24cab/"/>
+      <tstamps>ccd4a1a9-ccd9-4f9e-afb0-2c8c53c3cf5f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R36">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="R36" description=""/>
+      <property name="Sheetname" value="Compute-07"/>
+      <property name="Sheetfile" value="Compute-07.kicad_sch"/>
+      <sheetpath names="/Compute-07/" tstamps="/c5127e86-f777-4931-b4a6-4b48c8c24cab/"/>
+      <tstamps>753bea57-5d73-4de3-8a39-0920ba435382</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U22">
+      <value>SN74LVC1G08DBVR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="U22" description=""/>
+      <property name="Sheetname" value="Compute-07"/>
+      <property name="Sheetfile" value="Compute-07.kicad_sch"/>
+      <sheetpath names="/Compute-07/" tstamps="/c5127e86-f777-4931-b4a6-4b48c8c24cab/"/>
+      <tstamps>b1d33a09-13f7-4820-a5b9-e1c16ccd1f42</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C43">
+      <value>100n 16V</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="C43" description=""/>
+      <property name="Sheetname" value="Compute-08"/>
+      <property name="Sheetfile" value="Compute-08.kicad_sch"/>
+      <sheetpath names="/Compute-08/" tstamps="/77a75f1b-cee3-4954-b08a-d41f8064ec4a/"/>
+      <tstamps>569390b1-3eb9-4ff4-af5c-144bd9c6a25e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D8">
+      <value>SMBJ13A</value>
+      <footprint>Diode_SMD:D_SMB</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SMB</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="D8" description=""/>
+      <property name="Sheetname" value="Compute-08"/>
+      <property name="Sheetfile" value="Compute-08.kicad_sch"/>
+      <sheetpath names="/Compute-08/" tstamps="/77a75f1b-cee3-4954-b08a-d41f8064ec4a/"/>
+      <tstamps>2fc49100-43ad-452e-9800-44c854036e4e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J46">
+      <value>LEGACY KICK - FIRE 3S GND</value>
+      <footprint>Bus:Power3</footprint>
+      <fields>
+        <field name="Footprint">Bus:Power3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="J46" description=""/>
+      <property name="Sheetname" value="Compute-08"/>
+      <property name="Sheetfile" value="Compute-08.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/Compute-08/" tstamps="/77a75f1b-cee3-4954-b08a-d41f8064ec4a/"/>
+      <tstamps>f15eef99-e5fe-4b44-975b-d63214d6e0c7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J47">
+      <value>KICK CHARGE READY 3V3</value>
+      <footprint>Bus:Wire4</footprint>
+      <fields>
+        <field name="Footprint">Bus:Wire4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="J47" description=""/>
+      <property name="Sheetname" value="Compute-08"/>
+      <property name="Sheetfile" value="Compute-08.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/Compute-08/" tstamps="/77a75f1b-cee3-4954-b08a-d41f8064ec4a/"/>
+      <tstamps>78aca0a7-58a2-49e4-9672-87c4b94c648b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D9">
+      <value>LTST-C170KGKT</value>
+      <footprint>LED_SMD:LED_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">LED_SMD:LED_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="D9" description=""/>
+      <property name="Sheetname" value="Compute-09"/>
+      <property name="Sheetfile" value="Compute-09.kicad_sch"/>
+      <sheetpath names="/Compute-09/" tstamps="/c9164e30-5698-421e-aa2c-25ca9fab8c07/"/>
+      <tstamps>6ad7fc87-2638-4d94-a140-013e6307dbe7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D10">
+      <value>LTST-C170KGKT</value>
+      <footprint>LED_SMD:LED_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">LED_SMD:LED_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="D10" description=""/>
+      <property name="Sheetname" value="Compute-09"/>
+      <property name="Sheetfile" value="Compute-09.kicad_sch"/>
+      <sheetpath names="/Compute-09/" tstamps="/c9164e30-5698-421e-aa2c-25ca9fab8c07/"/>
+      <tstamps>bd3a5a2f-fe6c-4d78-9edc-8e43e5e960cf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R37">
+      <value>1k 1%</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="R37" description=""/>
+      <property name="Sheetname" value="Compute-09"/>
+      <property name="Sheetfile" value="Compute-09.kicad_sch"/>
+      <sheetpath names="/Compute-09/" tstamps="/c9164e30-5698-421e-aa2c-25ca9fab8c07/"/>
+      <tstamps>7805c92d-1c5f-4313-b416-7adb7fee326b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R38">
+      <value>1k 1%</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="R38" description=""/>
+      <property name="Sheetname" value="Compute-09"/>
+      <property name="Sheetfile" value="Compute-09.kicad_sch"/>
+      <sheetpath names="/Compute-09/" tstamps="/c9164e30-5698-421e-aa2c-25ca9fab8c07/"/>
+      <tstamps>544e8cfb-9a88-4ae6-a1d7-66528cc8db3a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C44">
+      <value>10u 10V</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="C44" description=""/>
+      <property name="Sheetname" value="Compute-10"/>
+      <property name="Sheetfile" value="Compute-10.kicad_sch"/>
+      <sheetpath names="/Compute-10/" tstamps="/0c860c76-ce7b-45a8-9e17-c2d9204ab7cc/"/>
+      <tstamps>19f1e252-ee63-43d6-8441-ab3a9391f0df</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R39">
+      <value>1k 1%</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="R39" description=""/>
+      <property name="Sheetname" value="Compute-10"/>
+      <property name="Sheetfile" value="Compute-10.kicad_sch"/>
+      <sheetpath names="/Compute-10/" tstamps="/0c860c76-ce7b-45a8-9e17-c2d9204ab7cc/"/>
+      <tstamps>5fe4abf8-26e0-4629-8467-fffbea8f6444</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R40">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="R40" description=""/>
+      <property name="Sheetname" value="Compute-10"/>
+      <property name="Sheetfile" value="Compute-10.kicad_sch"/>
+      <sheetpath names="/Compute-10/" tstamps="/0c860c76-ce7b-45a8-9e17-c2d9204ab7cc/"/>
+      <tstamps>8757a86e-bf8d-4d88-9482-38d894097a72</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U23">
+      <value>TPS7A2030PDBVR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="U23" description=""/>
+      <property name="Sheetname" value="Compute-10"/>
+      <property name="Sheetfile" value="Compute-10.kicad_sch"/>
+      <sheetpath names="/Compute-10/" tstamps="/0c860c76-ce7b-45a8-9e17-c2d9204ab7cc/"/>
+      <tstamps>3478490d-d07f-4321-848b-1b10c90808b0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C45">
+      <value>10u 10V</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="C45" description=""/>
+      <property name="Sheetname" value="Compute-11"/>
+      <property name="Sheetfile" value="Compute-11.kicad_sch"/>
+      <sheetpath names="/Compute-11/" tstamps="/c511c65f-c0af-4e13-bd86-92e57f338435/"/>
+      <tstamps>fbe41893-954b-4071-9c45-9f268ae82400</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C46">
+      <value>100n 16V</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="C46" description=""/>
+      <property name="Sheetname" value="Compute-11"/>
+      <property name="Sheetfile" value="Compute-11.kicad_sch"/>
+      <sheetpath names="/Compute-11/" tstamps="/c511c65f-c0af-4e13-bd86-92e57f338435/"/>
+      <tstamps>c866c93b-3ad8-4a92-b1d1-10ebbc12cda1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R41">
+      <value>4k7 1%</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="R41" description=""/>
+      <property name="Sheetname" value="Compute-11"/>
+      <property name="Sheetfile" value="Compute-11.kicad_sch"/>
+      <sheetpath names="/Compute-11/" tstamps="/c511c65f-c0af-4e13-bd86-92e57f338435/"/>
+      <tstamps>3f1fb33a-2a21-4dd9-af0b-6e73fd86a01a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U24">
+      <value>TCA9517ADGKR</value>
+      <footprint>Bus:TCA9517_DGK</footprint>
+      <fields>
+        <field name="Footprint">Bus:TCA9517_DGK</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="U24" description=""/>
+      <property name="Sheetname" value="Compute-11"/>
+      <property name="Sheetfile" value="Compute-11.kicad_sch"/>
+      <sheetpath names="/Compute-11/" tstamps="/c511c65f-c0af-4e13-bd86-92e57f338435/"/>
+      <tstamps>2c21387c-9ea7-405c-b682-36e1e52fba5e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C47">
+      <value>100n 16V</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="C47" description=""/>
+      <property name="Sheetname" value="Compute-12"/>
+      <property name="Sheetfile" value="Compute-12.kicad_sch"/>
+      <sheetpath names="/Compute-12/" tstamps="/8c207835-4221-4d6d-9d9f-db1c5af00aeb/"/>
+      <tstamps>b2fd1d37-3b88-4a19-b86e-313f9715a232</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R42">
+      <value>4k7 1%</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="R42" description=""/>
+      <property name="Sheetname" value="Compute-12"/>
+      <property name="Sheetfile" value="Compute-12.kicad_sch"/>
+      <sheetpath names="/Compute-12/" tstamps="/8c207835-4221-4d6d-9d9f-db1c5af00aeb/"/>
+      <tstamps>abc9ff55-6f20-4d14-9b7d-8051a62a4606</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R43">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="R43" description=""/>
+      <property name="Sheetname" value="Compute-12"/>
+      <property name="Sheetfile" value="Compute-12.kicad_sch"/>
+      <sheetpath names="/Compute-12/" tstamps="/8c207835-4221-4d6d-9d9f-db1c5af00aeb/"/>
+      <tstamps>60e76834-ab5c-4e13-897c-502f9006d77d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R44">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="R44" description=""/>
+      <property name="Sheetname" value="Compute-12"/>
+      <property name="Sheetfile" value="Compute-12.kicad_sch"/>
+      <sheetpath names="/Compute-12/" tstamps="/8c207835-4221-4d6d-9d9f-db1c5af00aeb/"/>
+      <tstamps>382e86d0-2e46-48ce-b8eb-c8a48d8f168b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q3">
+      <value>BC817-40,215</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="Q3" description=""/>
+      <property name="Sheetname" value="Compute-13"/>
+      <property name="Sheetfile" value="Compute-13.kicad_sch"/>
+      <sheetpath names="/Compute-13/" tstamps="/5b03acfb-8bc9-4d91-a507-1fac28af8791/"/>
+      <tstamps>0536d896-d900-4574-a025-ec0f84cd7608</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R45">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="R45" description=""/>
+      <property name="Sheetname" value="Compute-13"/>
+      <property name="Sheetfile" value="Compute-13.kicad_sch"/>
+      <sheetpath names="/Compute-13/" tstamps="/5b03acfb-8bc9-4d91-a507-1fac28af8791/"/>
+      <tstamps>8c7f9030-ec05-4199-9eb0-9657c8d3b2b4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R46">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="R46" description=""/>
+      <property name="Sheetname" value="Compute-13"/>
+      <property name="Sheetfile" value="Compute-13.kicad_sch"/>
+      <sheetpath names="/Compute-13/" tstamps="/5b03acfb-8bc9-4d91-a507-1fac28af8791/"/>
+      <tstamps>051515bd-e343-484e-ba2b-5a9927f8ba21</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R47">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="R47" description=""/>
+      <property name="Sheetname" value="Compute-13"/>
+      <property name="Sheetfile" value="Compute-13.kicad_sch"/>
+      <sheetpath names="/Compute-13/" tstamps="/5b03acfb-8bc9-4d91-a507-1fac28af8791/"/>
+      <tstamps>89e63867-4846-4616-82ee-cf050af4f87d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R48">
+      <value>1k 1%</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="THEBUS" part="R48" description=""/>
+      <property name="Sheetname" value="Compute-14"/>
+      <property name="Sheetfile" value="Compute-14.kicad_sch"/>
+      <sheetpath names="/Compute-14/" tstamps="/1b3288cf-e227-454c-b67d-3f16c0f67456/"/>
+      <tstamps>d3ac39bb-1cef-4e91-bb1e-7bb9f39278c3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
   </components>
   <libparts>
     <libpart lib="THEBUS" part="C1">
@@ -3748,6 +5256,32 @@
         <pin num="2" name="GND" type="passive"/>
       </pins>
     </libpart>
+    <libpart lib="THEBUS" part="C38">
+      <fields>
+        <field name="Reference">C38</field>
+        <field name="Value">100n 50V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="POWER_GATE" type="passive"/>
+        <pin num="2" name="PACK_3S" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="C39">
+      <fields>
+        <field name="Reference">C39</field>
+        <field name="Value">100u 35V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PACK_3S" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
     <libpart lib="THEBUS" part="C4">
       <fields>
         <field name="Reference">C4</field>
@@ -3759,6 +5293,110 @@
       <pins>
         <pin num="1" name="" type="passive"/>
         <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="C40">
+      <fields>
+        <field name="Reference">C40</field>
+        <field name="Value">100n 16V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="MAIN_3V3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="C41">
+      <fields>
+        <field name="Reference">C41</field>
+        <field name="Value">100n 16V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="AUX_3V3" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="C42">
+      <fields>
+        <field name="Reference">C42</field>
+        <field name="Value">100n 16V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="CM5_IO_3V3" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="C43">
+      <fields>
+        <field name="Reference">C43</field>
+        <field name="Value">100n 16V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="AUX_3V3" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="C44">
+      <fields>
+        <field name="Reference">C44</field>
+        <field name="Value">10u 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="REG_5V" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="C45">
+      <fields>
+        <field name="Reference">C45</field>
+        <field name="Value">10u 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OTOS_3V0" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="C46">
+      <fields>
+        <field name="Reference">C46</field>
+        <field name="Value">100n 16V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OTOS_3V0" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="C47">
+      <fields>
+        <field name="Reference">C47</field>
+        <field name="Value">100n 16V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="MAIN_3V3" type="passive"/>
       </pins>
     </libpart>
     <libpart lib="THEBUS" part="C5">
@@ -3839,6 +5477,19 @@
         <pin num="2" name="A" type="passive"/>
       </pins>
     </libpart>
+    <libpart lib="THEBUS" part="D10">
+      <fields>
+        <field name="Reference">D10</field>
+        <field name="Value">LTST-C170KGKT</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="LED_3V3" type="passive"/>
+      </pins>
+    </libpart>
     <libpart lib="THEBUS" part="D2">
       <fields>
         <field name="Reference">D2</field>
@@ -3889,6 +5540,58 @@
       <pins>
         <pin num="1" name="K" type="passive"/>
         <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="D6">
+      <fields>
+        <field name="Reference">D6</field>
+        <field name="Value">BZT52C12-7-F</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PACK_3S" type="passive"/>
+        <pin num="2" name="POWER_GATE" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="D7">
+      <fields>
+        <field name="Reference">D7</field>
+        <field name="Value">SMBJ13A</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PACK_3S" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="D8">
+      <fields>
+        <field name="Reference">D8</field>
+        <field name="Value">SMBJ13A</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="KICK_3S" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="D9">
+      <fields>
+        <field name="Reference">D9</field>
+        <field name="Value">LTST-C170KGKT</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="LED_5V" type="passive"/>
       </pins>
     </libpart>
     <libpart lib="THEBUS" part="J1">
@@ -4159,6 +5862,7 @@
         <pin num="2" name="GND" type="passive"/>
         <pin num="3" name="AUX_RX7" type="passive"/>
         <pin num="4" name="AUX_TX7" type="passive"/>
+        <pin num="5" name="STATE" type="passive"/>
       </pins>
     </libpart>
     <libpart lib="THEBUS" part="J24">
@@ -4391,6 +6095,19 @@
         <pin num="4" name="FAN_PWM" type="passive"/>
       </pins>
     </libpart>
+    <libpart lib="THEBUS" part="J39">
+      <fields>
+        <field name="Reference">J39</field>
+        <field name="Value">PROTECTED 3S IN - 5A FUSE</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PACK_3S" type="power_out"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
     <libpart lib="THEBUS" part="J4">
       <fields>
         <field name="Reference">J4</field>
@@ -4402,6 +6119,119 @@
       <pins>
         <pin num="1" name="M2_A" type="passive"/>
         <pin num="2" name="M2_B" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="J40">
+      <fields>
+        <field name="Reference">J40</field>
+        <field name="Value">COMPUTE RUN - CLOSE TO ENABLE</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="SWITCH_CONTACT" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="J41">
+      <fields>
+        <field name="Reference">J41</field>
+        <field name="Value">5V SERVICE LINK - OPEN FOR USB FLASH</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="REG_5V" type="passive"/>
+        <pin num="2" name="CM5_5V" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="J42">
+      <fields>
+        <field name="Reference">J42</field>
+        <field name="Value">AUX UART 5V POWER / 3V3 SIGNALS</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="REG_5V" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="AUX_TX" type="passive"/>
+        <pin num="4" name="AUX_RX" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="J43">
+      <fields>
+        <field name="Reference">J43</field>
+        <field name="Value">BNO055 / MINIMU</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="AUX_3V3" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="AUX_SDA" type="passive"/>
+        <pin num="4" name="AUX_SCL" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="J44">
+      <fields>
+        <field name="Reference">J44</field>
+        <field name="Value">OTOS / I2C FLOW</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OTOS_3V0" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="OTOS_SDA" type="passive"/>
+        <pin num="4" name="OTOS_SCL" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="J45">
+      <fields>
+        <field name="Reference">J45</field>
+        <field name="Value">KICKER FUSED 3S INPUT 1A MAX</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="KICK_3S" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="J46">
+      <fields>
+        <field name="Reference">J46</field>
+        <field name="Value">LEGACY KICK - FIRE 3S GND</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="KICK_FIRE" type="passive"/>
+        <pin num="2" name="KICK_3S" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="J47">
+      <fields>
+        <field name="Reference">J47</field>
+        <field name="Value">KICK CHARGE READY 3V3</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="CHARGE_ENABLE" type="passive"/>
+        <pin num="3" name="READY_RAW" type="passive"/>
+        <pin num="4" name="DRIVE_PERMIT" type="passive"/>
       </pins>
     </libpart>
     <libpart lib="THEBUS" part="J5">
@@ -4485,6 +6315,34 @@
         <pin num="1" name="FAN_BASE" type="passive"/>
         <pin num="2" name="GND" type="passive"/>
         <pin num="3" name="FAN_PWM" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="Q2">
+      <fields>
+        <field name="Reference">Q2</field>
+        <field name="Value">IRF4905PBF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="passive"/>
+        <pin num="2" name="D" type="power_out"/>
+        <pin num="3" name="S" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="Q3">
+      <fields>
+        <field name="Reference">Q3</field>
+        <field name="Value">BC817-40,215</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="B" type="input"/>
+        <pin num="2" name="E" type="power_in"/>
+        <pin num="3" name="C" type="open_collector"/>
       </pins>
     </libpart>
     <libpart lib="THEBUS" part="R1">
@@ -4773,6 +6631,136 @@
         <pin num="2" name="" type="passive"/>
       </pins>
     </libpart>
+    <libpart lib="THEBUS" part="R30">
+      <fields>
+        <field name="Reference">R30</field>
+        <field name="Value">100k 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="POWER_GATE" type="passive"/>
+        <pin num="2" name="PACK_3S" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="R31">
+      <fields>
+        <field name="Reference">R31</field>
+        <field name="Value">1k 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="POWER_GATE" type="passive"/>
+        <pin num="2" name="SWITCH_CONTACT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="R32">
+      <fields>
+        <field name="Reference">R32</field>
+        <field name="Value">4k7 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="AUX_SDA" type="passive"/>
+        <pin num="2" name="AUX_3V3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="R33">
+      <fields>
+        <field name="Reference">R33</field>
+        <field name="Value">4k7 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="AUX_SCL" type="passive"/>
+        <pin num="2" name="AUX_3V3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="R34">
+      <fields>
+        <field name="Reference">R34</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="RADIO_STATE" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="R35">
+      <fields>
+        <field name="Reference">R35</field>
+        <field name="Value">1k 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="AUX_RX" type="passive"/>
+        <pin num="2" name="AUX_RX_RAW" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="R36">
+      <fields>
+        <field name="Reference">R36</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="KICK_FIRE" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="R37">
+      <fields>
+        <field name="Reference">R37</field>
+        <field name="Value">1k 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="REG_5V" type="passive"/>
+        <pin num="2" name="LED_5V" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="R38">
+      <fields>
+        <field name="Reference">R38</field>
+        <field name="Value">1k 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="AUX_3V3" type="passive"/>
+        <pin num="2" name="LED_3V3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="R39">
+      <fields>
+        <field name="Reference">R39</field>
+        <field name="Value">1k 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="READY_RAW" type="passive"/>
+        <pin num="2" name="KICK_READY" type="passive"/>
+      </pins>
+    </libpart>
     <libpart lib="THEBUS" part="R4">
       <fields>
         <field name="Reference">R4</field>
@@ -4784,6 +6772,123 @@
       <pins>
         <pin num="1" name="" type="passive"/>
         <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="R40">
+      <fields>
+        <field name="Reference">R40</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="KICK_READY" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="R41">
+      <fields>
+        <field name="Reference">R41</field>
+        <field name="Value">4k7 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OTOS_SDA" type="passive"/>
+        <pin num="2" name="OTOS_3V0" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="R42">
+      <fields>
+        <field name="Reference">R42</field>
+        <field name="Value">4k7 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OTOS_SCL" type="passive"/>
+        <pin num="2" name="OTOS_3V0" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="R43">
+      <fields>
+        <field name="Reference">R43</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="KICK_REQUEST" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="R44">
+      <fields>
+        <field name="Reference">R44</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="DRIVE_PERMIT" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="R45">
+      <fields>
+        <field name="Reference">R45</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="CHARGE_ENABLE" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="R46">
+      <fields>
+        <field name="Reference">R46</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="REG_5V" type="passive"/>
+        <pin num="2" name="BASE" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="R47">
+      <fields>
+        <field name="Reference">R47</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OE_N" type="passive"/>
+        <pin num="2" name="IO_VREF" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="R48">
+      <fields>
+        <field name="Reference">R48</field>
+        <field name="Value">1k 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="BUF_TX" type="passive"/>
+        <pin num="2" name="AUX_TX" type="passive"/>
       </pins>
     </libpart>
     <libpart lib="THEBUS" part="R5">
@@ -5010,6 +7115,87 @@
         <pin num="8" name="3V3" type="power_in"/>
       </pins>
     </libpart>
+    <libpart lib="THEBUS" part="U17">
+      <fields>
+        <field name="Reference">U17</field>
+        <field name="Value">Pololu D42V55F5 #5571</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VIN" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="VOUT" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="U18">
+      <fields>
+        <field name="Reference">U18</field>
+        <field name="Value">Pololu D24V5F3 #2842</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VIN" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="VOUT" type="power_out"/>
+        <pin num="4" name="SHDN_NC" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="U19">
+      <fields>
+        <field name="Reference">U19</field>
+        <field name="Value">Waveshare CM5-NANO-B + CM5</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GPIO40.1" type="passive"/>
+        <pin num="2" name="GPIO40.2" type="power_in"/>
+        <pin num="3" name="GPIO40.3" type="passive"/>
+        <pin num="4" name="GPIO40.4" type="passive"/>
+        <pin num="5" name="GPIO40.5" type="passive"/>
+        <pin num="6" name="GPIO40.6" type="power_in"/>
+        <pin num="7" name="GPIO40.7" type="passive"/>
+        <pin num="8" name="GPIO40.8" type="output"/>
+        <pin num="9" name="GPIO40.9" type="passive"/>
+        <pin num="10" name="GPIO40.10" type="input"/>
+        <pin num="11" name="GPIO40.11" type="passive"/>
+        <pin num="12" name="GPIO40.12" type="passive"/>
+        <pin num="13" name="GPIO40.13" type="passive"/>
+        <pin num="14" name="GPIO40.14" type="passive"/>
+        <pin num="15" name="GPIO40.15" type="passive"/>
+        <pin num="16" name="GPIO40.16" type="passive"/>
+        <pin num="17" name="GPIO40.17" type="passive"/>
+        <pin num="18" name="GPIO40.18" type="passive"/>
+        <pin num="19" name="GPIO40.19" type="passive"/>
+        <pin num="20" name="GPIO40.20" type="passive"/>
+        <pin num="21" name="GPIO40.21" type="passive"/>
+        <pin num="22" name="GPIO40.22" type="passive"/>
+        <pin num="23" name="GPIO40.23" type="passive"/>
+        <pin num="24" name="GPIO40.24" type="passive"/>
+        <pin num="25" name="GPIO40.25" type="passive"/>
+        <pin num="26" name="GPIO40.26" type="passive"/>
+        <pin num="27" name="GPIO40.27" type="passive"/>
+        <pin num="28" name="GPIO40.28" type="passive"/>
+        <pin num="29" name="GPIO40.29" type="passive"/>
+        <pin num="30" name="GPIO40.30" type="passive"/>
+        <pin num="31" name="GPIO40.31" type="passive"/>
+        <pin num="32" name="GPIO40.32" type="passive"/>
+        <pin num="33" name="GPIO40.33" type="passive"/>
+        <pin num="34" name="GPIO40.34" type="passive"/>
+        <pin num="35" name="GPIO40.35" type="passive"/>
+        <pin num="36" name="GPIO40.36" type="passive"/>
+        <pin num="37" name="GPIO40.37" type="passive"/>
+        <pin num="38" name="GPIO40.38" type="passive"/>
+        <pin num="39" name="GPIO40.39" type="passive"/>
+        <pin num="40" name="GPIO40.40" type="passive"/>
+        <pin num="41" name="H2.2_IO_VREF" type="power_out"/>
+      </pins>
+    </libpart>
     <libpart lib="THEBUS" part="U2">
       <fields>
         <field name="Reference">U2</field>
@@ -5039,6 +7225,95 @@
         <pin num="18" name="B1" type="passive"/>
         <pin num="19" name="OE" type="passive"/>
         <pin num="20" name="VCC" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="U20">
+      <fields>
+        <field name="Reference">U20</field>
+        <field name="Value">TCA9517ADGKR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VCCA" type="power_in"/>
+        <pin num="2" name="SCLA" type="bidirectional"/>
+        <pin num="3" name="SDAA" type="bidirectional"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="EN" type="input"/>
+        <pin num="6" name="SDAB" type="bidirectional"/>
+        <pin num="7" name="SCLB" type="bidirectional"/>
+        <pin num="8" name="VCCB" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="U21">
+      <fields>
+        <field name="Reference">U21</field>
+        <field name="Value">SN74LVC2G125DCTR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1OE_N" type="input"/>
+        <pin num="2" name="1A" type="input"/>
+        <pin num="3" name="2Y" type="output"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="2A" type="input"/>
+        <pin num="6" name="1Y" type="output"/>
+        <pin num="7" name="2OE_N" type="input"/>
+        <pin num="8" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="U22">
+      <fields>
+        <field name="Reference">U22</field>
+        <field name="Value">SN74LVC1G08DBVR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="input"/>
+        <pin num="2" name="B" type="input"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="Y" type="output"/>
+        <pin num="5" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="U23">
+      <fields>
+        <field name="Reference">U23</field>
+        <field name="Value">TPS7A2030PDBVR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="NC" type="passive"/>
+        <pin num="5" name="OUT" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="THEBUS" part="U24">
+      <fields>
+        <field name="Reference">U24</field>
+        <field name="Value">TCA9517ADGKR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VCCA" type="power_in"/>
+        <pin num="2" name="SCLA" type="bidirectional"/>
+        <pin num="3" name="SDAA" type="bidirectional"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="EN" type="input"/>
+        <pin num="6" name="SDAB" type="bidirectional"/>
+        <pin num="7" name="SCLB" type="bidirectional"/>
+        <pin num="8" name="VCCB" type="power_in"/>
       </pins>
     </libpart>
     <libpart lib="THEBUS" part="U3">
@@ -5248,6 +7523,8 @@
       <node ref="C35" pin="1" pinfunction="3V3_1" pintype="passive"/>
       <node ref="C37" pin="1" pinfunction="3V3_1" pintype="passive"/>
       <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="C40" pin="2" pinfunction="MAIN_3V3_2" pintype="passive"/>
+      <node ref="C47" pin="2" pinfunction="MAIN_3V3_2" pintype="passive"/>
       <node ref="C5" pin="1" pintype="passive"/>
       <node ref="C6" pin="1" pintype="passive"/>
       <node ref="C7" pin="1" pintype="passive"/>
@@ -5285,6 +7562,10 @@
       <node ref="U16" pin="8" pinfunction="3V3_8" pintype="power_in"/>
       <node ref="U2" pin="1" pinfunction="DIR_1" pintype="passive"/>
       <node ref="U2" pin="20" pinfunction="VCC_20" pintype="passive"/>
+      <node ref="U20" pin="1" pinfunction="VCCA_1" pintype="power_in"/>
+      <node ref="U20" pin="5" pinfunction="EN_5" pintype="input"/>
+      <node ref="U24" pin="1" pinfunction="VCCA_1" pintype="power_in"/>
+      <node ref="U24" pin="5" pinfunction="EN_5" pintype="input"/>
       <node ref="U3" pin="1" pinfunction="DIR_1" pintype="passive"/>
       <node ref="U3" pin="20" pinfunction="VCC_20" pintype="passive"/>
       <node ref="U4" pin="8" pinfunction="VCC_8" pintype="passive"/>
@@ -5304,40 +7585,98 @@
       <node ref="J8" pin="1" pinfunction="5V_1" pintype="passive"/>
       <node ref="J9" pin="1" pinfunction="5V_1" pintype="passive"/>
     </net>
-    <net code="3" name="AUX_RX7" class="Default">
+    <net code="3" name="AUX_3V3" class="Default">
+      <node ref="C41" pin="1" pinfunction="AUX_3V3_1" pintype="passive"/>
+      <node ref="C43" pin="1" pinfunction="AUX_3V3_1" pintype="passive"/>
+      <node ref="J43" pin="1" pinfunction="AUX_3V3_1" pintype="passive"/>
+      <node ref="R32" pin="2" pinfunction="AUX_3V3_2" pintype="passive"/>
+      <node ref="R33" pin="2" pinfunction="AUX_3V3_2" pintype="passive"/>
+      <node ref="R38" pin="1" pinfunction="AUX_3V3_1" pintype="passive"/>
+      <node ref="U18" pin="3" pinfunction="VOUT_3" pintype="power_out"/>
+      <node ref="U20" pin="8" pinfunction="VCCB_8" pintype="power_in"/>
+      <node ref="U22" pin="5" pinfunction="VCC_5" pintype="power_in"/>
+    </net>
+    <net code="4" name="AUX_RX" class="Default">
+      <node ref="J42" pin="4" pinfunction="AUX_RX_4" pintype="passive"/>
+      <node ref="R35" pin="1" pinfunction="AUX_RX_1" pintype="passive"/>
+    </net>
+    <net code="5" name="AUX_RX7" class="Default">
       <node ref="J1" pin="20" pinfunction="28_20" pintype="passive"/>
       <node ref="J23" pin="3" pinfunction="AUX_RX7_3" pintype="passive"/>
     </net>
-    <net code="4" name="AUX_TX7" class="Default">
+    <net code="6" name="AUX_RX_RAW" class="Default">
+      <node ref="R35" pin="2" pinfunction="AUX_RX_RAW_2" pintype="passive"/>
+      <node ref="U21" pin="2" pinfunction="1A_2" pintype="input"/>
+    </net>
+    <net code="7" name="AUX_SCL" class="Default">
+      <node ref="J43" pin="4" pinfunction="AUX_SCL_4" pintype="passive"/>
+      <node ref="R33" pin="1" pinfunction="AUX_SCL_1" pintype="passive"/>
+      <node ref="U20" pin="7" pinfunction="SCLB_7" pintype="bidirectional"/>
+    </net>
+    <net code="8" name="AUX_SDA" class="Default">
+      <node ref="J43" pin="3" pinfunction="AUX_SDA_3" pintype="passive"/>
+      <node ref="R32" pin="1" pinfunction="AUX_SDA_1" pintype="passive"/>
+      <node ref="U20" pin="6" pinfunction="SDAB_6" pintype="bidirectional"/>
+    </net>
+    <net code="9" name="AUX_TX" class="Default">
+      <node ref="J42" pin="3" pinfunction="AUX_TX_3" pintype="passive"/>
+      <node ref="R48" pin="2" pinfunction="AUX_TX_2" pintype="passive"/>
+    </net>
+    <net code="10" name="AUX_TX7" class="Default">
       <node ref="J1" pin="21" pinfunction="29_21" pintype="passive"/>
       <node ref="J23" pin="4" pinfunction="AUX_TX7_4" pintype="passive"/>
     </net>
-    <net code="5" name="BALL_GATE" class="Default">
+    <net code="11" name="BALL_GATE" class="Default">
       <node ref="J2" pin="17" pinfunction="40_17" pintype="passive"/>
       <node ref="J22" pin="2" pinfunction="BALL_GATE_2" pintype="passive"/>
       <node ref="R10" pin="1" pintype="passive"/>
     </net>
-    <net code="6" name="BAT_SENSE" class="Default">
+    <net code="12" name="BAT_SENSE" class="Default">
       <node ref="C2" pin="1" pintype="passive"/>
       <node ref="J2" pin="19" pinfunction="38_19" pintype="passive"/>
       <node ref="J33" pin="5" pinfunction="BAT_SENSE_5" pintype="passive"/>
       <node ref="R5" pin="2" pintype="passive"/>
       <node ref="R6" pin="1" pintype="passive"/>
     </net>
-    <net code="7" name="CAM_RX" class="Default">
+    <net code="13" name="BUF_TX" class="Default">
+      <node ref="R48" pin="1" pinfunction="BUF_TX_1" pintype="passive"/>
+      <node ref="U21" pin="3" pinfunction="2Y_3" pintype="output"/>
+    </net>
+    <net code="14" name="CAM_RX" class="Default">
       <node ref="J1" pin="3" pinfunction="1_3" pintype="passive"/>
       <node ref="J14" pin="2" pinfunction="CAM_RX_2" pintype="passive"/>
     </net>
-    <net code="8" name="CAM_TX" class="Default">
+    <net code="15" name="CAM_TX" class="Default">
       <node ref="J1" pin="2" pinfunction="0_2" pintype="passive"/>
       <node ref="J14" pin="3" pinfunction="CAM_TX_3" pintype="passive"/>
     </net>
-    <net code="9" name="CHARGE_ENABLE" class="Default">
+    <net code="16" name="CHARGE_ENABLE" class="Default">
       <node ref="J35" pin="5" pinfunction="CHARGE_ENABLE_5" pintype="passive"/>
+      <node ref="J47" pin="2" pinfunction="CHARGE_ENABLE_2" pintype="passive"/>
       <node ref="R23" pin="1" pinfunction="CHARGE_ENABLE_1" pintype="passive"/>
+      <node ref="R45" pin="1" pinfunction="CHARGE_ENABLE_1" pintype="passive"/>
       <node ref="U15" pin="11" pinfunction="CHARGE_ENABLE_11" pintype="bidirectional"/>
     </net>
-    <net code="10" name="DRIVER_FAULT" class="Default">
+    <net code="17" name="CM5_5V" class="Default">
+      <node ref="J41" pin="2" pinfunction="CM5_5V_2" pintype="power_out"/>
+      <node ref="U19" pin="2" pinfunction="GPIO40.2_2" pintype="power_in"/>
+      <node ref="U19" pin="4" pinfunction="GPIO40.4_4" pintype="passive"/>
+    </net>
+    <net code="18" name="CM5_IO_3V3" class="Default">
+      <node ref="C42" pin="1" pinfunction="CM5_IO_3V3_1" pintype="passive"/>
+      <node ref="R47" pin="2" pinfunction="IO_VREF_2" pintype="passive"/>
+      <node ref="U19" pin="41" pinfunction="H2.2_IO_VREF_41" pintype="power_out"/>
+      <node ref="U21" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+    </net>
+    <net code="19" name="CM5_RX" class="Default">
+      <node ref="U19" pin="10" pinfunction="GPIO40.10_10" pintype="input"/>
+      <node ref="U21" pin="6" pinfunction="1Y_6" pintype="output"/>
+    </net>
+    <net code="20" name="CM5_TX" class="Default">
+      <node ref="U19" pin="8" pinfunction="GPIO40.8_8" pintype="output"/>
+      <node ref="U21" pin="5" pinfunction="2A_5" pintype="input"/>
+    </net>
+    <net code="21" name="DRIVER_FAULT" class="Default">
       <node ref="J19" pin="4" pinfunction="DRIVER_FAULT_4" pintype="passive"/>
       <node ref="J2" pin="16" pinfunction="41_16" pintype="passive"/>
       <node ref="J33" pin="4" pinfunction="DRIVER_FAULT_4" pintype="passive"/>
@@ -5353,11 +7692,14 @@
       <node ref="U8" pin="4" pinfunction="nFAULT_4" pintype="open_collector"/>
       <node ref="U9" pin="4" pinfunction="nFAULT_4" pintype="open_collector"/>
     </net>
-    <net code="11" name="DRIVE_ENABLE" class="Default">
+    <net code="22" name="DRIVE_ENABLE" class="Default">
       <node ref="J33" pin="3" pinfunction="DRIVE_ENABLE_3" pintype="passive"/>
       <node ref="J35" pin="4" pinfunction="DRIVE_ENABLE_4" pintype="passive"/>
+      <node ref="J47" pin="4" pinfunction="DRIVE_PERMIT_4" pintype="passive"/>
       <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="R44" pin="1" pinfunction="DRIVE_PERMIT_1" pintype="passive"/>
       <node ref="U16" pin="3" pinfunction="DRIVE_ENABLE_3" pintype="input"/>
+      <node ref="U22" pin="2" pinfunction="B_2" pintype="input"/>
       <node ref="U4" pin="5" pinfunction="Q_5" pintype="output"/>
       <node ref="U5" pin="3" pinfunction="nSLEEP_3" pintype="input"/>
       <node ref="U6" pin="3" pinfunction="nSLEEP_3" pintype="input"/>
@@ -5365,29 +7707,29 @@
       <node ref="U8" pin="3" pinfunction="nSLEEP_3" pintype="input"/>
       <node ref="U9" pin="3" pinfunction="nSLEEP_3" pintype="input"/>
     </net>
-    <net code="12" name="FAN_BASE" class="Default">
+    <net code="23" name="FAN_BASE" class="Default">
       <node ref="Q1" pin="1" pinfunction="FAN_BASE_1" pintype="passive"/>
       <node ref="R24" pin="2" pinfunction="FAN_BASE_2" pintype="passive"/>
       <node ref="R25" pin="1" pinfunction="FAN_BASE_1" pintype="passive"/>
     </net>
-    <net code="13" name="FAN_DRIVE" class="Default">
+    <net code="24" name="FAN_DRIVE" class="Default">
       <node ref="J2" pin="14" pinfunction="13_14" pintype="passive"/>
       <node ref="R24" pin="1" pinfunction="FAN_DRIVE_1" pintype="passive"/>
     </net>
-    <net code="14" name="FAN_PWM" class="Default">
+    <net code="25" name="FAN_PWM" class="Default">
       <node ref="J38" pin="4" pinfunction="FAN_PWM_4" pintype="passive"/>
       <node ref="Q1" pin="3" pinfunction="FAN_PWM_3" pintype="passive"/>
     </net>
-    <net code="15" name="FAN_TACH" class="Default">
+    <net code="26" name="FAN_TACH" class="Default">
       <node ref="J38" pin="3" pinfunction="FAN_TACH_3" pintype="passive"/>
       <node ref="R26" pin="1" pinfunction="FAN_TACH_1" pintype="passive"/>
       <node ref="R27" pin="1" pinfunction="FAN_TACH_1" pintype="passive"/>
     </net>
-    <net code="16" name="FAN_TACH_IN" class="Default">
+    <net code="27" name="FAN_TACH_IN" class="Default">
       <node ref="J2" pin="21" pinfunction="36_21" pintype="passive"/>
       <node ref="R27" pin="2" pinfunction="FAN_TACH_IN_2" pintype="passive"/>
     </net>
-    <net code="17" name="GND" class="Default">
+    <net code="28" name="GND" class="Default">
       <node ref="C1" pin="2" pintype="passive"/>
       <node ref="C12" pin="1" pintype="passive"/>
       <node ref="C13" pin="2" pintype="passive"/>
@@ -5408,16 +7750,29 @@
       <node ref="C34" pin="2" pinfunction="GND_2" pintype="passive"/>
       <node ref="C35" pin="2" pinfunction="GND_2" pintype="passive"/>
       <node ref="C37" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="C39" pin="2" pinfunction="GND_2" pintype="passive"/>
       <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C40" pin="1" pinfunction="GND_1" pintype="passive"/>
+      <node ref="C41" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="C42" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="C43" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="C44" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="C45" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="C46" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="C47" pin="1" pinfunction="GND_1" pintype="passive"/>
       <node ref="C5" pin="2" pintype="passive"/>
       <node ref="C6" pin="2" pintype="passive"/>
       <node ref="C7" pin="2" pintype="passive"/>
       <node ref="C9" pin="2" pintype="passive"/>
       <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D10" pin="1" pinfunction="GND_1" pintype="passive"/>
       <node ref="D2" pin="2" pinfunction="A_2" pintype="passive"/>
       <node ref="D3" pin="2" pinfunction="A_2" pintype="passive"/>
       <node ref="D4" pin="2" pinfunction="A_2" pintype="passive"/>
       <node ref="D5" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D7" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="D8" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="D9" pin="1" pinfunction="GND_1" pintype="passive"/>
       <node ref="J1" pin="1" pinfunction="GND_1" pintype="passive"/>
       <node ref="J10" pin="2" pinfunction="GND_2" pintype="passive"/>
       <node ref="J11" pin="2" pinfunction="GND_2" pintype="passive"/>
@@ -5449,9 +7804,18 @@
       <node ref="J36" pin="2" pinfunction="GND_2" pintype="passive"/>
       <node ref="J37" pin="2" pinfunction="GND_2" pintype="passive"/>
       <node ref="J38" pin="1" pinfunction="GND_1" pintype="passive"/>
+      <node ref="J39" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J40" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J42" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J43" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J44" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J45" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J46" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="J47" pin="1" pinfunction="GND_1" pintype="passive"/>
       <node ref="J8" pin="2" pinfunction="GND_2" pintype="passive"/>
       <node ref="J9" pin="2" pinfunction="GND_2" pintype="passive"/>
       <node ref="Q1" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="Q3" pin="2" pinfunction="E_2" pintype="power_in"/>
       <node ref="R1" pin="2" pintype="passive"/>
       <node ref="R13" pin="2" pintype="passive"/>
       <node ref="R14" pin="1" pintype="passive"/>
@@ -5465,6 +7829,12 @@
       <node ref="R23" pin="2" pinfunction="GND_2" pintype="passive"/>
       <node ref="R25" pin="2" pinfunction="GND_2" pintype="passive"/>
       <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="R34" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="R36" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="R40" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="R43" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="R44" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="R45" pin="2" pinfunction="GND_2" pintype="passive"/>
       <node ref="R6" pin="2" pintype="passive"/>
       <node ref="R8" pin="2" pintype="passive"/>
       <node ref="U1" pin="3" pinfunction="GND_3" pintype="passive"/>
@@ -5489,8 +7859,23 @@
       <node ref="U15" pin="9" pinfunction="GND_9" pintype="power_in"/>
       <node ref="U16" pin="1" pinfunction="GND_1" pintype="input"/>
       <node ref="U16" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U17" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U18" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U19" pin="14" pinfunction="GPIO40.14_14" pintype="passive"/>
+      <node ref="U19" pin="20" pinfunction="GPIO40.20_20" pintype="passive"/>
+      <node ref="U19" pin="25" pinfunction="GPIO40.25_25" pintype="passive"/>
+      <node ref="U19" pin="30" pinfunction="GPIO40.30_30" pintype="passive"/>
+      <node ref="U19" pin="34" pinfunction="GPIO40.34_34" pintype="passive"/>
+      <node ref="U19" pin="39" pinfunction="GPIO40.39_39" pintype="passive"/>
+      <node ref="U19" pin="6" pinfunction="GPIO40.6_6" pintype="power_in"/>
+      <node ref="U19" pin="9" pinfunction="GPIO40.9_9" pintype="passive"/>
       <node ref="U2" pin="10" pinfunction="GND_10" pintype="passive"/>
       <node ref="U2" pin="19" pinfunction="OE_19" pintype="passive"/>
+      <node ref="U20" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U21" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U22" pin="3" pinfunction="GND_3" pintype="power_in"/>
+      <node ref="U23" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U24" pin="4" pinfunction="GND_4" pintype="power_in"/>
       <node ref="U3" pin="10" pinfunction="GND_10" pintype="passive"/>
       <node ref="U3" pin="19" pinfunction="OE_19" pintype="passive"/>
       <node ref="U3" pin="4" pinfunction="A3_4" pintype="input"/>
@@ -5527,114 +7912,138 @@
       <node ref="U9" pin="7" pinfunction="IMODE_7" pintype="input"/>
       <node ref="U9" pin="9" pinfunction="PGND_9" pintype="power_in"/>
     </net>
-    <net code="18" name="GPIO2" class="Default">
+    <net code="29" name="GPIO2" class="Default">
       <node ref="J36" pin="3" pinfunction="GPIO2_3" pintype="passive"/>
+      <node ref="R39" pin="2" pinfunction="KICK_READY_2" pintype="passive"/>
+      <node ref="R40" pin="1" pinfunction="KICK_READY_1" pintype="passive"/>
       <node ref="U15" pin="12" pinfunction="GPIO2_12" pintype="bidirectional"/>
     </net>
-    <net code="19" name="GPIO3" class="Default">
+    <net code="30" name="GPIO3" class="Default">
       <node ref="J36" pin="4" pinfunction="GPIO3_4" pintype="passive"/>
       <node ref="U15" pin="13" pinfunction="GPIO3_13" pintype="bidirectional"/>
     </net>
-    <net code="20" name="GPIO4" class="Default">
+    <net code="31" name="GPIO4" class="Default">
       <node ref="J36" pin="5" pinfunction="GPIO4_5" pintype="passive"/>
       <node ref="U15" pin="14" pinfunction="GPIO4_14" pintype="bidirectional"/>
     </net>
-    <net code="21" name="GPIO5" class="Default">
+    <net code="32" name="GPIO5" class="Default">
       <node ref="J36" pin="6" pinfunction="GPIO5_6" pintype="passive"/>
       <node ref="U15" pin="15" pinfunction="GPIO5_15" pintype="bidirectional"/>
     </net>
-    <net code="22" name="GPIO6" class="Default">
+    <net code="33" name="GPIO6" class="Default">
       <node ref="J36" pin="7" pinfunction="GPIO6_7" pintype="passive"/>
       <node ref="U15" pin="16" pinfunction="GPIO6_16" pintype="bidirectional"/>
     </net>
-    <net code="23" name="GPIO7" class="Default">
+    <net code="34" name="GPIO7" class="Default">
+      <node ref="J23" pin="5" pinfunction="STATE_5" pintype="passive"/>
       <node ref="J36" pin="8" pinfunction="GPIO7_8" pintype="passive"/>
+      <node ref="R34" pin="1" pinfunction="RADIO_STATE_1" pintype="passive"/>
       <node ref="U15" pin="17" pinfunction="GPIO7_17" pintype="bidirectional"/>
     </net>
-    <net code="24" name="HEARTBEAT" class="Default">
+    <net code="35" name="HEARTBEAT" class="Default">
       <node ref="J1" pin="14" pinfunction="12_14" pintype="passive"/>
       <node ref="J19" pin="2" pinfunction="HEARTBEAT_2" pintype="passive"/>
       <node ref="J33" pin="6" pinfunction="HEARTBEAT_6" pintype="passive"/>
       <node ref="R8" pin="1" pintype="passive"/>
       <node ref="U4" pin="2" pinfunction="B_2" pintype="input"/>
     </net>
-    <net code="25" name="IO_INT" class="Default">
+    <net code="36" name="IO_INT" class="Default">
       <node ref="J35" pin="6" pinfunction="IO_INT_6" pintype="passive"/>
       <node ref="U15" pin="8" pinfunction="IO_INT_8" pintype="open_collector"/>
     </net>
-    <net code="26" name="IO_RESET" class="Default">
+    <net code="37" name="IO_RESET" class="Default">
       <node ref="R19" pin="2" pinfunction="IO_RESET_2" pintype="passive"/>
       <node ref="U15" pin="6" pinfunction="IO_RESET_6" pintype="input"/>
     </net>
-    <net code="27" name="KICK_C" class="Default">
+    <net code="38" name="KICK_3S" class="Default">
+      <node ref="D8" pin="1" pinfunction="KICK_3S_1" pintype="passive"/>
+      <node ref="J45" pin="1" pinfunction="KICK_3S_1" pintype="passive"/>
+      <node ref="J46" pin="2" pinfunction="KICK_3S_2" pintype="passive"/>
+    </net>
+    <net code="39" name="KICK_C" class="Default">
       <node ref="C36" pin="1" pinfunction="KICK_C_1" pintype="passive"/>
       <node ref="U16" pin="6" pinfunction="KICK_C_6" pintype="passive"/>
     </net>
-    <net code="28" name="KICK_FIRE" class="Default">
+    <net code="40" name="KICK_FIRE" class="Default">
       <node ref="J35" pin="3" pinfunction="KICK_FIRE_3" pintype="passive"/>
       <node ref="R22" pin="1" pinfunction="KICK_FIRE_1" pintype="passive"/>
+      <node ref="R43" pin="1" pinfunction="KICK_REQUEST_1" pintype="passive"/>
       <node ref="U16" pin="5" pinfunction="KICK_FIRE_5" pintype="output"/>
+      <node ref="U22" pin="1" pinfunction="A_1" pintype="input"/>
     </net>
-    <net code="29" name="KICK_RC" class="Default">
+    <net code="41" name="KICK_FIRE_OUT" class="Default">
+      <node ref="J46" pin="1" pinfunction="KICK_FIRE_1" pintype="passive"/>
+      <node ref="R36" pin="1" pinfunction="KICK_FIRE_1" pintype="passive"/>
+      <node ref="U22" pin="4" pinfunction="Y_4" pintype="output"/>
+    </net>
+    <net code="42" name="KICK_RC" class="Default">
       <node ref="C36" pin="2" pinfunction="KICK_RC_2" pintype="passive"/>
       <node ref="R21" pin="1" pinfunction="KICK_RC_1" pintype="passive"/>
       <node ref="U16" pin="7" pinfunction="KICK_RC_7" pintype="passive"/>
     </net>
-    <net code="30" name="KICK_REQUEST" class="Default">
+    <net code="43" name="KICK_REQUEST" class="Default">
       <node ref="R20" pin="1" pinfunction="KICK_REQUEST_1" pintype="passive"/>
       <node ref="U15" pin="10" pinfunction="KICK_REQUEST_10" pintype="bidirectional"/>
       <node ref="U16" pin="2" pinfunction="KICK_REQUEST_2" pintype="input"/>
     </net>
-    <net code="31" name="M1_A" class="Default">
+    <net code="44" name="LED_3V3" class="Default">
+      <node ref="D10" pin="2" pinfunction="LED_3V3_2" pintype="passive"/>
+      <node ref="R38" pin="2" pinfunction="LED_3V3_2" pintype="passive"/>
+    </net>
+    <net code="45" name="LED_5V" class="Default">
+      <node ref="D9" pin="2" pinfunction="LED_5V_2" pintype="passive"/>
+      <node ref="R37" pin="2" pinfunction="LED_5V_2" pintype="passive"/>
+    </net>
+    <net code="46" name="M1_A" class="Default">
       <node ref="J3" pin="1" pinfunction="M1_A_1" pintype="passive"/>
       <node ref="U5" pin="8" pinfunction="OUT1_8" pintype="output"/>
     </net>
-    <net code="32" name="M1_B" class="Default">
+    <net code="47" name="M1_B" class="Default">
       <node ref="J3" pin="2" pinfunction="M1_B_2" pintype="passive"/>
       <node ref="U5" pin="10" pinfunction="OUT2_10" pintype="output"/>
     </net>
-    <net code="33" name="M1_CPH" class="Default">
+    <net code="48" name="M1_CPH" class="Default">
       <node ref="C10" pin="2" pintype="passive"/>
       <node ref="U5" pin="13" pinfunction="CPH_13" pintype="passive"/>
     </net>
-    <net code="34" name="M1_CPL" class="Default">
+    <net code="49" name="M1_CPL" class="Default">
       <node ref="C10" pin="1" pintype="passive"/>
       <node ref="U5" pin="14" pinfunction="CPL_14" pintype="passive"/>
     </net>
-    <net code="35" name="M1_CS" class="Default">
+    <net code="50" name="M1_CS" class="Default">
       <node ref="J2" pin="12" pinfunction="15_12" pintype="passive"/>
       <node ref="R14" pin="2" pintype="passive"/>
       <node ref="U5" pin="6" pinfunction="IPROPI_6" pintype="output"/>
     </net>
-    <net code="36" name="M1_DIR" class="Default">
+    <net code="51" name="M1_DIR" class="Default">
       <node ref="J1" pin="9" pinfunction="7_9" pintype="passive"/>
       <node ref="U5" pin="2" pinfunction="PH_2" pintype="input"/>
     </net>
-    <net code="37" name="M1_EA" class="Default">
+    <net code="52" name="M1_EA" class="Default">
       <node ref="J2" pin="5" pinfunction="22_5" pintype="passive"/>
       <node ref="U2" pin="18" pinfunction="B1_18" pintype="passive"/>
     </net>
-    <net code="38" name="M1_EA_RAW" class="Default">
+    <net code="53" name="M1_EA_RAW" class="Default">
       <node ref="J8" pin="3" pinfunction="M1_EA_RAW_3" pintype="passive"/>
       <node ref="U2" pin="2" pinfunction="A1_2" pintype="input"/>
     </net>
-    <net code="39" name="M1_EB" class="Default">
+    <net code="54" name="M1_EB" class="Default">
       <node ref="J2" pin="4" pinfunction="23_4" pintype="passive"/>
       <node ref="U2" pin="17" pinfunction="B2_17" pintype="passive"/>
     </net>
-    <net code="40" name="M1_EB_RAW" class="Default">
+    <net code="55" name="M1_EB_RAW" class="Default">
       <node ref="J8" pin="4" pinfunction="M1_EB_RAW_4" pintype="passive"/>
       <node ref="U2" pin="3" pinfunction="A2_3" pintype="input"/>
     </net>
-    <net code="41" name="M1_PWM" class="Default">
+    <net code="56" name="M1_PWM" class="Default">
       <node ref="J1" pin="4" pinfunction="2_4" pintype="passive"/>
       <node ref="U5" pin="1" pinfunction="EN_1" pintype="input"/>
     </net>
-    <net code="42" name="M1_VCP" class="Default">
+    <net code="57" name="M1_VCP" class="Default">
       <node ref="C11" pin="1" pintype="passive"/>
       <node ref="U5" pin="12" pinfunction="VCP_12" pintype="passive"/>
     </net>
-    <net code="43" name="M1_VM" class="Default">
+    <net code="58" name="M1_VM" class="Default">
       <node ref="C11" pin="2" pintype="passive"/>
       <node ref="C12" pin="2" pintype="passive"/>
       <node ref="C13" pin="1" pintype="passive"/>
@@ -5642,56 +8051,56 @@
       <node ref="J24" pin="1" pinfunction="M1_VM_1" pintype="passive"/>
       <node ref="U5" pin="11" pinfunction="VM_11" pintype="passive"/>
     </net>
-    <net code="44" name="M2_A" class="Default">
+    <net code="59" name="M2_A" class="Default">
       <node ref="J4" pin="1" pinfunction="M2_A_1" pintype="passive"/>
       <node ref="U6" pin="8" pinfunction="OUT1_8" pintype="output"/>
     </net>
-    <net code="45" name="M2_B" class="Default">
+    <net code="60" name="M2_B" class="Default">
       <node ref="J4" pin="2" pinfunction="M2_B_2" pintype="passive"/>
       <node ref="U6" pin="10" pinfunction="OUT2_10" pintype="output"/>
     </net>
-    <net code="46" name="M2_CPH" class="Default">
+    <net code="61" name="M2_CPH" class="Default">
       <node ref="C14" pin="2" pintype="passive"/>
       <node ref="U6" pin="13" pinfunction="CPH_13" pintype="passive"/>
     </net>
-    <net code="47" name="M2_CPL" class="Default">
+    <net code="62" name="M2_CPL" class="Default">
       <node ref="C14" pin="1" pintype="passive"/>
       <node ref="U6" pin="14" pinfunction="CPL_14" pintype="passive"/>
     </net>
-    <net code="48" name="M2_CS" class="Default">
+    <net code="63" name="M2_CS" class="Default">
       <node ref="J2" pin="11" pinfunction="16_11" pintype="passive"/>
       <node ref="R15" pin="2" pintype="passive"/>
       <node ref="U6" pin="6" pinfunction="IPROPI_6" pintype="output"/>
     </net>
-    <net code="49" name="M2_DIR" class="Default">
+    <net code="64" name="M2_DIR" class="Default">
       <node ref="J1" pin="10" pinfunction="8_10" pintype="passive"/>
       <node ref="U6" pin="2" pinfunction="PH_2" pintype="input"/>
     </net>
-    <net code="50" name="M2_EA" class="Default">
+    <net code="65" name="M2_EA" class="Default">
       <node ref="J1" pin="16" pinfunction="24_16" pintype="passive"/>
       <node ref="U2" pin="16" pinfunction="B3_16" pintype="passive"/>
     </net>
-    <net code="51" name="M2_EA_RAW" class="Default">
+    <net code="66" name="M2_EA_RAW" class="Default">
       <node ref="J9" pin="3" pinfunction="M2_EA_RAW_3" pintype="passive"/>
       <node ref="U2" pin="4" pinfunction="A3_4" pintype="input"/>
     </net>
-    <net code="52" name="M2_EB" class="Default">
+    <net code="67" name="M2_EB" class="Default">
       <node ref="J1" pin="17" pinfunction="25_17" pintype="passive"/>
       <node ref="U2" pin="15" pinfunction="B4_15" pintype="passive"/>
     </net>
-    <net code="53" name="M2_EB_RAW" class="Default">
+    <net code="68" name="M2_EB_RAW" class="Default">
       <node ref="J9" pin="4" pinfunction="M2_EB_RAW_4" pintype="passive"/>
       <node ref="U2" pin="5" pinfunction="A4_5" pintype="input"/>
     </net>
-    <net code="54" name="M2_PWM" class="Default">
+    <net code="69" name="M2_PWM" class="Default">
       <node ref="J1" pin="5" pinfunction="3_5" pintype="passive"/>
       <node ref="U6" pin="1" pinfunction="EN_1" pintype="input"/>
     </net>
-    <net code="55" name="M2_VCP" class="Default">
+    <net code="70" name="M2_VCP" class="Default">
       <node ref="C15" pin="1" pintype="passive"/>
       <node ref="U6" pin="12" pinfunction="VCP_12" pintype="passive"/>
     </net>
-    <net code="56" name="M2_VM" class="Default">
+    <net code="71" name="M2_VM" class="Default">
       <node ref="C15" pin="2" pintype="passive"/>
       <node ref="C16" pin="2" pintype="passive"/>
       <node ref="C17" pin="1" pintype="passive"/>
@@ -5699,56 +8108,56 @@
       <node ref="J25" pin="1" pinfunction="M2_VM_1" pintype="passive"/>
       <node ref="U6" pin="11" pinfunction="VM_11" pintype="passive"/>
     </net>
-    <net code="57" name="M3_A" class="Default">
+    <net code="72" name="M3_A" class="Default">
       <node ref="J5" pin="1" pinfunction="M3_A_1" pintype="passive"/>
       <node ref="U7" pin="8" pinfunction="OUT1_8" pintype="output"/>
     </net>
-    <net code="58" name="M3_B" class="Default">
+    <net code="73" name="M3_B" class="Default">
       <node ref="J5" pin="2" pinfunction="M3_B_2" pintype="passive"/>
       <node ref="U7" pin="10" pinfunction="OUT2_10" pintype="output"/>
     </net>
-    <net code="59" name="M3_CPH" class="Default">
+    <net code="74" name="M3_CPH" class="Default">
       <node ref="C18" pin="2" pintype="passive"/>
       <node ref="U7" pin="13" pinfunction="CPH_13" pintype="passive"/>
     </net>
-    <net code="60" name="M3_CPL" class="Default">
+    <net code="75" name="M3_CPL" class="Default">
       <node ref="C18" pin="1" pintype="passive"/>
       <node ref="U7" pin="14" pinfunction="CPL_14" pintype="passive"/>
     </net>
-    <net code="61" name="M3_CS" class="Default">
+    <net code="76" name="M3_CS" class="Default">
       <node ref="J2" pin="10" pinfunction="17_10" pintype="passive"/>
       <node ref="R16" pin="2" pintype="passive"/>
       <node ref="U7" pin="6" pinfunction="IPROPI_6" pintype="output"/>
     </net>
-    <net code="62" name="M3_DIR" class="Default">
+    <net code="77" name="M3_DIR" class="Default">
       <node ref="J1" pin="11" pinfunction="9_11" pintype="passive"/>
       <node ref="U7" pin="2" pinfunction="PH_2" pintype="input"/>
     </net>
-    <net code="63" name="M3_EA" class="Default">
+    <net code="78" name="M3_EA" class="Default">
       <node ref="J1" pin="18" pinfunction="26_18" pintype="passive"/>
       <node ref="U2" pin="14" pinfunction="B5_14" pintype="passive"/>
     </net>
-    <net code="64" name="M3_EA_RAW" class="Default">
+    <net code="79" name="M3_EA_RAW" class="Default">
       <node ref="J10" pin="3" pinfunction="M3_EA_RAW_3" pintype="passive"/>
       <node ref="U2" pin="6" pinfunction="A5_6" pintype="input"/>
     </net>
-    <net code="65" name="M3_EB" class="Default">
+    <net code="80" name="M3_EB" class="Default">
       <node ref="J1" pin="19" pinfunction="27_19" pintype="passive"/>
       <node ref="U2" pin="13" pinfunction="B6_13" pintype="passive"/>
     </net>
-    <net code="66" name="M3_EB_RAW" class="Default">
+    <net code="81" name="M3_EB_RAW" class="Default">
       <node ref="J10" pin="4" pinfunction="M3_EB_RAW_4" pintype="passive"/>
       <node ref="U2" pin="7" pinfunction="A6_7" pintype="input"/>
     </net>
-    <net code="67" name="M3_PWM" class="Default">
+    <net code="82" name="M3_PWM" class="Default">
       <node ref="J1" pin="6" pinfunction="4_6" pintype="passive"/>
       <node ref="U7" pin="1" pinfunction="EN_1" pintype="input"/>
     </net>
-    <net code="68" name="M3_VCP" class="Default">
+    <net code="83" name="M3_VCP" class="Default">
       <node ref="C19" pin="1" pintype="passive"/>
       <node ref="U7" pin="12" pinfunction="VCP_12" pintype="passive"/>
     </net>
-    <net code="69" name="M3_VM" class="Default">
+    <net code="84" name="M3_VM" class="Default">
       <node ref="C19" pin="2" pintype="passive"/>
       <node ref="C20" pin="2" pintype="passive"/>
       <node ref="C21" pin="1" pintype="passive"/>
@@ -5756,56 +8165,56 @@
       <node ref="J26" pin="1" pinfunction="M3_VM_1" pintype="passive"/>
       <node ref="U7" pin="11" pinfunction="VM_11" pintype="passive"/>
     </net>
-    <net code="70" name="M4_A" class="Default">
+    <net code="85" name="M4_A" class="Default">
       <node ref="J6" pin="1" pinfunction="M4_A_1" pintype="passive"/>
       <node ref="U8" pin="8" pinfunction="OUT1_8" pintype="output"/>
     </net>
-    <net code="71" name="M4_B" class="Default">
+    <net code="86" name="M4_B" class="Default">
       <node ref="J6" pin="2" pinfunction="M4_B_2" pintype="passive"/>
       <node ref="U8" pin="10" pinfunction="OUT2_10" pintype="output"/>
     </net>
-    <net code="72" name="M4_CPH" class="Default">
+    <net code="87" name="M4_CPH" class="Default">
       <node ref="C22" pin="2" pintype="passive"/>
       <node ref="U8" pin="13" pinfunction="CPH_13" pintype="passive"/>
     </net>
-    <net code="73" name="M4_CPL" class="Default">
+    <net code="88" name="M4_CPL" class="Default">
       <node ref="C22" pin="1" pintype="passive"/>
       <node ref="U8" pin="14" pinfunction="CPL_14" pintype="passive"/>
     </net>
-    <net code="74" name="M4_CS" class="Default">
+    <net code="89" name="M4_CS" class="Default">
       <node ref="J2" pin="7" pinfunction="20_7" pintype="passive"/>
       <node ref="R17" pin="2" pintype="passive"/>
       <node ref="U8" pin="6" pinfunction="IPROPI_6" pintype="output"/>
     </net>
-    <net code="75" name="M4_DIR" class="Default">
+    <net code="90" name="M4_DIR" class="Default">
       <node ref="J1" pin="12" pinfunction="10_12" pintype="passive"/>
       <node ref="U8" pin="2" pinfunction="PH_2" pintype="input"/>
     </net>
-    <net code="76" name="M4_EA" class="Default">
+    <net code="91" name="M4_EA" class="Default">
       <node ref="J2" pin="13" pinfunction="14_13" pintype="passive"/>
       <node ref="U2" pin="12" pinfunction="B7_12" pintype="passive"/>
     </net>
-    <net code="77" name="M4_EA_RAW" class="Default">
+    <net code="92" name="M4_EA_RAW" class="Default">
       <node ref="J11" pin="3" pinfunction="M4_EA_RAW_3" pintype="passive"/>
       <node ref="U2" pin="8" pinfunction="A7_8" pintype="input"/>
     </net>
-    <net code="78" name="M4_EB" class="Default">
+    <net code="93" name="M4_EB" class="Default">
       <node ref="J2" pin="20" pinfunction="37_20" pintype="passive"/>
       <node ref="U2" pin="11" pinfunction="B8_11" pintype="passive"/>
     </net>
-    <net code="79" name="M4_EB_RAW" class="Default">
+    <net code="94" name="M4_EB_RAW" class="Default">
       <node ref="J11" pin="4" pinfunction="M4_EB_RAW_4" pintype="passive"/>
       <node ref="U2" pin="9" pinfunction="A8_9" pintype="input"/>
     </net>
-    <net code="80" name="M4_PWM" class="Default">
+    <net code="95" name="M4_PWM" class="Default">
       <node ref="J1" pin="7" pinfunction="5_7" pintype="passive"/>
       <node ref="U8" pin="1" pinfunction="EN_1" pintype="input"/>
     </net>
-    <net code="81" name="M4_VCP" class="Default">
+    <net code="96" name="M4_VCP" class="Default">
       <node ref="C23" pin="1" pintype="passive"/>
       <node ref="U8" pin="12" pinfunction="VCP_12" pintype="passive"/>
     </net>
-    <net code="82" name="M4_VM" class="Default">
+    <net code="97" name="M4_VM" class="Default">
       <node ref="C23" pin="2" pintype="passive"/>
       <node ref="C24" pin="2" pintype="passive"/>
       <node ref="C25" pin="1" pintype="passive"/>
@@ -5813,56 +8222,56 @@
       <node ref="J27" pin="1" pinfunction="M4_VM_1" pintype="passive"/>
       <node ref="U8" pin="11" pinfunction="VM_11" pintype="passive"/>
     </net>
-    <net code="83" name="M5_A" class="Default">
+    <net code="98" name="M5_A" class="Default">
       <node ref="J7" pin="1" pinfunction="M5_A_1" pintype="passive"/>
       <node ref="U9" pin="8" pinfunction="OUT1_8" pintype="output"/>
     </net>
-    <net code="84" name="M5_B" class="Default">
+    <net code="99" name="M5_B" class="Default">
       <node ref="J7" pin="2" pinfunction="M5_B_2" pintype="passive"/>
       <node ref="U9" pin="10" pinfunction="OUT2_10" pintype="output"/>
     </net>
-    <net code="85" name="M5_CPH" class="Default">
+    <net code="100" name="M5_CPH" class="Default">
       <node ref="C26" pin="2" pintype="passive"/>
       <node ref="U9" pin="13" pinfunction="CPH_13" pintype="passive"/>
     </net>
-    <net code="86" name="M5_CPL" class="Default">
+    <net code="101" name="M5_CPL" class="Default">
       <node ref="C26" pin="1" pintype="passive"/>
       <node ref="U9" pin="14" pinfunction="CPL_14" pintype="passive"/>
     </net>
-    <net code="87" name="M5_CS" class="Default">
+    <net code="102" name="M5_CS" class="Default">
       <node ref="J2" pin="6" pinfunction="21_6" pintype="passive"/>
       <node ref="R18" pin="2" pintype="passive"/>
       <node ref="U9" pin="6" pinfunction="IPROPI_6" pintype="output"/>
     </net>
-    <net code="88" name="M5_DIR" class="Default">
+    <net code="103" name="M5_DIR" class="Default">
       <node ref="J1" pin="13" pinfunction="11_13" pintype="passive"/>
       <node ref="U9" pin="2" pinfunction="PH_2" pintype="input"/>
     </net>
-    <net code="89" name="M5_EA" class="Default">
+    <net code="104" name="M5_EA" class="Default">
       <node ref="J1" pin="22" pinfunction="30_22" pintype="passive"/>
       <node ref="U3" pin="18" pinfunction="B1_18" pintype="passive"/>
     </net>
-    <net code="90" name="M5_EA_RAW" class="Default">
+    <net code="105" name="M5_EA_RAW" class="Default">
       <node ref="J12" pin="3" pinfunction="M5_EA_RAW_3" pintype="passive"/>
       <node ref="U3" pin="2" pinfunction="A1_2" pintype="input"/>
     </net>
-    <net code="91" name="M5_EB" class="Default">
+    <net code="106" name="M5_EB" class="Default">
       <node ref="J1" pin="23" pinfunction="31_23" pintype="passive"/>
       <node ref="U3" pin="17" pinfunction="B2_17" pintype="passive"/>
     </net>
-    <net code="92" name="M5_EB_RAW" class="Default">
+    <net code="107" name="M5_EB_RAW" class="Default">
       <node ref="J12" pin="4" pinfunction="M5_EB_RAW_4" pintype="passive"/>
       <node ref="U3" pin="3" pinfunction="A2_3" pintype="input"/>
     </net>
-    <net code="93" name="M5_PWM" class="Default">
+    <net code="108" name="M5_PWM" class="Default">
       <node ref="J1" pin="8" pinfunction="6_8" pintype="passive"/>
       <node ref="U9" pin="1" pinfunction="EN_1" pintype="input"/>
     </net>
-    <net code="94" name="M5_VCP" class="Default">
+    <net code="109" name="M5_VCP" class="Default">
       <node ref="C27" pin="1" pintype="passive"/>
       <node ref="U9" pin="12" pinfunction="VCP_12" pintype="passive"/>
     </net>
-    <net code="95" name="M5_VM" class="Default">
+    <net code="110" name="M5_VM" class="Default">
       <node ref="C27" pin="2" pintype="passive"/>
       <node ref="C28" pin="2" pintype="passive"/>
       <node ref="C29" pin="1" pintype="passive"/>
@@ -5870,40 +8279,89 @@
       <node ref="J28" pin="1" pinfunction="M5_VM_1" pintype="passive"/>
       <node ref="U9" pin="11" pinfunction="VM_11" pintype="passive"/>
     </net>
-    <net code="96" name="MCU_ENABLE" class="Default">
+    <net code="111" name="MCU_ENABLE" class="Default">
       <node ref="J2" pin="24" pinfunction="33_24" pintype="passive"/>
       <node ref="R2" pin="1" pintype="passive"/>
       <node ref="U1" pin="2" pinfunction="B_2" pintype="input"/>
     </net>
-    <net code="97" name="REF_PLAY" class="Default">
+    <net code="112" name="OTOS_3V0" class="Default">
+      <node ref="C45" pin="1" pinfunction="OTOS_3V0_1" pintype="passive"/>
+      <node ref="C46" pin="1" pinfunction="OTOS_3V0_1" pintype="passive"/>
+      <node ref="J44" pin="1" pinfunction="OTOS_3V0_1" pintype="passive"/>
+      <node ref="R41" pin="2" pinfunction="OTOS_3V0_2" pintype="passive"/>
+      <node ref="R42" pin="2" pinfunction="OTOS_3V0_2" pintype="passive"/>
+      <node ref="U23" pin="5" pinfunction="OUT_5" pintype="power_out"/>
+      <node ref="U24" pin="8" pinfunction="VCCB_8" pintype="power_in"/>
+    </net>
+    <net code="113" name="OTOS_SCL" class="Default">
+      <node ref="J44" pin="4" pinfunction="OTOS_SCL_4" pintype="passive"/>
+      <node ref="R42" pin="1" pinfunction="OTOS_SCL_1" pintype="passive"/>
+      <node ref="U24" pin="7" pinfunction="SCLB_7" pintype="bidirectional"/>
+    </net>
+    <net code="114" name="OTOS_SDA" class="Default">
+      <node ref="J44" pin="3" pinfunction="OTOS_SDA_3" pintype="passive"/>
+      <node ref="R41" pin="1" pinfunction="OTOS_SDA_1" pintype="passive"/>
+      <node ref="U24" pin="6" pinfunction="SDAB_6" pintype="bidirectional"/>
+    </net>
+    <net code="115" name="PACK_3S" class="Default">
+      <node ref="C38" pin="2" pinfunction="PACK_3S_2" pintype="passive"/>
+      <node ref="C39" pin="1" pinfunction="PACK_3S_1" pintype="passive"/>
+      <node ref="D6" pin="1" pinfunction="PACK_3S_1" pintype="passive"/>
+      <node ref="D7" pin="1" pinfunction="PACK_3S_1" pintype="passive"/>
+      <node ref="J39" pin="1" pinfunction="PACK_3S_1" pintype="power_out"/>
+      <node ref="Q2" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="R30" pin="2" pinfunction="PACK_3S_2" pintype="passive"/>
+    </net>
+    <net code="116" name="POWER_GATE" class="Default">
+      <node ref="C38" pin="1" pinfunction="POWER_GATE_1" pintype="passive"/>
+      <node ref="D6" pin="2" pinfunction="POWER_GATE_2" pintype="passive"/>
+      <node ref="Q2" pin="1" pinfunction="G_1" pintype="passive"/>
+      <node ref="R30" pin="1" pinfunction="POWER_GATE_1" pintype="passive"/>
+      <node ref="R31" pin="1" pinfunction="POWER_GATE_1" pintype="passive"/>
+    </net>
+    <net code="117" name="READY_RAW" class="Default">
+      <node ref="J47" pin="3" pinfunction="READY_RAW_3" pintype="passive"/>
+      <node ref="R39" pin="1" pinfunction="READY_RAW_1" pintype="passive"/>
+    </net>
+    <net code="118" name="REF_PLAY" class="Default">
       <node ref="J1" pin="24" pinfunction="32_24" pintype="passive"/>
       <node ref="J20" pin="2" pinfunction="REF_PLAY_2" pintype="passive"/>
       <node ref="R1" pin="1" pintype="passive"/>
       <node ref="U1" pin="1" pinfunction="A_1" pintype="input"/>
     </net>
-    <net code="98" name="REF_RAW" class="Default">
+    <net code="119" name="REF_RAW" class="Default">
       <node ref="J17" pin="2" pinfunction="REF_RAW_2" pintype="passive"/>
       <node ref="J20" pin="1" pinfunction="REF_RAW_1" pintype="passive"/>
     </net>
-    <net code="99" name="RING_RX" class="Default">
+    <net code="120" name="REG_5V" class="Default">
+      <node ref="C44" pin="1" pinfunction="REG_5V_1" pintype="passive"/>
+      <node ref="J41" pin="1" pinfunction="REG_5V_1" pintype="passive"/>
+      <node ref="J42" pin="1" pinfunction="REG_5V_1" pintype="passive"/>
+      <node ref="R37" pin="1" pinfunction="REG_5V_1" pintype="passive"/>
+      <node ref="R46" pin="1" pinfunction="REG_5V_1" pintype="passive"/>
+      <node ref="U17" pin="3" pinfunction="VOUT_3" pintype="power_out"/>
+      <node ref="U23" pin="1" pinfunction="IN_1" pintype="power_in"/>
+      <node ref="U23" pin="3" pinfunction="EN_3" pintype="input"/>
+    </net>
+    <net code="121" name="RING_RX" class="Default">
       <node ref="J16" pin="6" pinfunction="RING_RX_6" pintype="passive"/>
       <node ref="J2" pin="22" pinfunction="35_22" pintype="passive"/>
     </net>
-    <net code="100" name="RING_TX" class="Default">
+    <net code="122" name="RING_TX" class="Default">
       <node ref="J16" pin="5" pinfunction="RING_TX_5" pintype="passive"/>
       <node ref="J2" pin="23" pinfunction="34_23" pintype="passive"/>
     </net>
-    <net code="101" name="ROLE" class="Default">
+    <net code="123" name="ROLE" class="Default">
       <node ref="J2" pin="18" pinfunction="39_18" pintype="passive"/>
       <node ref="J21" pin="1" pinfunction="ROLE_1" pintype="passive"/>
       <node ref="R9" pin="1" pintype="passive"/>
     </net>
-    <net code="102" name="RUN_OK" class="Default">
+    <net code="124" name="RUN_OK" class="Default">
       <node ref="J19" pin="3" pinfunction="RUN_OK_3" pintype="passive"/>
       <node ref="U1" pin="4" pinfunction="Y_4" pintype="output"/>
       <node ref="U4" pin="3" pinfunction="CLR_N_3" pintype="input"/>
     </net>
-    <net code="103" name="SCL" class="Default">
+    <net code="125" name="SCL" class="Default">
       <node ref="J15" pin="4" pinfunction="SCL_4" pintype="passive"/>
       <node ref="J2" pin="8" pinfunction="19_8" pintype="passive"/>
       <node ref="J34" pin="4" pinfunction="SCL_4" pintype="passive"/>
@@ -5916,8 +8374,10 @@
       <node ref="U13" pin="2" pinfunction="SCL_2" pintype="input"/>
       <node ref="U14" pin="2" pinfunction="SCL_2" pintype="input"/>
       <node ref="U15" pin="1" pinfunction="SCL_1" pintype="input"/>
+      <node ref="U20" pin="2" pinfunction="SCLA_2" pintype="bidirectional"/>
+      <node ref="U24" pin="2" pinfunction="SCLA_2" pintype="bidirectional"/>
     </net>
-    <net code="104" name="SDA" class="Default">
+    <net code="126" name="SDA" class="Default">
       <node ref="J15" pin="3" pinfunction="SDA_3" pintype="passive"/>
       <node ref="J2" pin="9" pinfunction="18_9" pintype="passive"/>
       <node ref="J34" pin="3" pinfunction="SDA_3" pintype="passive"/>
@@ -5930,22 +8390,43 @@
       <node ref="U13" pin="1" pinfunction="SDA_1" pintype="bidirectional"/>
       <node ref="U14" pin="1" pinfunction="SDA_1" pintype="bidirectional"/>
       <node ref="U15" pin="2" pinfunction="SDA_2" pintype="bidirectional"/>
+      <node ref="U20" pin="3" pinfunction="SDAA_3" pintype="bidirectional"/>
+      <node ref="U24" pin="3" pinfunction="SDAA_3" pintype="bidirectional"/>
     </net>
-    <net code="105" name="TIME_C" class="Default">
+    <net code="127" name="SWITCHED_3S" class="Default">
+      <node ref="Q2" pin="2" pinfunction="D_2" pintype="power_out"/>
+      <node ref="U17" pin="1" pinfunction="VIN_1" pintype="power_in"/>
+      <node ref="U18" pin="1" pinfunction="VIN_1" pintype="power_in"/>
+    </net>
+    <net code="128" name="SWITCH_CONTACT" class="Default">
+      <node ref="J40" pin="1" pinfunction="SWITCH_CONTACT_1" pintype="passive"/>
+      <node ref="R31" pin="2" pinfunction="SWITCH_CONTACT_2" pintype="passive"/>
+    </net>
+    <net code="129" name="TIME_C" class="Default">
       <node ref="C8" pin="1" pintype="passive"/>
       <node ref="U4" pin="6" pinfunction="CEXT_6" pintype="passive"/>
     </net>
-    <net code="106" name="TIME_RC" class="Default">
+    <net code="130" name="TIME_RC" class="Default">
       <node ref="C8" pin="2" pintype="passive"/>
       <node ref="R7" pin="1" pintype="passive"/>
       <node ref="U4" pin="7" pinfunction="RC_7" pintype="passive"/>
     </net>
-    <net code="107" name="VBAT_SENSE_IN" class="Default">
+    <net code="131" name="UART_OE_BASE" class="Default">
+      <node ref="Q3" pin="1" pinfunction="B_1" pintype="input"/>
+      <node ref="R46" pin="2" pinfunction="BASE_2" pintype="passive"/>
+    </net>
+    <net code="132" name="UART_OE_N" class="Default">
+      <node ref="Q3" pin="3" pinfunction="C_3" pintype="open_collector"/>
+      <node ref="R47" pin="1" pinfunction="OE_N_1" pintype="passive"/>
+      <node ref="U21" pin="1" pinfunction="1OE_N_1" pintype="input"/>
+      <node ref="U21" pin="7" pinfunction="2OE_N_7" pintype="input"/>
+    </net>
+    <net code="133" name="VBAT_SENSE_IN" class="Default">
       <node ref="J18" pin="1" pinfunction="VBAT_SENSE_IN_1" pintype="passive"/>
       <node ref="J31" pin="1" pinfunction="VBAT_SENSE_IN_1" pintype="passive"/>
       <node ref="R5" pin="1" pintype="passive"/>
     </net>
-    <net code="108" name="VREF" class="Default">
+    <net code="134" name="VREF" class="Default">
       <node ref="C9" pin="1" pintype="passive"/>
       <node ref="J33" pin="2" pinfunction="VREF_2" pintype="passive"/>
       <node ref="R12" pin="2" pintype="passive"/>
@@ -5956,32 +8437,122 @@
       <node ref="U8" pin="5" pinfunction="VREF_5" pintype="input"/>
       <node ref="U9" pin="5" pinfunction="VREF_5" pintype="input"/>
     </net>
-    <net code="109" name="unconnected-(J16-NC-Pad3)" class="Default">
+    <net code="135" name="unconnected-(J16-NC-Pad3)" class="Default">
       <node ref="J16" pin="3" pinfunction="NC_3" pintype="passive+no_connect"/>
     </net>
-    <net code="110" name="unconnected-(J16-NC-Pad4)" class="Default">
+    <net code="136" name="unconnected-(J16-NC-Pad4)" class="Default">
       <node ref="J16" pin="4" pinfunction="NC_4" pintype="passive+no_connect"/>
     </net>
-    <net code="111" name="unconnected-(U3-B3-Pad16)" class="Default">
+    <net code="137" name="unconnected-(U3-B3-Pad16)" class="Default">
       <node ref="U3" pin="16" pinfunction="B3_16" pintype="passive+no_connect"/>
     </net>
-    <net code="112" name="unconnected-(U3-B4-Pad15)" class="Default">
+    <net code="138" name="unconnected-(U3-B4-Pad15)" class="Default">
       <node ref="U3" pin="15" pinfunction="B4_15" pintype="passive+no_connect"/>
     </net>
-    <net code="113" name="unconnected-(U3-B5-Pad14)" class="Default">
+    <net code="139" name="unconnected-(U3-B5-Pad14)" class="Default">
       <node ref="U3" pin="14" pinfunction="B5_14" pintype="passive+no_connect"/>
     </net>
-    <net code="114" name="unconnected-(U3-B6-Pad13)" class="Default">
+    <net code="140" name="unconnected-(U3-B6-Pad13)" class="Default">
       <node ref="U3" pin="13" pinfunction="B6_13" pintype="passive+no_connect"/>
     </net>
-    <net code="115" name="unconnected-(U3-B7-Pad12)" class="Default">
+    <net code="141" name="unconnected-(U3-B7-Pad12)" class="Default">
       <node ref="U3" pin="12" pinfunction="B7_12" pintype="passive+no_connect"/>
     </net>
-    <net code="116" name="unconnected-(U3-B8-Pad11)" class="Default">
+    <net code="142" name="unconnected-(U3-B8-Pad11)" class="Default">
       <node ref="U3" pin="11" pinfunction="B8_11" pintype="passive+no_connect"/>
     </net>
-    <net code="117" name="unconnected-(U15-NC-Pad7)" class="Default">
+    <net code="143" name="unconnected-(U15-NC-Pad7)" class="Default">
       <node ref="U15" pin="7" pinfunction="NC_7" pintype="passive+no_connect"/>
+    </net>
+    <net code="144" name="unconnected-(U18-SHDN_NC-Pad4)" class="Default">
+      <node ref="U18" pin="4" pinfunction="SHDN_NC_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="145" name="unconnected-(U19-GPIO40.1-Pad1)" class="Default">
+      <node ref="U19" pin="1" pinfunction="GPIO40.1_1" pintype="passive+no_connect"/>
+    </net>
+    <net code="146" name="unconnected-(U19-GPIO40.3-Pad3)" class="Default">
+      <node ref="U19" pin="3" pinfunction="GPIO40.3_3" pintype="passive+no_connect"/>
+    </net>
+    <net code="147" name="unconnected-(U19-GPIO40.5-Pad5)" class="Default">
+      <node ref="U19" pin="5" pinfunction="GPIO40.5_5" pintype="passive+no_connect"/>
+    </net>
+    <net code="148" name="unconnected-(U19-GPIO40.7-Pad7)" class="Default">
+      <node ref="U19" pin="7" pinfunction="GPIO40.7_7" pintype="passive+no_connect"/>
+    </net>
+    <net code="149" name="unconnected-(U19-GPIO40.11-Pad11)" class="Default">
+      <node ref="U19" pin="11" pinfunction="GPIO40.11_11" pintype="passive+no_connect"/>
+    </net>
+    <net code="150" name="unconnected-(U19-GPIO40.12-Pad12)" class="Default">
+      <node ref="U19" pin="12" pinfunction="GPIO40.12_12" pintype="passive+no_connect"/>
+    </net>
+    <net code="151" name="unconnected-(U19-GPIO40.13-Pad13)" class="Default">
+      <node ref="U19" pin="13" pinfunction="GPIO40.13_13" pintype="passive+no_connect"/>
+    </net>
+    <net code="152" name="unconnected-(U19-GPIO40.15-Pad15)" class="Default">
+      <node ref="U19" pin="15" pinfunction="GPIO40.15_15" pintype="passive+no_connect"/>
+    </net>
+    <net code="153" name="unconnected-(U19-GPIO40.16-Pad16)" class="Default">
+      <node ref="U19" pin="16" pinfunction="GPIO40.16_16" pintype="passive+no_connect"/>
+    </net>
+    <net code="154" name="unconnected-(U19-GPIO40.17-Pad17)" class="Default">
+      <node ref="U19" pin="17" pinfunction="GPIO40.17_17" pintype="passive+no_connect"/>
+    </net>
+    <net code="155" name="unconnected-(U19-GPIO40.18-Pad18)" class="Default">
+      <node ref="U19" pin="18" pinfunction="GPIO40.18_18" pintype="passive+no_connect"/>
+    </net>
+    <net code="156" name="unconnected-(U19-GPIO40.19-Pad19)" class="Default">
+      <node ref="U19" pin="19" pinfunction="GPIO40.19_19" pintype="passive+no_connect"/>
+    </net>
+    <net code="157" name="unconnected-(U19-GPIO40.21-Pad21)" class="Default">
+      <node ref="U19" pin="21" pinfunction="GPIO40.21_21" pintype="passive+no_connect"/>
+    </net>
+    <net code="158" name="unconnected-(U19-GPIO40.22-Pad22)" class="Default">
+      <node ref="U19" pin="22" pinfunction="GPIO40.22_22" pintype="passive+no_connect"/>
+    </net>
+    <net code="159" name="unconnected-(U19-GPIO40.23-Pad23)" class="Default">
+      <node ref="U19" pin="23" pinfunction="GPIO40.23_23" pintype="passive+no_connect"/>
+    </net>
+    <net code="160" name="unconnected-(U19-GPIO40.24-Pad24)" class="Default">
+      <node ref="U19" pin="24" pinfunction="GPIO40.24_24" pintype="passive+no_connect"/>
+    </net>
+    <net code="161" name="unconnected-(U19-GPIO40.26-Pad26)" class="Default">
+      <node ref="U19" pin="26" pinfunction="GPIO40.26_26" pintype="passive+no_connect"/>
+    </net>
+    <net code="162" name="unconnected-(U19-GPIO40.27-Pad27)" class="Default">
+      <node ref="U19" pin="27" pinfunction="GPIO40.27_27" pintype="passive+no_connect"/>
+    </net>
+    <net code="163" name="unconnected-(U19-GPIO40.28-Pad28)" class="Default">
+      <node ref="U19" pin="28" pinfunction="GPIO40.28_28" pintype="passive+no_connect"/>
+    </net>
+    <net code="164" name="unconnected-(U19-GPIO40.29-Pad29)" class="Default">
+      <node ref="U19" pin="29" pinfunction="GPIO40.29_29" pintype="passive+no_connect"/>
+    </net>
+    <net code="165" name="unconnected-(U19-GPIO40.31-Pad31)" class="Default">
+      <node ref="U19" pin="31" pinfunction="GPIO40.31_31" pintype="passive+no_connect"/>
+    </net>
+    <net code="166" name="unconnected-(U19-GPIO40.32-Pad32)" class="Default">
+      <node ref="U19" pin="32" pinfunction="GPIO40.32_32" pintype="passive+no_connect"/>
+    </net>
+    <net code="167" name="unconnected-(U19-GPIO40.33-Pad33)" class="Default">
+      <node ref="U19" pin="33" pinfunction="GPIO40.33_33" pintype="passive+no_connect"/>
+    </net>
+    <net code="168" name="unconnected-(U19-GPIO40.35-Pad35)" class="Default">
+      <node ref="U19" pin="35" pinfunction="GPIO40.35_35" pintype="passive+no_connect"/>
+    </net>
+    <net code="169" name="unconnected-(U19-GPIO40.36-Pad36)" class="Default">
+      <node ref="U19" pin="36" pinfunction="GPIO40.36_36" pintype="passive+no_connect"/>
+    </net>
+    <net code="170" name="unconnected-(U19-GPIO40.37-Pad37)" class="Default">
+      <node ref="U19" pin="37" pinfunction="GPIO40.37_37" pintype="passive+no_connect"/>
+    </net>
+    <net code="171" name="unconnected-(U19-GPIO40.38-Pad38)" class="Default">
+      <node ref="U19" pin="38" pinfunction="GPIO40.38_38" pintype="passive+no_connect"/>
+    </net>
+    <net code="172" name="unconnected-(U19-GPIO40.40-Pad40)" class="Default">
+      <node ref="U19" pin="40" pinfunction="GPIO40.40_40" pintype="passive+no_connect"/>
+    </net>
+    <net code="173" name="unconnected-(U23-NC-Pad4)" class="Default">
+      <node ref="U23" pin="4" pinfunction="NC_4" pintype="passive+no_connect"/>
     </net>
   </nets>
 </export>

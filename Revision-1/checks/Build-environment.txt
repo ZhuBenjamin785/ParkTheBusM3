@@ -9,6 +9,6 @@ Portable commands: python3 checks/run-simulation.py; python3 checks/run-extended
 KiCad checker is read-only and reports configured rules, including exclusions shown in the project. It does not regenerate CAD/fab files.
 Original layout generators were used only in isolated work trees; historical mutation scripts are not shipped as release commands. Edit delivered native KiCad sources normally and regenerate every derived file after a CAD change.
 AddressSanitizer's macOS initialization failed before any test. See AddressSanitizer.txt. UndefinedBehaviorSanitizer passed all four C++ variants.
-Main and line native PCB files remain byte-identical to the prior Revision 1. Companion manufacturing files are regenerated from its final native project.
+Firmware source/HEX and line PCB remain byte-identical to 30b5e76. Integrated main manufacturing files are regenerated from native CAD; original main pad assignments and all but two reset-tail tracks are retained.
 No fabricated board, flash, physical measurement or purchase occurred.
-Independent companion pin/power/assembly/fab contracts: python3 checks/run-companion.py. See Companion-checks.txt.
+Independent integrated-main pin/power/assembly/fab contracts: python3 checks/run-integration.py. See Integration-checks.txt.

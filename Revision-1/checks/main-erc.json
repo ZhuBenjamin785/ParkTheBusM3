@@ -1,7 +1,7 @@
 {
     "$schema": "https://schemas.kicad.org/erc.v1.json",
     "coordinate_units": "mm",
-    "date": "2026-12-08T22:40:45",
+    "date": "2026-12-09T08:48:27",
     "ignored_checks": [
         {
             "description": "Global label only appears once in the schematic",
@@ -104,6 +104,76 @@
         {
             "path": "/Expansion/",
             "uuid_path": "/4108a558-0bbe-5bf5-89e3-2870558a5e70/00644c63-7f52-4d7a-b545-76ca3e582cc1",
+            "violations": []
+        },
+        {
+            "path": "/Compute-01/",
+            "uuid_path": "/4108a558-0bbe-5bf5-89e3-2870558a5e70/e0ae0241-f623-4b67-8601-a9a7d9a15ab1",
+            "violations": []
+        },
+        {
+            "path": "/Compute-02/",
+            "uuid_path": "/4108a558-0bbe-5bf5-89e3-2870558a5e70/6edd8fc8-b912-45d0-94f3-d2b6f02a238c",
+            "violations": []
+        },
+        {
+            "path": "/Compute-03/",
+            "uuid_path": "/4108a558-0bbe-5bf5-89e3-2870558a5e70/2a3d69b7-6791-4f8c-bffd-937088ada29f",
+            "violations": []
+        },
+        {
+            "path": "/Compute-04/",
+            "uuid_path": "/4108a558-0bbe-5bf5-89e3-2870558a5e70/8d2c3519-c497-4036-bcc4-0e97af795e72",
+            "violations": []
+        },
+        {
+            "path": "/Compute-05/",
+            "uuid_path": "/4108a558-0bbe-5bf5-89e3-2870558a5e70/63eca65f-1468-46ca-8c50-b8438607bf17",
+            "violations": []
+        },
+        {
+            "path": "/Compute-06/",
+            "uuid_path": "/4108a558-0bbe-5bf5-89e3-2870558a5e70/50b04cb9-c85f-415b-b0cd-523d3e4e13c8",
+            "violations": []
+        },
+        {
+            "path": "/Compute-07/",
+            "uuid_path": "/4108a558-0bbe-5bf5-89e3-2870558a5e70/c5127e86-f777-4931-b4a6-4b48c8c24cab",
+            "violations": []
+        },
+        {
+            "path": "/Compute-08/",
+            "uuid_path": "/4108a558-0bbe-5bf5-89e3-2870558a5e70/77a75f1b-cee3-4954-b08a-d41f8064ec4a",
+            "violations": []
+        },
+        {
+            "path": "/Compute-09/",
+            "uuid_path": "/4108a558-0bbe-5bf5-89e3-2870558a5e70/c9164e30-5698-421e-aa2c-25ca9fab8c07",
+            "violations": []
+        },
+        {
+            "path": "/Compute-10/",
+            "uuid_path": "/4108a558-0bbe-5bf5-89e3-2870558a5e70/0c860c76-ce7b-45a8-9e17-c2d9204ab7cc",
+            "violations": []
+        },
+        {
+            "path": "/Compute-11/",
+            "uuid_path": "/4108a558-0bbe-5bf5-89e3-2870558a5e70/c511c65f-c0af-4e13-bd86-92e57f338435",
+            "violations": []
+        },
+        {
+            "path": "/Compute-12/",
+            "uuid_path": "/4108a558-0bbe-5bf5-89e3-2870558a5e70/8c207835-4221-4d6d-9d9f-db1c5af00aeb",
+            "violations": []
+        },
+        {
+            "path": "/Compute-13/",
+            "uuid_path": "/4108a558-0bbe-5bf5-89e3-2870558a5e70/5b03acfb-8bc9-4d91-a507-1fac28af8791",
+            "violations": []
+        },
+        {
+            "path": "/Compute-14/",
+            "uuid_path": "/4108a558-0bbe-5bf5-89e3-2870558a5e70/1b3288cf-e227-454c-b67d-3f16c0f67456",
             "violations": []
         }
     ],
