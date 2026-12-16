@@ -49,3 +49,27 @@ INTEGRATED COMPUTE — NOT PERFORMED
 [ ] Daughterboard dummy-load FIRE/PERMIT/CHARGE/READY truth table; startup/reset/disconnection defaults LOW. No energized kicker.
 [ ] Complete size/capture/handle/marker/referee inspection and field stop/endurance record.
 Operator / robot / date / measurements / remaining issues: ________________________
+
+ACTUATION UPDATE — December 16, repeat separately for BOTH robots
+All fields blank / NOT TESTED until actual measured evidence is attached.
+PCB/firmware matching version and hashes: ______
+U9 PMODE 3.3 V; both IN pins LOW at startup/STOP/wake: ______
+J7 motor sign / J12 encoder sign, 211.2 count/output turn: ______
+roller sign D E each boot, target/ramp/loaded RPM/current: ______
+Roller coast while wheels enabled, reverse, jam/partial jam/disconnect/stale-loop: ______
+Compliant roller fit, shaft/bearing retention, belt guard/tension/hub dimensions: ______
+48 mm supports, new carrier and actual bracket/coil/electronics clearances: ______
+Ball catch/turn/reverse/release, beam/optics occlusion, roller wear: ______
+J48 2 A fused protected master-switched feed; ARM initially open: ______
+J45/J46/J47 external hardware disconnected; all five motor A/B disconnected: ______
+KickerBench image loaded; all five VM inputs powered, dummy load first: ______
+Kicker output min/max/ripple, READY threshold/delay, power-up/down order: ______
+Kicker current waveform/chop, coil/driver/buck temperature, lead overshoot: ______
+49.5 ms pulse / >=~0.97 s BUSY / software 10 s start interval: ______
+Held-high/rapid FIRE, ARM-off, referee/local/master STOP, heartbeat/I2C loss: ______
+No startup/permit-transition surprise pulse; discharge <1 V after ARM/pack off: ______
+Solenoid stroke/return, restrained plate, impact force/range and temperature: ______
+Actual whole-robot cylinder/height, straightedge <=15 mm capture, accessibility: ______
+Official draft vertical-kick test <=100 cm, repeat at max allowed configuration: ______
+Automatic firing not implemented; approved future sequence coasts roller first: ______
+Evidence file / instrument / operator / date / next action: ______

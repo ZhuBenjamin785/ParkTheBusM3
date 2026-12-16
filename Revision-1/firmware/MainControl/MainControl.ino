@@ -5,6 +5,8 @@
 #include "DriveSupervisor.h"
 #include "LineProtocol.h"
 #include "Motion.h"
+#include "Dribbler.h"
+Dribbler dribbler;
 #include "TeamLink.h"
 TeamLink team;
 #include "Heading.h"
@@ -94,7 +96,7 @@ float batteryV=0; bool batteryOK=false;
 uint32_t lastPower=0; uint16_t excess[5]={}; bool rollerOn=false;
 // Nominal DRV8874 IPROPI gain. Verify on a current-limited bench supply.
 float motorAmps(int i,int sample) {
-  return (sample*(3.3f/4095.f))/(0.000455f*(i==4?1210.f:2490.f));
+  return (sample*(3.3f/4095.f))/(0.000450f*(i==4?1210.f:2490.f));
 }
 void powerCheck(uint32_t now){
   uint32_t elapsed=now-lastPower;
@@ -122,13 +124,23 @@ const float tangentY[]={-.7071068f,.7071068f,.7071068f,-.7071068f};
 bool cameraLive(uint32_t now){return haveFrame && now-lastFrame<200;}
 void zeroWheels(){
   for(int i=0;i<4;++i){analogWrite(2+i,0);countOld[i]=encoders[i]->read();duty[i]=0;integral[i]=filtered[i]=0;stallSince[i]=0;}
-  analogWrite(6,0);rollerOn=false;lastWheel=micros();
+  DriveSupervisor::coastRoller();rollerOn=false;dribbler.stop(int32_t(roller.read()),millis());lastWheel=micros();
 }
 void handleCommand(char *cmd){
   if(!strcmp(cmd,"bench")){
     matchArmed=false;jogMotor=-1;jogRunning=jogFinished=false;
     gate.service(millis(),false);enabled=false;zeroWheels();boundary.reset();
     Serial.println("BENCH - autonomous motion inhibited");return;
+  }
+  if(!strcmp(cmd,"roller")){
+    Serial.printf("roller_configured=%d rpm=%.1f target=%.0f duty=%d fault=%d\n",dribbler.configured,dribbler.rpm,dribbler.targetRPM,dribbler.duty,dribbler.fault);return;
+  }
+  if(!strncmp(cmd,"roller ",7)){
+    if(digitalRead(32)){Serial.println("STOP required");return;}
+    int d,e;float rpm;char extra;bool ok=false;
+    if(sscanf(cmd,"roller sign %d %d %c",&d,&e,&extra)==2)ok=dribbler.signs(d,e);
+    else if(sscanf(cmd,"roller rpm %f %c",&rpm,&extra)==1)ok=dribbler.target(rpm);
+    Serial.println(ok?"ok":"Invalid roller setting");return;
   }
   if(!strcmp(cmd,"compass")){
     Serial.printf("compass=%d heading=%.2f field_uT=%.2f cal=%02x sign=%d fuse=%d\n",navigation.compassHealthy(millis()),navigation.headingDegrees,navigation.fieldMicrotesla,navigation.calibration,navigation.compassSign,navigation.fuse);return;
@@ -150,7 +162,7 @@ void handleCommand(char *cmd){
     else if(!strcmp(cmd,"flow calibrate"))ok=navigation.calibrateFlow();
     else if(!strcmp(cmd,"flow zero"))ok=navigation.zeroFlow();
     else if(!strncmp(cmd,"flow scale ",11)){float a,b;char extra;ok=sscanf(cmd+11,"%f %f %c",&a,&b,&extra)==2&&navigation.scaleFlow(a,b);}
-    else if(!strcmp(cmd,"kicker ready")){bool state=false;ok=boardHealth.inputPin(2,state);if(ok)Serial.printf("kicker_ready=%d\n",state);}
+    else if(!strcmp(cmd,"kicker ready")){bool state=false;ok=boardHealth.inputPin(2,state);if(ok)Serial.printf("external_kicker_ready=%d\n",state);bool ready=false,fault=false;if(boardHealth.inputPin(3,ready)&&boardHealth.inputPin(4,fault))Serial.printf("onboard_kicker_ready=%d fault_n=%d\n",ready,fault);}
     else if(!strcmp(cmd,"radio state")){bool state=false;ok=boardHealth.radioState(state);if(ok)Serial.printf("radio_state=%d\n",state);}
     else ok=false;
     Serial.println(ok?"Navigation command accepted":"Navigation command rejected");return;
@@ -211,7 +223,7 @@ void handleCommand(char *cmd){
     if(jogMotor>=0){jogMotor=-1;jogRunning=jogFinished=matchArmed=false;Serial.println("Pending jog cancelled. Repeat match.");return;}
     uint32_t now=millis();
     if(!motionReleased){matchArmed=false;Serial.println("R1 commissioning build - MATCH locked");return;}
-    matchArmed=commissioned && batteryOK && !trip && digitalRead(41) && heading.healthy(now) && boardHealth.healthy(now) && cameraLive(now) && ring.healthy(now) && jogMotor<0;
+    matchArmed=commissioned && dribbler.configured && batteryOK && !trip && digitalRead(41) && heading.healthy(now) && boardHealth.healthy(now) && cameraLive(now) && ring.healthy(now) && jogMotor<0;
     Serial.println(matchArmed?"MATCH ready - requires PLAY":"BENCH - run check");return;
   }
   // Any setup command cancels a pending pulse. Read-only queries above are safe.
@@ -304,7 +316,7 @@ void setup(){
   gate.begin();pinMode(13,OUTPUT);digitalWrite(13,LOW);analogWriteFrequency(13,25000);Serial.begin(115200);Serial1.begin(115200);Serial8.addMemoryForRead(ringBuffer,sizeof ringBuffer);Serial8.begin(500000);Serial7.begin(115200);Wire.begin();Wire.setClock(100000);boardHealth.begin();
   for(int p:{39,40,36})pinMode(p,INPUT);
   for(int i=0;i<5;++i){digitalWrite(7+i,LOW);pinMode(7+i,OUTPUT);}
-  analogWriteResolution(8);analogReadResolution(12);EEPROM.get(0,cfg);
+  analogWriteResolution(8);analogWriteFrequency(6,20000);analogWriteFrequency(11,20000);analogReadResolution(12);EEPROM.get(0,cfg);
   commissioned=cfg.id==0x52434a49 && cfg.optics==3 && cfg.checksum==linebus::crc((uint8_t*)&cfg,offsetof(Settings,checksum));
   if(!commissioned){cfg={};cfg.centerX=160;cfg.centerY=120;}
   zeroWheels();
@@ -333,15 +345,13 @@ void wheels(Motion target){
     int signedDuty=duty[i]*cfg.driveSign[i];
     digitalWrite(7+i,signedDuty<0);analogWrite(2+i,abs(signedDuty));
   }
-  // Positive dribbler polarity must draw the ball in. Test wiring with the roller lifted.
-  static long lastRoller=0;
-  static uint32_t lastRollerMotion=0;
-  long rc=roller.read();uint32_t now=millis();
-  if(!rollerOn || rc!=lastRoller)lastRollerMotion=now;
-  lastRoller=rc;
+  // Encoder feedback is used only after explicit roller sign commissioning.
   rollerOn=target.capture;
-  if(rollerOn && now-lastRollerMotion>300){trip=true;zeroWheels();return;}
-  analogWrite(6,rollerOn?28:0);
+  int rollerDuty=dribbler.update(rollerOn,int32_t(roller.read()),millis(),batteryV);
+  if(dribbler.fault){trip=true;zeroWheels();return;}
+  if(rollerDuty>0){DriveSupervisor::lowRollerPin(11);analogWrite(6,rollerDuty);}
+  else if(rollerDuty<0){DriveSupervisor::lowRollerPin(6);analogWrite(11,-rollerDuty);}
+  else DriveSupervisor::coastRoller();
 }
 // Pin 13 now drives the fan open-collector transistor.
 // LOW leaves the fan's PWM input open, its fail-safe full-speed state.

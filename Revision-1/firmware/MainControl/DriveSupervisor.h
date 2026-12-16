@@ -6,6 +6,8 @@
 #include <initializer_list>
 class DriveSupervisor {
  public:
+  static void lowRollerPin(int pin){analogWrite(pin,0);pinMode(pin,OUTPUT);digitalWrite(pin,LOW);}
+  static void coastRoller(){lowRollerPin(6);lowRollerPin(11);}
   void begin() {
     sawStop = false;
     running = false;
@@ -15,6 +17,7 @@ class DriveSupervisor {
     }
     pinMode(play, INPUT);
     pinMode(fault, INPUT);
+    coastRoller();
     for (int pin = 2; pin <= 6; ++pin) {
       analogWrite(pin, 0);
       pinMode(pin, OUTPUT);
@@ -41,7 +44,7 @@ class DriveSupervisor {
     if(!waking && !digitalRead(fault)){
       sawStop=false;stop();return false;
     }
-    if(waking)for(int pin=2;pin<=6;++pin)analogWrite(pin,0);
+    if(waking){for(int pin=2;pin<=6;++pin)analogWrite(pin,0);coastRoller();}
     digitalWrite(arm, HIGH);
     if (!running || now-lastBeat >= 2) {
       digitalWrite(heartbeat, HIGH);
@@ -61,6 +64,6 @@ class DriveSupervisor {
     digitalWrite(arm, LOW);
     digitalWrite(heartbeat, LOW);
     for (int pin = 2; pin <= 6; ++pin) analogWrite(pin, 0);
-    running=false;
+    coastRoller();running=false;
   }
 };

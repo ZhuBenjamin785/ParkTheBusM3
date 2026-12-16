@@ -7,7 +7,7 @@ r=Path(__file__).resolve().parents[1];t=ET.parse(r/'checks/main-control-netlist.
 clean=lambda n:'' if n.startswith('unconnected-') else n
 nets={(p.get('ref'),p.get('pin')):clean(n.get('name')) for n in t.findall('.//nets/net') for p in n.findall('node')}
 rows={(p['Reference'],p['Pad']):p['Net'] for p in csv.DictReader((r/'pcbs/main-control/connections.csv').open())}
-assert len(rows)==695
+assert len(rows)==860
 assert all(rows.get(k,'')==nets.get(k,'') for k in rows.keys()|nets.keys())
 def pins(ref,expected):assert [nets.get((ref,str(i)),'') for i in range(1,len(expected)+1)]==expected,ref
 pins('Q2',['POWER_GATE','SWITCHED_3S','PACK_3S']);pins('D6',['PACK_3S','POWER_GATE']);pins('D7',['PACK_3S','GND']);pins('D8',['KICK_3S','GND'])
@@ -27,8 +27,8 @@ pins('R43',['KICK_FIRE','GND']);pins('R44',['DRIVE_ENABLE','GND']);pins('R45',['
 assert nets['U19','41']=='CM5_IO_3V3' and nets.get(('U19','1'),'')==nets.get(('U19','17'),'')==''
 assert nets['U19','2']==nets['U19','4']=='CM5_5V' and nets['J23','5']=='GPIO7'
 assert nets['R39','2']==nets['R40','1']=='GPIO2'
-print('695 integrated-main pin contracts, corrected UART direction/supply-off bias, independent rails, I2C/LDO domains and daughterboard orders passed')
-for name,count,layers in [('main-control',128,6),('line-ring',193,4)]:
+print('860 integrated-main pin contracts, corrected UART direction/supply-off bias, independent rails, I2C/LDO domains and daughterboard orders passed')
+for name,count,layers in [('main-control',180,6),('line-ring',193,4)]:
  bom=list(csv.DictReader((r/'fabrication'/(name+'-BOM.csv')).open()));refs=[q.strip() for a in bom for q in a['References'].split(',')];pos=list(csv.DictReader((r/'fabrication'/(name+'-placement.csv')).open()));assert len(refs)==len(pos)==count and set(refs)=={a['Ref'] for a in pos}
  with zipfile.ZipFile(r/'fabrication'/(name+'-Gerbers.zip')) as z:
   assert z.testzip() is None and all((name+'-'+suffix) in z.namelist() for suffix in ['PTH.drl','NPTH.drl'])
@@ -36,4 +36,4 @@ for name,count,layers in [('main-control',128,6),('line-ring',193,4)]:
  print(name+': fitted references, positions, separate drills and copper layers passed')
 low,high=3*.985,3*1.015;assert 2.8<low<high<3.3
 print('OTOS supply corners %.3f..%.3f V; auxiliary 3.3 V +4%% is unsuitable for direct OTOS power'%(low,high))
-print('Two custom PCBs; 642 fitted placements for two robots. Factory carrier/regulators are separate wired modules. Digital evidence only; no physical test claimed.')
+print('Two custom PCBs; 746 fitted placements for two robots. Factory carrier/regulators are separate wired modules. Digital evidence only; no physical test claimed.')

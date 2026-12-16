@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-16",
+  "toolchain": "PlatformIO teensy5.0.0, framework1.59",
+  "hardware_flashing": false,
+  "built_hex": {
+    "firmware/MainControl/MainControl.hex": "a4576242f17591791a14da0dca9b691111fdea5b1c9257c300ade00fe636768f",
+    "firmware/KickerBench/KickerBench.hex": "ae12cc3f8ce11f3dea0e2c6386752bb0f3a48db2ee3662068ab7e4568ad714c6"
+  },
+  "files": {
+    "firmware/LineNode/LineProtocol.h": "915e35a4a54816b643838d30d09fec92ec340adb308a43bdf15f7bd307290be0",
+    "firmware/LineNode/Lidar.h": "72e594b4058eaf832ce3f334ce9642ef5f05798298eb0ca52b9e4f2e898227dd",
+    "firmware/LineNode/LineNode.ino": "4d06565f4b5ed2ab4b4b618c08fb1180e811fdd4aab83a4834a1702475b67d05",
+    "firmware/LineNode/LineNode.hex": "14dbc9e6308a755f39d7220603a5594f1dffe156462408b5aba99051a3e3baa0",
+    "firmware/MainControl/LineProtocol.h": "915e35a4a54816b643838d30d09fec92ec340adb308a43bdf15f7bd307290be0",
+    "firmware/MainControl/DriveSupervisor.h": "c53e274d08e04fd8871aae0022c5ed955f7582942cb894ea9efe85b634893152",
+    "firmware/MainControl/Heading.h": "6c0c5e5176e91113097c63daeb50c3c470aaa526dac5d63c5d933caabcacb3cd",
+    "firmware/MainControl/MainControl.ino": "4f282771d890fbfb31583acfae38de71f441d3aa3f1ea023f7aac696cbf7ee4e",
+    "firmware/MainControl/BoardHealth.h": "34ee3b3afb5fcaeb68fd134b99e96ebaf268412ed0a64b4d14d0a108ed47d1ae",
+    "firmware/MainControl/NavigationSensors.h": "074eb7cca9c5370895bc76bda878017f7cb536fc21eb5f4385b3c3d4a891097a",
+    "firmware/MainControl/Motion.h": "b53556f3547b184c35a7fd0e6e0da4fcd467e08c7e70b2689fad439d40cb4e19",
+    "firmware/MainControl/TeamLink.h": "4da500af68131c016c726efff9a79dbc6df723a406b979cc23ef68fc2e67c3c2",
+    "firmware/MainControl/Dribbler.h": "3ee6cba6b9297ffad29beeaa5b5c1ba4c40047a4a49628944053618ddd6030e9",
+    "firmware/MainControl/MainControl.hex": "a4576242f17591791a14da0dca9b691111fdea5b1c9257c300ade00fe636768f",
+    "firmware/KickerBench/KickerBench.hex": "ae12cc3f8ce11f3dea0e2c6386752bb0f3a48db2ee3662068ab7e4568ad714c6",
+    "firmware/KickerBench/KickerBench.ino": "32a970eb1161c62d7be1011e534eaf634e5f493590d8f35de21ae0e43f6562e8"
+  }
+}

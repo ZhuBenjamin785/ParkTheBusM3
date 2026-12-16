@@ -13,9 +13,9 @@ void ticks(int ms,bool link=true,bool cam=true,uint64_t hits=0){
 }
 int main(){
  pins[39]=pins[40]=pins[41]=1; adc[38]=1942;
- for(int i=0;i<4;i++){ assert(motorAmps(i,0)==0); assert(fabs(motorAmps(i,1406)-1.f)<0.002f); }
- assert(fabs(motorAmps(4,1366)-2.f)<0.003f);
- setup();ticks(1800);
+ for(int i=0;i<4;i++){ assert(motorAmps(i,0)==0); assert(fabs(motorAmps(i,1390)-1.f)<0.002f); }
+ assert(fabs(motorAmps(4,1351)-2.f)<0.003f);
+ setup();handleCommand((char*)"roller sign 1 1");ticks(1800);
  assert(boardHealth.healthy(millis()));
  handleCommand((char*)"fan 40");indicate(millis());assert(pwms[13]==153);
  Wire.temps[0]=56*256;ticks(120);indicate(millis());assert(pwms[13]==0);

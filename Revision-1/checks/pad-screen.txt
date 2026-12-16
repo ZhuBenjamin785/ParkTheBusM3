@@ -1,4 +1,1 @@
-Native KiCad pad geometry, both outer sides; conservative rectangular bounds include rounded corners.
-Main: 695 numbered pads. Minimum wire-land/component-pad copper gap 0.850 mm, J39.2 to D7.1. R19 relocated from the roller-encoder solder row. Exactly 30 original bridge thermal vias intersect SMT lands; no new holes in SMT lands. Filled/capped process required.
-Line: 678 numbered pads; unchanged native board. Previous native screen minimum 1.925 mm, J2.3 to C9.1; no SMT-land drill intersections.
-Independent net/assembly parity and main native drill/clearance screen: Verification.txt. This geometrical screen does not qualify solder fillets, insulation, tool access or strain relief; test actual assembly.
+Native exact-pad screen: main860 numbered pads, min conservative wire/component pad gap0.850mm; ring678 pads unchanged. Exactly30 original thermal drill locations intersect SMT lands; no added SMT-land holes. U5–U9 vias require filled/capped processing. New U26 has a solid bottom ground return and outside-pad vias. No physical solder/thermal result claimed.

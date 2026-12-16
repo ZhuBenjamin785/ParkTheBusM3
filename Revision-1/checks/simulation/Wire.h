@@ -6,7 +6,7 @@ struct I2C{
  bool bnoPresent=false,otosPresent=false;int bnoHeading=90*16,bnoField=40*16,bnoCal=255;uint8_t bnoMode=0,bnoUnits=0;
  uint8_t otosStatus=0,otosCalibration=0,otosLinear=0,otosAngular=0,otosReset=0;
  bool specialAbsent(int a){return a==0x28&&!bnoPresent||a==0x17&&!otosPresent;}
- int absent=-1;uint8_t direction=255,latch=0;
+ int absent=-1;uint8_t direction=255,latch=0,gpio=0;
  void begin(){}void setClock(int){}
  void beginTransmission(int a){address=a;count=0;}
  void write(int v){
@@ -37,7 +37,7 @@ struct I2C{
    uint16_t v=reg==0xf?0x7500:reg==0?temps[address-0x48]:reg>=2&&reg<=3?limits[address-0x48][reg-2]:0;
    return i==0?v>>8:v&255;
   }
-  if(address==0x20)return reg==0?direction:reg==0xa?latch:0;
+  if(address==0x20)return reg==0?direction:reg==0xa?latch:reg==9?gpio:0;
   return reg==0xf?0x6c:(reg==0x1e&&ready?2:0);
  }
 };

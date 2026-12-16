@@ -1,0 +1,38 @@
+Processing teensy41 (platform: teensy@5.0.0; board: teensy41; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/teensy/teensy41.html
+PLATFORM: Teensy (5.0.0) > Teensy 4.1
+HARDWARE: IMXRT1062 600MHz, 512KB RAM, 7.75MB Flash
+DEBUG: Current (jlink) External (jlink)
+PACKAGES:
+ - framework-arduinoteensy @ 1.159.0 (1.59)
+ - tool-teensy @ 1.159.0 (1.59)
+ - toolchain-gccarmnoneeabi-teensy @ 1.110301.0 (11.3.1)
+Converting KickerBench.ino
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 92 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- Wire @ 1.0
+Building in release mode
+Compiling .pio/build/teensy41/src/KickerBench.ino.cpp.o
+In file included from /Users/benzhu/Documents/Codex/2026-12-07/thebus-final-review/work/actuation/Revision-1/firmware/KickerBench/KickerBench.ino:4:
+/Users/benzhu/Documents/Codex/2026-12-07/thebus-final-review/work/actuation/Revision-1/firmware/KickerBench/../MainControl/BoardHealth.h: In member function 'void BoardHealth::update(uint32_t)':
+/Users/benzhu/Documents/Codex/2026-12-07/thebus-final-review/work/actuation/Revision-1/firmware/KickerBench/../MainControl/BoardHealth.h:54:49: warning: 'p[1]' may be used uninitialized in this function [-Wmaybe-uninitialized]
+   54 |       celsius[i]=int16_t((uint16_t(p[0])<<8)|p[1])/256.f;
+      |                                              ~~~^
+/Users/benzhu/Documents/Codex/2026-12-07/thebus-final-review/work/actuation/Revision-1/firmware/KickerBench/../MainControl/BoardHealth.h:54:27: warning: 'p[0]' may be used uninitialized in this function [-Wmaybe-uninitialized]
+   54 |       celsius[i]=int16_t((uint16_t(p[0])<<8)|p[1])/256.f;
+      |                           ^~~~~~~~~~~~~~
+Linking .pio/build/teensy41/firmware.elf
+Calculating size .pio/build/teensy41/firmware.elf
+Checking size .pio/build/teensy41/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+teensy_size: Memory Usage on Teensy 4.1:
+teensy_size:   FLASH: code:42084, data:8376, headers:8928   free for files:8067076
+teensy_size:    RAM1: variables:9120, code:39008, padding:26528   free for local variables:449632
+teensy_size:    RAM2: variables:12416  free for malloc/new:511872
+Building .pio/build/teensy41/firmware.hex
+========================= [SUCCESS] Took 0.71 seconds =========================

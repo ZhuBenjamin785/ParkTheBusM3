@@ -1,9 +1,7 @@
-# Revision 1 — integrated compute update, December 9, 2026
+# Revision 1 — ball actuation update, December 16, 2026
 
-The compute support circuitry is merged into a 156 mm main-control PCB; the standalone companion PCB is removed. The factory CM5-NANO-B, CM5 and regulators mount on independent insulating supports above main. The ring remains unchanged. The package has two custom PCBs, with 128/193 fitted parts per robot.
+Adds a protected 9.52 V low-voltage solenoid kicker power stage, non-retriggerable pulse/BUSY logic, manual ARM and diagnostic ports J48–J51. Adafruit #413 is provisional; force, stroke and kick performance require real tests. Adds independent coasting and encoder-regulated dribbler control using the existing #4841. The U9 mode connection changes; matching rebuilt firmware is mandatory. Separate KickerBench firmware never drives motors and permits one physically armed test. MainControl still locks MATCH and never fires.
 
-Original main motor/encoder/control assignments and routes remain except the local reset pull-up repair: R19 moves away from the roller encoder solder row and two obsolete IO_RESET tail segments are replaced. Ground planes extend to the enlarged outline. J23 adds pin 5 STATE. Main-to-companion jumpers become copper.
+Main 180 fitted parts, line 193; 746 placements for two robots. New manufacturing files, workbook, 44-page main schematic and mechanical studies are generated together. Line PCB/HEX remain unchanged. Two custom PCBs per robot, integrated CM5 factory carrier/module supports retained. Prior installed files are archived outside the sole release directory.
 
-The corrected TI UART pinout is retained. Q3/R46/R47 additionally disable UART outputs with REG_5V off during USB service, and R48 limits output current. Local inactive control bias and 3.0 V OTOS supply remain. Firmware/HEX, protocol and calibration formats are unchanged from 30b5e76.
-
-Use this complete integrated package and its SHA256SUMS; do not mix earlier main fabrication files or companion guides. Earlier versions and original references are preserved in history/archive. Digital checks do not establish physical operation or full legacy equivalence. Supplied MATCH and kicker firing remain locked.
+Use Actuation-guide.md, Order-guide.md and Review.md. Digital checks support a first article only; production, autonomous actuation, complete mechanism fit and competition acceptance remain untested.

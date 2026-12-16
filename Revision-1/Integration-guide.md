@@ -1,9 +1,9 @@
 # Revision 1 — compute integrated into main-control
-9 December 2026
+16 December 2026
 
 Each robot now uses two custom PCBs: integrated main-control and the unchanged line-ring. The separate compute-expansion PCB is removed. The factory CM5-NANO-B and two regulators remain replaceable, supported modules above main-control. HDMI, USB, Ethernet and MIPI circuits remain on the factory carrier; they are not newly routed high-speed circuits on our PCB.
 
-The main PCB is 156 mm in diameter, with the original front internal cutout and four main mounting holes retained. Its 128 fitted components include the compute support circuitry. U17/U18/U19 are excluded from placement/BOM counts and listed in fabrication/main-control-modules.csv. Original motor, encoder, camera, referee, line, fan and diagnostic pad assignments remain. J23 retains pins 1–4 and adds STATE at pin 5. R19 moves away from the roller-encoder solder row; its local reset connection is rerouted.
+The main PCB is 156 mm in diameter, with the original front internal cutout and four main mounting holes retained. Its 180 fitted components include the compute support circuitry. U17/U18/U19 are excluded from placement/BOM counts and listed in fabrication/main-control-modules.csv. Original motor, encoder, camera, referee, line, fan and diagnostic pad assignments remain. J23 retains pins 1–4 and adds STATE at pin 5. R19 moves away from the roller-encoder solder row; its local reset connection is rerouted.
 
 ## Modules and mounting
 
@@ -11,9 +11,9 @@ The main PCB is 156 mm in diameter, with the original front internal cutout and 
 - U18: Pololu D24V5F3 #2842, auxiliary 3.3 V. Pads 1/2/3/4 = switched protected 3S / GND / AUX_3V3 / SHDN left open.
 - U19: Waveshare CM5-NANO-B plus CM5002016, 2 GB / 16 GB eMMC, no wireless. Its numbered lands are solder-wire points, not a physical module/header mating footprint.
 
-Use four 25 mm insulating M3 spacers above the main PCB, the 2 mm open frame tray in cad/module-tray.step and module-tray.dxf, and at least 4 mm insulating support under each module. The modeled module base is 31 mm above main top. The simplified CM5/cooler envelope reaches approximately 130 mm above the floor, about 10 mm below the previous companion arrangement. Full optics, cooler, cable bends, brackets and enclosure remain unqualified.
+Use four 25 mm insulating M3 spacers above the main PCB, the 2 mm open frame tray in cad/module-tray.step and module-tray.dxf, and at least 4 mm insulating support under each module. The modeled module base is 31 mm above main top. The simplified CM5/cooler envelope reaches approximately 132 mm above the floor, about 10 mm below the previous companion arrangement. Full optics, cooler, cable bends, brackets and enclosure remain unqualified.
 
-The tray is a support blank with four registered M3 holes, ventilation openings and the front cutout. Fit module fastening/clamp details from the purchased parts before power; its hole pattern is not a certified module mounting template. Keep the main controller USB accessible. Independent supports carry all module weight; solder wires do not. Check the selected insulating material, stiffness and temperature rating. The original chassis carrier and ring spacers remain.
+The tray is a support blank with four registered M3 holes, ventilation openings and the front cutout. Fit module fastening/clamp details from the purchased parts before power; its hole pattern is not a certified module mounting template. Keep the main controller USB accessible. Independent supports carry all module weight; solder wires do not. Check the selected insulating material, stiffness and temperature rating. The carrier now has front relief and ring supports increase to 48 mm; use the updated CAD study and verify actual motor brackets.
 
 Use short paired power/return leads. Large power lands have 1.6 mm drills and ordinary module lands 1.0 mm drills. Use 18 AWG for the large branch/regulator lands and two separate 20–22 AWG 5 V links to U19.2/4. Fit multiple module ground links and fine insulated signal wire, with off-board strain relief.
 
@@ -42,7 +42,7 @@ Square means pin 1, not necessarily supply positive. All J lands are direct sold
 | J47 | GND, CHARGE, READY, PERMIT | READY input <=3.3 V; charge and permit are 3.3 V outputs. |
 | J23 | main 5 V, GND, radio TX, radio RX, STATE | Pins 1–4 retained. STATE pin 5 reads MCP GP7. Module TX goes to Teensy RX28; module RX receives TX29. Verify module-specific STATE output. |
 
-Main J35/J36/J37 remain available as control/test points. GP2 (J36.3) is now READY and GP7 (J36.8) STATE; only GP3–GP6 remain general spare GPIO. IO_INT is an output and must not be driven externally. The former main-to-companion I2C/control/READY/radio jumpers are replaced by board copper.
+Main J35/J36/J37 remain available as control/test points. GP2 (J36.3) is now READY and GP7 (J36.8) STATE; GP3/GP4 are onboard kicker READY/FAULT, and only GP5/GP6 remain general spare GPIO. IO_INT is an output and must not be driven externally. The former main-to-companion I2C/control/READY/radio jumpers are replaced by board copper.
 
 Q2 is IRF4905, pin 1 gate / 2 drain / 3 source; its conductive tab is live drain. Its source/gate pull-up makes compute default OFF. D6 limits gate-source voltage. The whole-robot master and referee stop arrangement remains mandatory. Ground stays continuous.
 
@@ -62,7 +62,7 @@ R43/R44/R45 hold FIRE request, drive permit and charge inactive if the source co
 
 ## Firmware and staged acceptance
 
-Firmware source, HEX, line protocol v5 and calibration signature are unchanged from the corrected pre-integration package. Optional BNO/OTOS acquisition and fusion default off. CM5 is optional; the Teensy/OpenMV core and hardware motor gates remain authoritative.
+Line protocol v5/calibration and line source/HEX remain unchanged. Main source/HEX are rebuilt for the U9 PWM-mode dribbler; matching firmware is required. Optional BNO/OTOS acquisition and fusion default off. CM5 is optional; the Teensy/OpenMV core and hardware motor gates remain authoritative.
 
 1. Populate and inspect the bare integrated board; prove main logic and all original main/ring tests first, with no modules or motors attached.
 2. Fit U17/U18 only after inspecting polarities. Use a current-limited source; J40 open must leave compute OFF. Close J40 and measure REG_5V, AUX_3V3 and OTOS_3V0 with J41 open. Verify independent rails, load/ripple, inrush, Q2/regulator temperatures and no unintended injection.
@@ -77,3 +77,5 @@ Flash compatible Raspberry Pi OS to eMMC through USB-C with J41 open. The select
 Factory-carrier substitutions do not establish original USB-C D101 or HDMI/Ethernet ESD-array equivalence. Port immunity and the complete robot remain qualification work. No high-voltage kicker board, complete field strategy, or full legacy electrical/software equivalence is claimed.
 
 Primary references: [Waveshare carrier and schematic](https://www.waveshare.com/wiki/CM5-NANO-B), [CM5 hardware](https://www.raspberrypi.com/documentation/computers/compute-module.html), [UART overlays](https://github.com/raspberrypi/firmware/blob/master/boot/overlays/README), [TI buffer](https://www.ti.com/lit/ds/symlink/sn74lvc2g125.pdf), [TCA9517A](https://www.ti.com/lit/ds/symlink/tca9517a.pdf), [TPS7A20](https://www.ti.com/lit/ds/symlink/tps7a20.pdf), [Pololu #5571](https://www.pololu.com/product/5571), [#2842](https://www.pololu.com/product/2842), [Adafruit BNO wiring](https://learn.adafruit.com/adafruit-bno055-absolute-orientation-sensor/arduino-code), [OTOS](https://docs.sparkfun.com/SparkFun_Optical_Tracking_Odometry_Sensor/single_page/).
+
+Actuation additions: [Actuation-guide.md](Actuation-guide.md) defines J48–J51, dedicated low-voltage kicker and U9 roller PWM/coasting. GP3/4 are reserved READY/FAULT inputs; GP5/6 remain spare. Use 48 mm ring supports and updated carrier study. No completed kicker mechanism is qualified.

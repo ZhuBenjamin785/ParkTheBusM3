@@ -1,4 +1,4 @@
-Revision 1 final digital checks, December 9, 2026.
+Revision 1 final digital checks, December 16, 2026.
 KiCad 10.0.6; native pcbnew API for exact pad positions/sides and zone refill.
 PlatformIO Teensy platform 5.0.0, framework 1.59, C++17.
 Main Teensy 4.1 and line Teensy 4.0. No library dependencies outside the bundled Arduino framework.
@@ -12,3 +12,5 @@ AddressSanitizer's macOS initialization failed before any test. See AddressSanit
 Firmware source/HEX and line PCB remain byte-identical to 30b5e76. Integrated main manufacturing files are regenerated from native CAD; original main pad assignments and all but two reset-tail tracks are retained.
 No fabricated board, flash, physical measurement or purchase occurred.
 Independent integrated-main pin/power/assembly/fab contracts: python3 checks/run-integration.py. See Integration-checks.txt.
+
+KickerBench is separate first-article fixture firmware for main Teensy4.1. MainControl and KickerBench rebuilt with the installed real toolchain; no hardware flashing. Line source and HEX unchanged from45b5403. Firmware-provenance.json records shipped source/HEX hashes.

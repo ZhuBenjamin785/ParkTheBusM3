@@ -1,3 +1,2 @@
-Integrated Revision 1: main-control 695 numbered pads, 128 fitted placements; line-ring 678 numbered pads, 193 fitted placements.
-Native PCB, schematic netlist and connections.csv agree. Original 511 main pad-net assignments retained; J23 adds STATE pin 5. Native line board is byte-identical to 30b5e76.
-Legacy 2026 source audit retained: 112 main schematic records / 110 footprints; ten schematic/PCB pin-list deltas. Line 212/212 records, zero pin-list deltas. Original files were not repaired silently. Full records: legacy-pins.csv and Reference-comparison.md.
+Revision1 Dec16: main860 numbered pads/180 fitted; ring678/193 fitted. Native PCB/schematic/CSV nets agree. Of695 Dec9 main pad assignments,694 retained; U9.16 changes GND to3V3 for PWM/coast. All baseline placements/vias and1933/1935 tracks retained, two redundant PMODE ground tracks removed.
+Legacy2026 inventory remains324 schematic records (322 footprints), nested sheets included; original evidence fields preserved. The original main had ten schematic/PCB pin-list differences; line had none. Legacy port ESD equivalence and physical operation remain unestablished.

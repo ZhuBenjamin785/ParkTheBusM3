@@ -5,3 +5,5 @@ LineNode ring passed
 MainControl main passed
 MainControl released passed
 MainControl navigation passed
+MainControl dribbler passed
+KickerBench kicker passed

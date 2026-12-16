@@ -1,34 +1,57 @@
 References,Quantity per board,Value,Manufacturer part number,Footprint,Assembly note
-"U1, U22",2,SN74LVC1G08DBVR,SN74LVC1G08DBVR,Package_TO_SOT_SMD:SOT-23-5,Polarity / module exclusions: Order-guide.md and Integration-guide.md
-"U2, U3",2,SN74LVC245APWR,SN74LVC245APWR,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm,Polarity / module exclusions: Order-guide.md and Integration-guide.md
-"R1, R2, R3, R4, R8, R19, R20, R22, R23, R26, R34, R36, R40, R43, R44, R45, R46, R47",18,10k,RC0805FR-0710KL,Resistor_SMD:R_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Integration-guide.md
-R5,1,180k 1%,RC0805FR-07180KL,Resistor_SMD:R_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Integration-guide.md
-R6,1,27k 1%,RC0805FR-0727KL,Resistor_SMD:R_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Integration-guide.md
-"C1, C2, C5, C6, C7, C30, C31, C32, C33, C34, C35, C37, C40, C41, C42, C43, C46, C47",18,100n 16V,C0805C104K4RACTU,Capacitor_SMD:C_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Integration-guide.md
-"C3, C4, C44, C45",4,10u 10V,GRM21BR61A106KE19L,Capacitor_SMD:C_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Integration-guide.md
-"U4, U16",2,SN74LVC1G123DCTR,SN74LVC1G123DCTR,Package_SO:SSOP-8_2.95x2.8mm_P0.65mm,Polarity / module exclusions: Order-guide.md and Integration-guide.md
-"C8, C36",2,100n X7R 100V,C0805C104K1RACTU,Capacitor_SMD:C_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Integration-guide.md
-"R7, R21, R25, R30",4,100k 1%,RC0805FR-07100KL,Resistor_SMD:R_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Integration-guide.md
-"R9, R10",2,10k 1%,RC0805FR-0710KL,Resistor_SMD:R_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Integration-guide.md
-"U5, U6, U7, U8, U9",5,DRV8874PWPR,DRV8874PWPR,Bus:DRV8874_PWP,Polarity / module exclusions: Order-guide.md and Integration-guide.md
-"C10, C14, C18, C22, C26",5,22n 50V,GRM188R71H223KA01D,Bus:C0603V,Polarity / module exclusions: Order-guide.md and Integration-guide.md
-"C11, C12, C15, C16, C19, C20, C23, C24, C27, C28",10,100n 50V,GRM188R71H104KA93D,Bus:C0603V,Polarity / module exclusions: Order-guide.md and Integration-guide.md
-"C13, C17, C21, C25, C29, C39",6,100u 35V,35ZLJ100M6.3X11,Bus:Bulk_D6.3,Polarity / module exclusions: Order-guide.md and Integration-guide.md
-"R14, R15, R16, R17",4,2k49 1%,RC0805FR-072K49L,Bus:R0805,Polarity / module exclusions: Order-guide.md and Integration-guide.md
-R18,1,1k21 1%,RC0805FR-071K21L,Bus:R0805,Polarity / module exclusions: Order-guide.md and Integration-guide.md
-R12,1,2k 1%,RC0805FR-072KL,Bus:R0805,Polarity / module exclusions: Order-guide.md and Integration-guide.md
-R13,1,1k 1%,RC0805FR-071KL,Bus:R0805,Polarity / module exclusions: Order-guide.md and Integration-guide.md
-C9,1,100n 16V,C0805C104K4RACTU,Bus:C0805,Polarity / module exclusions: Order-guide.md and Integration-guide.md
-"D1, D2, D3, D4, D5, D7, D8",7,SMBJ13A,SMBJ13A,Diode_SMD:D_SMB,Polarity / module exclusions: Order-guide.md and Integration-guide.md
-"U10, U11, U12, U13, U14",5,TMP1075DR,TMP1075DR,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,Polarity / module exclusions: Order-guide.md and Integration-guide.md
-U15,1,MCP23008-E/SO,MCP23008-E/SO,Package_SO:SOIC-18W_7.5x11.6mm_P1.27mm,Polarity / module exclusions: Order-guide.md and Integration-guide.md
-"Q1, Q3",2,"BC817-40,215","BC817-40,215",Package_TO_SOT_SMD:SOT-23,Polarity / module exclusions: Order-guide.md and Integration-guide.md
-"R24, R28, R29, R32, R33, R41, R42",7,4k7 1%,RC0805FR-074K7L,Resistor_SMD:R_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Integration-guide.md
-"R27, R31, R35, R37, R38, R39, R48",7,1k 1%,RC0805FR-071KL,Resistor_SMD:R_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Integration-guide.md
-Q2,1,IRF4905PBF,IRF4905PBF,Package_TO_SOT_THT:TO-220-3_Vertical,Polarity / module exclusions: Order-guide.md and Integration-guide.md
-C38,1,100n 50V,C0805C104K5RACTU,Capacitor_SMD:C_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Integration-guide.md
-D6,1,BZT52C12-7-F,BZT52C12-7-F,Diode_SMD:D_SOD-123,Polarity / module exclusions: Order-guide.md and Integration-guide.md
-"U20, U24",2,TCA9517ADGKR,TCA9517ADGKR,Bus:TCA9517_DGK,Polarity / module exclusions: Order-guide.md and Integration-guide.md
-U21,1,SN74LVC2G125DCTR,SN74LVC2G125DCTR,Package_SO:SSOP-8_2.95x2.8mm_P0.65mm,Polarity / module exclusions: Order-guide.md and Integration-guide.md
-"D9, D10",2,LTST-C170KGKT,LTST-C170KGKT,LED_SMD:LED_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Integration-guide.md
-U23,1,TPS7A2030PDBVR,TPS7A2030PDBVR,Package_TO_SOT_SMD:SOT-23-5,Polarity / module exclusions: Order-guide.md and Integration-guide.md
+"U1, U22, U34",3,SN74LVC1G08DBVR,SN74LVC1G08DBVR,Package_TO_SOT_SMD:SOT-23-5,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+"U2, U3",2,SN74LVC245APWR,SN74LVC245APWR,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+"R1, R2, R3, R4, R8, R19, R20, R22, R23, R26, R34, R36, R40, R43, R44, R45, R46, R47, R52, R60, R62, R63, R64, R65, R66",25,10k,RC0805FR-0710KL,Resistor_SMD:R_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+R5,1,180k 1%,RC0805FR-07180KL,Resistor_SMD:R_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+R6,1,27k 1%,RC0805FR-0727KL,Resistor_SMD:R_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+"C1, C2, C5, C6, C7, C30, C31, C32, C33, C34, C35, C37, C40, C41, C42, C43, C46, C47, C58, C59, C60, C61, C62, C63, C64, C65",26,100n 16V,C0805C104K4RACTU,Capacitor_SMD:C_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+"C3, C4, C44, C45",4,10u 10V,GRM21BR61A106KE19L,Capacitor_SMD:C_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+"U4, U16",2,SN74LVC1G123DCTR,SN74LVC1G123DCTR,Package_SO:SSOP-8_2.95x2.8mm_P0.65mm,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+"C8, C36",2,100n X7R 100V,C0805C104K1RACTU,Capacitor_SMD:C_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+"R7, R21, R25, R30",4,100k 1%,RC0805FR-07100KL,Resistor_SMD:R_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+"R9, R10",2,10k 1%,RC0805FR-0710KL,Resistor_SMD:R_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+"U5, U6, U7, U8, U9, U26",6,DRV8874PWPR,DRV8874PWPR,Bus:DRV8874_PWP,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+"C10, C14, C18, C22, C26, C55",6,22n 50V,GRM188R71H223KA01D,Bus:C0603V,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+"C11, C12, C15, C16, C19, C20, C23, C24, C27, C28, C49, C56, C57",13,100n 50V,GRM188R71H104KA93D,Bus:C0603V,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+"C13, C17, C21, C25, C29, C39, C54",7,100u 35V,35ZLJ100M6.3X11,Bus:Bulk_D6.3,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+"R14, R15, R16, R17, R53",5,2k49 1%,RC0805FR-072K49L,Bus:R0805,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+R18,1,1k21 1%,RC0805FR-071K21L,Bus:R0805,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+R12,1,2k 1%,RC0805FR-072KL,Bus:R0805,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+R13,1,1k 1%,RC0805FR-071KL,Bus:R0805,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+C9,1,100n 16V,C0805C104K4RACTU,Bus:C0805,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+"D1, D2, D3, D4, D5, D7, D8, D13",8,SMBJ13A,SMBJ13A,Diode_SMD:D_SMB,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+"U10, U11, U12, U13, U14",5,TMP1075DR,TMP1075DR,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+U15,1,MCP23008-E/SO,MCP23008-E/SO,Package_SO:SOIC-18W_7.5x11.6mm_P1.27mm,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+"Q1, Q3",2,"BC817-40,215","BC817-40,215",Package_TO_SOT_SMD:SOT-23,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+"R24, R28, R29, R32, R33, R41, R42",7,4k7 1%,RC0805FR-074K7L,Resistor_SMD:R_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+"R27, R31, R35, R37, R38, R39, R48",7,1k 1%,RC0805FR-071KL,Resistor_SMD:R_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+Q2,1,IRF4905PBF,IRF4905PBF,Package_TO_SOT_THT:TO-220-3_Vertical,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+C38,1,100n 50V,C0805C104K5RACTU,Capacitor_SMD:C_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+D6,1,BZT52C12-7-F,BZT52C12-7-F,Diode_SMD:D_SOD-123,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+"U20, U24",2,TCA9517ADGKR,TCA9517ADGKR,Bus:TCA9517_DGK,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+U21,1,SN74LVC2G125DCTR,SN74LVC2G125DCTR,Package_SO:SSOP-8_2.95x2.8mm_P0.65mm,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+"D9, D10",2,LTST-C170KGKT,LTST-C170KGKT,LED_SMD:LED_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+U23,1,TPS7A2030PDBVR,TPS7A2030PDBVR,Package_TO_SOT_SMD:SOT-23-5,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+U25,1,TPS54202DDCR,TPS54202DDCR,Bus:TPS54202_DDC,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+L1,1,22u 2.5A Isat5.5A,SRP7050TA-220M,Bus:SRP7050TA,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+"C48, C51, C52",3,22u 50V,GRM32ER71H226KE15L,Capacitor_SMD:C_1210_3225Metric,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+C50,1,100p C0G 50V,C0805C101J5GACTU,Capacitor_SMD:C_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+R49,1,107k 1%,RC0805FR-07107KL,Resistor_SMD:R_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+R50,1,7k15 1%,RC0805FR-077K15L,Resistor_SMD:R_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+R51,1,2k2 1%,RC0805FR-072K2L,Resistor_SMD:R_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+D11,1,SMBJ10A,SMBJ10A-13-F,Diode_SMD:D_SMB,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+D12,1,SS24-13-F,SS24-13-F,Diode_SMD:D_SMA,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+"U27, U28",2,LTC6993IS6-1#TRMPBF,LTC6993IS6-1#TRMPBF,Package_TO_SOT_SMD:TSOT-23-6,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+U29,1,SN74LVC1G74DCTR,SN74LVC1G74DCTR,Package_SO:SSOP-8_2.95x2.8mm_P0.65mm,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+U30,1,SN74LVC1G04DBVR,SN74LVC1G04DBVR,Bus:SOT23_5_Clearance,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+"U31, U32",2,SN74LVC1G11DBVR,SN74LVC1G11DBVR,Package_TO_SOT_SMD:SOT-23-6,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+U33,1,TPS3808G01DBVR,TPS3808G01DBVR,Package_TO_SOT_SMD:SOT-23-6,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+R54,1,604k 0.1%,TNPW0805604KBEEA,Resistor_SMD:R_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+R57,1,191k 0.1%,TNPW0805191KBEEA,Resistor_SMD:R_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+"R55, R58",2,1M 1%,RC0805FR-071ML,Resistor_SMD:R_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+R56,1,392k 1%,RC0805FR-07392KL,Resistor_SMD:R_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+R59,1,681k 1%,RC0805FR-07681KL,Resistor_SMD:R_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+R61,1,187k 1%,RC0805FR-07187KL,Resistor_SMD:R_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+D14,1,LTST-C170KRKT,LTST-C170KRKT,LED_SMD:LED_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+R67,1,3k3 1%,RC0805FR-073K3L,Resistor_SMD:R_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Actuation-guide.md
+C66,1,1u 16V,GRM21BR71C105KA01L,Capacitor_SMD:C_0805_2012Metric,Polarity / module exclusions: Order-guide.md and Actuation-guide.md

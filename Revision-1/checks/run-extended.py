@@ -3,7 +3,7 @@ import subprocess,os,json,math,tempfile,xml.etree.ElementTree as ET,csv,zipfile
 root=Path(__file__).resolve().parents[1];sim=root/'checks/simulation';out=root/'checks'
 results=[]
 def note(s):results.append(s);print(s)
-for name,sketch,extra in [('navigation','MainControl',[]),('ring','LineNode',[]),('main','MainControl',[]),('main','MainControl',['-DTHEBUS_VALIDATED_DRIVE=1'])]:
+for name,sketch,extra in [('navigation','MainControl',[]),('ring','LineNode',[]),('main','MainControl',[]),('main','MainControl',['-DTHEBUS_VALIDATED_DRIVE=1']),('dribbler','MainControl',[]),('kicker','KickerBench',[])]:
  target=Path(tempfile.gettempdir())/('thebus-R1-'+name+str(len(extra)))
  subprocess.run(['c++','-std=c++17','-fsanitize=undefined','-fno-omit-frame-pointer',*extra,'-I'+str(sim),'-I'+str(root/'firmware'/sketch),str(sim/(name+'-test.cpp')),'-o',str(target)],check=True)
  subprocess.run([str(target.resolve())],check=True)
@@ -13,7 +13,7 @@ vref=[v*rlo/(rhi+rlo) for v in [3.135,3.465] for rhi in [1980,2020] for rlo in [
 nom=3.3/3
 note(f'VREF nominal {nom:.3f} V, resistor/assumed ±5% rail corners {min(vref):.3f}–{max(vref):.3f} V')
 for r in [2490,1210]:
- trip=nom/(.000455*r)
+ trip=nom/(.000450*r)
  note(f'Nominal current chop with {r} ohm IPROPI resistor = {trip:.3f} A, gain tolerance not included')
 adc=[21.5*lo/(hi+lo) for hi in [178200,181800] for lo in [26730,27270]]
 assert max(adc)<3.135

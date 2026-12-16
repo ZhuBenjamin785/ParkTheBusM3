@@ -1,4 +1,4 @@
-Processing teensy41 (platform: teensy; board: teensy41; framework: arduino)
+Processing teensy41 (platform: teensy@5.0.0; board: teensy41; framework: arduino)
 --------------------------------------------------------------------------------
 Verbose mode can be enabled via `-v, --verbose` option
 CONFIGURATION: https://docs.platformio.org/page/boards/teensy/teensy41.html
@@ -9,6 +9,7 @@ PACKAGES:
  - framework-arduinoteensy @ 1.159.0 (1.59)
  - tool-teensy @ 1.159.0 (1.59)
  - toolchain-gccarmnoneeabi-teensy @ 1.110301.0 (11.3.1)
+Converting MainControl.ino
 LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
 LDF Modes: Finder ~ chain, Compatibility ~ soft
 Found 92 compatible libraries
@@ -18,63 +19,27 @@ Dependency Graph
 |-- Encoder @ 1.4.4
 |-- Wire @ 1.0
 Building in release mode
-Compiling .pio/build/teensy41/src/main.cpp.o
-In file included from src/main.cpp:11:
-src/BoardHealth.h: In member function 'bool BoardHealth::rd(uint8_t, uint8_t, uint8_t*, uint8_t)':
-src/BoardHealth.h:16:5: warning: this 'for' clause does not guard... [-Wmisleading-indentation]
-   16 |     for(int i=0;i<n;i++)p[i]=Wire.read();return true;
-      |     ^~~
-src/BoardHealth.h:16:42: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'for'
-   16 |     for(int i=0;i<n;i++)p[i]=Wire.read();return true;
-      |                                          ^~~~~~
-src/BoardHealth.h: In member function 'bool BoardHealth::wr(uint8_t, uint8_t, uint16_t, bool)':
-src/BoardHealth.h:20:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
-   20 |     if(word)Wire.write(uint8_t(v>>8));Wire.write(uint8_t(v));
-      |     ^~
-src/BoardHealth.h:20:39: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
-   20 |     if(word)Wire.write(uint8_t(v>>8));Wire.write(uint8_t(v));
-      |                                       ^~~~
-In file included from src/main.cpp:13:
-src/NavigationSensors.h: In member function 'bool NavigationSensors::rd(uint8_t, uint8_t, uint8_t*, uint8_t)':
-src/NavigationSensors.h:14:3: warning: this 'for' clause does not guard... [-Wmisleading-indentation]
-   14 |   for(uint8_t i=0;i<n;i++)p[i]=Wire.read();return true;
-      |   ^~~
-src/NavigationSensors.h:14:44: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'for'
-   14 |   for(uint8_t i=0;i<n;i++)p[i]=Wire.read();return true;
-      |                                            ^~~~~~
-In file included from src/main.cpp:13:
-src/NavigationSensors.h: In member function 'bool NavigationSensors::correction(float&)':
-src/NavigationSensors.h:31:3: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
-   31 |   if(!sample)return false;sample=false;
-      |   ^~
-src/NavigationSensors.h:31:27: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
-   31 |   if(!sample)return false;sample=false;
-      |                           ^~~~~~
-src/NavigationSensors.h: In member function 'void NavigationSensors::update(uint32_t, bool, bool)':
-src/NavigationSensors.h:48:11: warning: suggest parentheses around '&&' within '||' [-Wparentheses]
+Compiling .pio/build/teensy41/src/MainControl.ino.cpp.o
+In file included from /Users/benzhu/Documents/Codex/2026-12-07/thebus-final-review/work/actuation/Revision-1/firmware/MainControl/MainControl.ino:15:
+/Users/benzhu/Documents/Codex/2026-12-07/thebus-final-review/work/actuation/Revision-1/firmware/MainControl/NavigationSensors.h: In member function 'void NavigationSensors::update(uint32_t, bool, bool)':
+/Users/benzhu/Documents/Codex/2026-12-07/thebus-final-review/work/actuation/Revision-1/firmware/MainControl/NavigationSensors.h:48:11: warning: suggest parentheses around '&&' within '||' [-Wparentheses]
    48 |   if((cs>0&&cs<7||fs==3)&&!stopped){stopCompass();if(fs==3)stopFlow();return;}
       |       ~~~~^~~~~~
-src/NavigationSensors.h:73:4: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
-   73 |    if(!ok)stopCompass();return;
-      |    ^~
-src/NavigationSensors.h:73:25: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
-   73 |    if(!ok)stopCompass();return;
-      |                         ^~~~~~
-In file included from src/main.cpp:11:
-src/BoardHealth.h: In member function 'void BoardHealth::update(uint32_t)':
-src/BoardHealth.h:54:49: warning: 'p[1]' may be used uninitialized in this function [-Wmaybe-uninitialized]
+In file included from /Users/benzhu/Documents/Codex/2026-12-07/thebus-final-review/work/actuation/Revision-1/firmware/MainControl/MainControl.ino:13:
+/Users/benzhu/Documents/Codex/2026-12-07/thebus-final-review/work/actuation/Revision-1/firmware/MainControl/BoardHealth.h: In member function 'void BoardHealth::update(uint32_t)':
+/Users/benzhu/Documents/Codex/2026-12-07/thebus-final-review/work/actuation/Revision-1/firmware/MainControl/BoardHealth.h:54:49: warning: 'p[1]' may be used uninitialized in this function [-Wmaybe-uninitialized]
    54 |       celsius[i]=int16_t((uint16_t(p[0])<<8)|p[1])/256.f;
       |                                              ~~~^
-src/BoardHealth.h:54:27: warning: 'p[0]' may be used uninitialized in this function [-Wmaybe-uninitialized]
+/Users/benzhu/Documents/Codex/2026-12-07/thebus-final-review/work/actuation/Revision-1/firmware/MainControl/BoardHealth.h:54:27: warning: 'p[0]' may be used uninitialized in this function [-Wmaybe-uninitialized]
    54 |       celsius[i]=int16_t((uint16_t(p[0])<<8)|p[1])/256.f;
       |                           ^~~~~~~~~~~~~~
 Linking .pio/build/teensy41/firmware.elf
+Calculating size .pio/build/teensy41/firmware.elf
 Checking size .pio/build/teensy41/firmware.elf
 Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
-Calculating size .pio/build/teensy41/firmware.elf
 teensy_size: Memory Usage on Teensy 4.1:
-teensy_size:   FLASH: code:89280, data:39096, headers:8836   free for files:7989252
-teensy_size:    RAM1: variables:41408, code:86200, padding:12104   free for local variables:384576
+teensy_size:   FLASH: code:90816, data:39096, headers:8324   free for files:7988228
+teensy_size:    RAM1: variables:41408, code:87736, padding:10568   free for local variables:384576
 teensy_size:    RAM2: variables:12416  free for malloc/new:511872
 Building .pio/build/teensy41/firmware.hex
-========================= [SUCCESS] Took 2.21 seconds =========================
+========================= [SUCCESS] Took 2.22 seconds =========================

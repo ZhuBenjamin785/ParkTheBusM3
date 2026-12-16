@@ -24,14 +24,14 @@ Each N6 camera uses its own regulated 5 V VIN branch with common ground. Mirror 
 - J36 is a two-row direct wire grid. Columns run 1/2, 3/4, 5/6, 7/8, 9/10. Pins 1=3.3 V, 2=GND, 3–8=MCP GPIO2–7, 9=SDA, 10=SCL. Spares default to inputs. Use external buffered drivers for loads. An external kicker-ready signal could use GPIO2, with appropriate 3.3 V levels.
 - J37 is 3.3 V, GND, SDA, SCL. It shares J15/J34's 100 kHz bus. Onboard addresses are GPIO 0x20 and temperature 0x48–0x4C. MinIMU uses 0x6A/6B and 0x1C/1E. Optional range mux uses 0x70. Keep the main 3.3 V external load within 100 mA total and each logic output load within 4 mA. Use an independently regulated auxiliary rail for larger sensor arrays, leaving the port power pin disconnected and sharing ground/data only. Do not parallel regulator outputs.
 - If using multiple VL53L1X devices, isolate their duplicate 0x29 addresses with a mux, or assign addresses using individual shutdown controls. Do not also place a BNO055 at 0x29 on the same active bus.
-- J38 uses standard four-wire fan order, GND, 5 V, tach, PWM. Use a 5 V fan <=100 mA such as NF-A4x10 5V PWM. Never use 12 V. Pin 13 drives an open collector and pin 36 receives tach through a resistor. The former J23 STATE pin is removed. J23 now has four radio wires.
+- J38 uses standard four-wire fan order, GND, 5 V, tach, PWM. Use a 5 V fan <=100 mA such as NF-A4x10 5V PWM. Never use 12 V. Pin 13 drives an open collector and pin 36 receives tach through a resistor. J23 now restores STATE at pin 5 to GP7.
 - J29/J30/J31 are meter connections for 5 V, main 3.3 V and switched sense input. J32 is auxiliary 5 V/GND. J33 is GND, VREF, actual enable, fault_n, battery ADC, heartbeat. Use high-impedance probes. Cover these points in the finished robot.
 
 ## Load matching firmware
 
-Load MainControl.hex on Teensy 4.1 and LineNode.hex on Teensy 4.0. Both now use protocol version 5 with 68-byte frames. Mixing H and Revision 1 firmware prevents healthy communication. Mirror N6 uses OpenMV/main.py. An optional front N6 uses front.py copied onto that camera as main.py. Tune its example FRONT_ROI to include only the field. Its forwarded observations are available for diagnostics, but front-camera fusion into autonomous strategy is not implemented.
+Load firmware/MainControl/MainControl.hex on Teensy 4.1 and firmware/LineNode/LineNode.hex on Teensy 4.0. Both now use protocol version 5 with 68-byte frames. Mixing H and Revision 1 firmware prevents healthy communication. Mirror N6 uses OpenMV/main.py. An optional front N6 uses front.py copied onto that camera as main.py. Tune its example FRONT_ROI to include only the field. Its forwarded observations are available for diagnostics, but front-camera fusion into autonomous strategy is not implemented.
 
-The supplied main HEX rejects MATCH. It permits commissioning jogs only. Kicker request and charger enable stay low. No USB command fires the kicker. Future actuation firmware must clear pending requests at every STOP and before enabling, verify the external driver's readiness, and enforce its own energy and pulse limits. The hardware one-shot prevents a sustained request from producing continuous FIRE, but its actual pulse width and behavior at permit transitions must be measured before connecting a driver.
+The supplied main HEX rejects MATCH. It permits commissioning jogs only. Kicker request and charger enable stay low. No USB command fires the kicker. A separate KickerBench image now tests one physically armed onboard pulse; use Actuation-guide.md. Any future autonomous firing must clear pending requests at every STOP and before enabling, verify readiness, coast the roller and enforce its own energy and pulse limits. The hardware one-shot prevents a sustained request from producing continuous FIRE, but its actual pulse width and behavior at permit transitions must be measured before connecting a driver.
 
 ## Logic-only checks
 
@@ -50,7 +50,7 @@ Wire referee OUT1 through the isolated second master pole to J17.2, ground J17.1
 - Tune camera thresholds and mask in the field lighting. Send center X Y, put the ball ahead and send front, then put it to the right and send right. The separate diagnostic command is frontcam. Inspect vision for mirror camera data.
 - Determine four wheel signs using sign N D E, with N=1..4 and D/E each +1 or -1. Save only after four signs and optics calibration. H main settings do not load in Revision 1. Recalibrate both robots separately.
 - Wheel channels M1–4 correspond to shaft azimuths -135, -45, +45, +135 degrees from body +X. Their positive rolling tangents are -45, +45, +135, -135 degrees. Revision 1 assumes nominal 38 mm wheels and 500 counts per gearbox output turn. Measure loaded circumference and verify 0.238761 mm/count.
-- The roller's positive direction must draw the ball in. Its duty is limited in commissioning. Validate ball access and capture depth on the completed intake.
+- The roller's positive direction must draw the ball back/down. Use jog 5 to prove motor and encoder signs, then roller sign D E and roller rpm N at STOP. Signs are volatile each boot. Follow Actuation-guide.md for closed-loop acceptance, coasting and capture geometry.
 
 ## Lifted motor checks
 
@@ -67,4 +67,8 @@ The SN74LVC1G123 is retriggerable: repeated triggers can extend FIRE. It is a pu
 
 ## Integrated compute acceptance
 
-Integration-guide.md covers the added main circuitry and supersedes the former companion wiring. Start with main/ring commissioning, then U17/U18 rails with J41 open, module supports and U19, power-off isolation/UART enable, compute ports, sensors and dummy-load daughterboard controls. Existing main ports remain; J23 adds STATE at pin 5. J36 GP2/GP7 are reserved. Main R19 has moved for encoder solder access. All code and calibration formats remain unchanged.
+Integration-guide.md covers the added main circuitry and supersedes the former companion wiring. Start with main/ring commissioning, then U17/U18 rails with J41 open, module supports and U19, power-off isolation/UART enable, compute ports, sensors and dummy-load daughterboard controls. Existing main ports remain; J23 adds STATE at pin 5. J36 GP2/GP3/GP4/GP7 are reserved; only GP5/GP6 remain spare. Main R19 has moved for encoder solder access. Line calibration/protocol remains unchanged; main firmware now requires roller sign commissioning.
+
+## Onboard kicker and closed-loop roller
+
+Follow [Actuation-guide.md](Actuation-guide.md) and the added Bench-record fields. J48 takes a separate 2 A fused protected switched 3S feed; J49 is coil output, J50 independent ARM, J51 scope probes. GP3/GP4 are no longer spare. MainControl.hex never fires; KickerBench.hex is a separate fixture image requiring all five motor output pairs disconnected. Do not use old firmware on U9 PWM-mode hardware. The nominal current-mirror gain is 450 microampere/A, with nominal wheel/kicker chopping 0.982 A and roller 2.020 A. Re-measure limits on each real board.

@@ -6,11 +6,13 @@ Compass/IMU,Main J15 or shared J34/J37 I2C,"3.3 V; LSM6DSO 0x6A/6B, LIS3MDL 0x1C
 Field ranging,Main J37 I2C to optional TCA9548A 0x70 then VL53L1X modules,3.3 V logic; sensor load budget required,Mux handles duplicate 0x29 addresses. Add drivers/localization in software
 Scanning LiDAR,Ring J5 RX21 and PWM22,"5 V supply, verify model signal levels","LD19 decoder exists, physical/field calibration required"
 Optical flow,Ring J4 SPI CS10/MOTION18 or main J44,3.3 V ring signals; 3.0 V OTOS power,Main J44 dedicated 3.0 V OTOS pose/calibration/reset/scalar driver implemented. Ring SPI probe retained. Carpet/mounting acceptance required
-Kicker,"Main J45 supply, J46 FIRE/3S/GND, J47 GND/CHARGE/READY/PERMIT",Separate fused protected 3S <=1 A; control signals 3.3 V,External energy/driver board required. Hardware one-shot and DRIVE_ENABLE gate retained; no firing command in supplied HEX
+Legacy external kicker,"Main J45 supply, J46 FIRE/3S/GND, J47 GND/CHARGE/READY/PERMIT",Separate fused protected 3S <=1 A; control signals 3.3 V,External energy/driver board required. Hardware one-shot and DRIVE_ENABLE gate retained; no firing command in supplied HEX
 Fan,"Main J38 1 GND,2 5V,3 tach,4 open collector PWM",5 V fan <=100 mA; fan PWM transistor driven by pin13; tach to pin36,"25 kHz, fan 40..100 in STOP. Full speed on reset or sensor overtemperature in software"
-Spare I/O,Main J36 pins 4..7 = MCP GP3..GP6,3.3 V logic only; use buffered drivers for actuators,4 spare GPIO; GP2 reserved READY and GP7 STATE. Shared 100 kHz I2C at 0x20
+Spare I/O,Main J36 pins6/7 = MCP GP5/6,3.3 V logic only; use buffered drivers for actuators,"2 spare GPIO; GP2 externalREADY, GP3 onboardREADY, GP4 onboardFAULT, GP7 STATE. Shared100kHz I2C0x20"
 Thermal sensing,U10..U14,0x48..0x4C; 3.3 V; board temperature,Alert outputs share DRIVER_FAULT. Software reads and verifies thresholds 65/70 C
 External compute,Main U19 CM5-NANO-B plus CM5002016,Own regulated supply and mount; isolate Teensy VIN/VUSB as instructed,Factory carrier physically included as supported wired module. Existing main logic independent of CM5
 Compute interfaces,Main U19 CM5-NANO-B with CM5002016,Independent 5 V; H2 IO reference for UART buffer,"CSI/DSI, Ethernet, HDMI, USB, boot/power controls, LEDs and fan via factory carrier"
 Aux UART,"Main J42, CM5 GPIO14/15",5 V power <=500 mA; 3.3 V signals,Independent of ring front-camera UART
 Powered kicker interface,Main J45/J46/J47,Fused 3S input <=1 A; 3.3 V logic,"Not a coil driver; readiness to main GPIO2, FIRE still commissioning-locked"
+Onboard kicker,J48 supply / J49 coil / J50 ARM / J51 probes,"9.52 V nominal, ~0.982 A hardware chop, ~49.5 ms / 1 s hardware windows","Power circuit supplied, provisional413 actuator; MainControl never fires; separate fixture image"
+Dribbler feedback/coast,"U9, J7 / J12, MCU6/11 and30/31",211.2 encoder counts/output rev; max96/255; nominal2.020A chop,Matching PWM-mode firmware; volatile sign commissioning and physical retention tests

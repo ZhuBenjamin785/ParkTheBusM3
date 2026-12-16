@@ -1,3 +1,4 @@
+Retained prior real build log: line source/HEX match45b5403 exactly; not reflashed.
 Processing teensy40 (platform: teensy; board: teensy40; framework: arduino)
 --------------------------------------------------------------------------------
 Verbose mode can be enabled via `-v, --verbose` option

@@ -1,0 +1,6 @@
+Actual netlist: buck, PH polarity/flyback, non-retriggerable timers, DFF pinout/clear, series gates, supervisor, ARM and diagnostic pin contracts passed; U9 PWM mode retained MCU assignments.
+Independent corners: output 9.104..9.939 V; READY threshold 7.713..8.252 V, below output minimum. Input dropout/ripple require measurement.
+Timer nominal 49.47968 ms / 1.001390 s; conservative +/-3.1% screen 47.946..51.014 ms and 0.970..1.032 s. Worst normal duty 5.26%.
+Nominal current trip 0.982 A; scope scale 1.1205 V/A. RC discharge <0.882 s to 1V under stated +20% cap/+1% resistor model; max stored energy 0.009 J. Not physical waveform/thermal evidence.
+1,000,000-step seeded intended-logic model: held-high requests, rapid edges and permission interruption never extend a normal pulse beyond 50 ms or accept another within 1 s. Not transistor/analog fault simulation.
+Both rebuilt Teensy image/source hashes agree with firmware-provenance.json; no flash/physical execution claimed.

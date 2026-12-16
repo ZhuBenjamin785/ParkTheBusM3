@@ -1,5 +1,5 @@
 # Revision 1 • prototype PCB order package
-9 December 2026
+16 December 2026
 
 **Release scope is first-article PCB fabrication.** The integrated main and line boards have completed the digital layout and manufacturing-file checks described in checks/Verification.txt. Use this revision's files together. These files have not been validated on fabricated hardware. Production quantities and autonomous battery operation require the physical acceptance record.
 
@@ -8,7 +8,7 @@
 - Main board uses fabrication/main-control-Gerbers.zip.
 - Line board uses fabrication/line-ring-Gerbers.zip.
 - For assembly, add the matching BOM.csv, placement.csv, schematic PDF from cad/, and the assembly notes below.
-- BOM.csv quantities are per board. Revision-1-parts.xlsx has two-robot purchasing and assembly totals. There are 128 fitted parts on each integrated main and 193 on each line. Direct solder pads, modules wired above the PCBs and mounting hardware are excluded from fitted-part counts.
+- BOM.csv quantities are per board. Revision-1-parts.xlsx has two-robot purchasing and assembly totals. There are 180 fitted parts on each integrated main and 193 on each line. Direct solder pads, modules wired above the PCBs and mounting hardware are excluded from fitted-part counts.
 - The two custom boards together make one robot's PCB set. A prototype build can validate one set before committing to both complete robots. No order has been placed.
 
 ## Fabrication specification
@@ -34,7 +34,7 @@ Both projects retain a 0.15 mm global floor with their assigned net-class cleara
 ## Assembly notes
 
 - Main and ring use two-sided assembly. New compute support parts are assembled on top. Main U2/U3, U10–U15, D1–D5 and several bypass parts are on the bottom. Line Q1–Q64 face the floor. Use the placement file, not this abbreviated list, for all sides.
-- U5–U9 use the DRV8874PWPR PWP-16 exposed-pad package. Solder pad 17 to ground. Four paste windows and six thermal vias per bridge are intentional. Confirm exposed-pad solder quality and capped-via processing.
+- U5–U9 and U26 use the DRV8874PWPR PWP-16 exposed-pad package. Solder pad 17 to ground. U5–U9 have four paste windows and six filled/capped thermal vias each. U26 uses the same package lands with solid bottom ground return and outside-pad vias; it introduces no additional via-in-pad holes. Confirm exposed-pad solder quality and capped-via processing.
 - C13/C17/C21/C25/C29 are Rubycon 35ZLJ100M6.3X11, 100 uF, 35 V, nominal 6.3 mm diameter, 11 mm body, 2.5 mm lead pitch. Pad 1 is positive. Placement origin is the positive lead. Hand-fit these cans with polarity inspection. Do not substitute the 8 mm, 3.5 mm-pitch part considered during development.
 - D1–D5 are unidirectional SMBJ13A. The cathode stripe faces pad 1, local VM. A bidirectional CA part changes the reverse-polarity behavior and is not the listed part.
 - U10–U14 are TMP1075DR SOIC-8. U15 is MCP23008-E/SO wide SOIC-18. Do not substitute pin-incompatible SSOP/QFN variants. U16 is SN74LVC1G123DCTR SSOP-8.
@@ -49,7 +49,7 @@ Both projects retain a 0.15 mm global floor with their assigned net-class cleara
 
 Use the external Pololu #5386 reverse-voltage protector and fuses shown in Protection.html. All positive branches must come from its protected output. The five onboard bridges retain independent fused VM feed/return pairs. Cameras use separate regulated 5 V harness branches. Do not feed a camera through the thin ring supply trace or either UART signal row.
 
-The main GPIO, fan and kicker interfaces are low-voltage control connections. J35 cannot power a solenoid, charger or energy-storage capacitor. A kicker needs its own driver, current-rated supply/fuse, energy control and discharge design. Only its control interface is provided here. Factory compute modules mount above main; optional ToF/display loads remain subject to the stated electrical budgets.
+The main GPIO, fan and kicker interfaces are low-voltage control connections. J35 cannot power a solenoid, charger or energy-storage capacitor. The new onboard kicker uses J48–J51 and its own fused supply; follow Actuation-guide.md. J35 and J45–J47 remain external-driver ports. Factory compute modules mount above main; optional ToF/display loads remain subject to the stated electrical budgets.
 
 ## After delivery
 
@@ -64,7 +64,7 @@ Five external 100 nF/50 V motor suppression capacitors per robot are included in
 
 ## Integrated compute additions
 
-The main outer diameter is now 156 mm. Retain its exact internal front cutout and four 3.2 mm mounting holes. Six layers, 1.6 mm FR-4 and 35 micrometre finished outer copper remain; this is not the former companion's 2 oz specification. Main fitted count is 128, ring 193. New compute circuits are on top; existing bottom-side components remain.
+The main outer diameter is now 156 mm. Retain its exact internal front cutout and four 3.2 mm mounting holes. Six layers, 1.6 mm FR-4 and 35 micrometre finished outer copper remain; this is not the former companion's 2 oz specification. Main fitted count is 180, ring 193. New compute circuits are on top; existing bottom-side components remain.
 
 U17/U18/U19 are separately purchased wired-module assemblies, excluded from pick-and-place and fitted BOM counts. Use main-control-modules.csv and Integration-guide.md. Native module courtyards cover board-level solder lands; elevated body envelopes are checked in the installation study. Module body positions are not native mating-land patterns. Provide independent supports.
 
@@ -73,3 +73,11 @@ Q2 IRF4905: gate/drain/source pins 1/2/3; live drain tab. Q1/Q3 BC817: base/emit
 J41 starts open. Both lands are positive 5 V rails; neither is ground. Fit the removable current-rated service link after bench rail checks. The main still needs the specified filled/capped 30 bridge thermal vias. No additional via-in-pad process is required by the integrated compute circuits.
 
 CAD includes an open frame 2 mm insulating module tray, four 25 mm main-to-tray spacers and 4 mm under-module clearance. Fit module attachments from actual parts; the tray blank is not a certified module screw pattern. Inspect all fastener, cooler, connector, cable and solder clearances before power. No purchase or order has been placed.
+
+## Kicker and roller assembly additions
+
+U25 TPS54202DDCR uses the TI DDC0006A recommended land dimensions (1.1 x 0.6 mm pads at X +/-1.35 mm, 0.95 mm pitch), not a generic unverified SOT-23-6. L1 is SRP7050TA-220M with manufacturer recommended 2.95 x 3.5 mm pads, 2.5 mm gap. Do not substitute only by package name. U27/U28 must be LTC6993-1 non-retriggerable variants; SET resistors are 0.1%. U29 DCT has CLK pin 1, D pin 2. U31/U32 SN74LVC1G11 ground is pin 2, output pin 4. U34 SN74LVC1G08 is two-input: inputs 1/2, ground 3, output 4, VCC 5. U30 inverter input is pin 2, pin 1 NC.
+
+D11 SMBJ10A and D13 SMBJ13A cathodes face their positive rails. D12 SS24 cathode is Coil A. C54 is a TOP-side Rubycon 100 uF/35 V can, positive pad 1; allow 13 mm body height. New coil/timing/logic parts are predominantly bottom-side: placement.csv is authoritative. U9.16 connects 3.3 V for PWM mode and must use this release firmware. Main has 180 fitted parts, line 193, total 746 for two robots.
+
+Use the updated front-relieved carrier and 48 mm ring supports. Ball-actuation CAD is a packaging study with unqualified brackets/pulley hubs/plunger linkage. PCB first-article fabrication can proceed after assembler DFM review; completed-robot/production readiness still requires physical acceptance.
