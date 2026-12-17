@@ -1,0 +1,19 @@
+Fastener,Per robot,Two robots or shared total,Use
+M3x20 socket,4,8,2 motor mounts +2 cage clamps
+M3x16 socket,3,6,2 bearing-frame mounts +1 clevis pin
+M3x25 socket,2,4,Bearing split clamps
+M3x14 socket,2,4,Shared coil/pivot mounts
+M3x10 socket,1,2,Third coil mount
+M3x45 socket,1,2,Motor guard
+M3x30 socket,1,2,Roller guard: head<=5.5OD x1.3high
+M3x12 socket,1,2,Input follower
+M3x8 socket,1,2,Output follower
+M3 standard nut,14,28,<=6OD x2.4; exclude follower thin nuts
+M3 DIN439 thin nut,2,4,<=6OD x1.8; two followers
+M3x4 grub,4,8,Guide rod retention
+M3x2 grub,2,4,Core retention; collar/pulley screws supplied separately
+M2.5 nut,1,2,<=5.8OD x2; custom shoulder pin
+M2.5 washer,1,2,<=6OD x0.5
+M3x40 mould bolt,0,4,4 total shared mould hardware
+M3 mould nut,0,4,4 total shared mould hardware
+3mm access plug,0,2,2 total shared mould sealing tools

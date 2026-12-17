@@ -1,0 +1,923 @@
+{
+  "fixed": [
+    "carrier",
+    "main_pcb",
+    "line_pcb",
+    "drive_0",
+    "drive_1",
+    "drive_2",
+    "drive_3",
+    "ring_support_0",
+    "ring_support_1",
+    "ring_support_2",
+    "main_support_0",
+    "main_support_1",
+    "main_support_2",
+    "main_support_3",
+    "main_controller",
+    "ring_controller",
+    "main_usb",
+    "ring_usb",
+    "module_tray",
+    "tray_support_0",
+    "tray_support_1",
+    "tray_support_2",
+    "tray_support_3",
+    "solenoid_body",
+    "solenoid_rear",
+    "solenoid_cradle",
+    "coil_strap_0",
+    "coil_strap_1",
+    "strap_lock_0",
+    "strap_lock_1",
+    "roller_shaft",
+    "shaft_spacer_0",
+    "shaft_spacer_1",
+    "roller_bearing_0",
+    "roller_bearing_1",
+    "shaft_collar_0",
+    "shaft_collar_1",
+    "bearing_mount_right",
+    "bearing_mount_left",
+    "core_0",
+    "silicone_0",
+    "dribbler_motor",
+    "motor_output",
+    "motor_pulley",
+    "roller_pulley",
+    "belt",
+    "motor_clamp_0",
+    "motor_clamp_1",
+    "belt_guard",
+    "guard_spacer_motor",
+    "guard_spacer_roller",
+    "kicker_guide_0",
+    "kicker_guide_1",
+    "stop_pad_0",
+    "stop_pad_1",
+    "pivot_mount",
+    "pivot_base_spacer_0",
+    "pivot_base_spacer_1",
+    "pivot_pin",
+    "pivot_washer_0",
+    "pivot_washer_1",
+    "pivot_top_washer",
+    "pivot_locknut",
+    "beam_bracket_0",
+    "beam_head_0",
+    "beam_bracket_1",
+    "beam_head_1",
+    "motor_mount_bolt_0",
+    "motor_mount_bolt_1",
+    "bearing_mount_bolt_0",
+    "bearing_mount_bolt_1",
+    "bearing_clamp_bolt_0",
+    "bearing_clamp_bolt_1",
+    "motor_clamp_bolt_0",
+    "motor_clamp_bolt_1",
+    "coil_pivot_bolt_0",
+    "coil_pivot_bolt_1",
+    "coil_mount_bolt",
+    "guard_bolt_motor",
+    "guard_bolt_roller",
+    "route_coil",
+    "route_coil_tail_0",
+    "route_coil_tail_1",
+    "route_motor",
+    "route_motor_tail_0",
+    "route_motor_tail_1",
+    "route_motor_tail_2",
+    "route_motor_tail_3",
+    "route_motor_tail_4",
+    "route_motor_tail_5"
+  ],
+  "moving": [
+    "bellcrank",
+    "kicker_carriage",
+    "clevis_coupler",
+    "plunger",
+    "clevis_pin",
+    "input_follower",
+    "input_pin",
+    "output_pin",
+    "rear_plunger",
+    "output_follower"
+  ],
+  "mating_pairs": [
+    [
+      "bearing_clamp_bolt_0",
+      "bearing_mount_right"
+    ],
+    [
+      "bearing_clamp_bolt_1",
+      "bearing_mount_left"
+    ],
+    [
+      "bearing_mount_bolt_0",
+      "bearing_mount_right"
+    ],
+    [
+      "bearing_mount_bolt_0",
+      "carrier"
+    ],
+    [
+      "bearing_mount_bolt_1",
+      "bearing_mount_left"
+    ],
+    [
+      "bearing_mount_bolt_1",
+      "carrier"
+    ],
+    [
+      "bearing_mount_left",
+      "carrier"
+    ],
+    [
+      "bearing_mount_left",
+      "guard_bolt_roller"
+    ],
+    [
+      "bearing_mount_left",
+      "guard_spacer_roller"
+    ],
+    [
+      "bearing_mount_left",
+      "kicker_carriage"
+    ],
+    [
+      "bearing_mount_left",
+      "kicker_guide_1"
+    ],
+    [
+      "bearing_mount_left",
+      "roller_bearing_1"
+    ],
+    [
+      "bearing_mount_right",
+      "carrier"
+    ],
+    [
+      "bearing_mount_right",
+      "kicker_carriage"
+    ],
+    [
+      "bearing_mount_right",
+      "kicker_guide_0"
+    ],
+    [
+      "bearing_mount_right",
+      "roller_bearing_0"
+    ],
+    [
+      "belt",
+      "motor_pulley"
+    ],
+    [
+      "belt",
+      "roller_pulley"
+    ],
+    [
+      "belt_guard",
+      "guard_bolt_motor"
+    ],
+    [
+      "belt_guard",
+      "guard_bolt_roller"
+    ],
+    [
+      "belt_guard",
+      "guard_spacer_motor"
+    ],
+    [
+      "belt_guard",
+      "guard_spacer_roller"
+    ],
+    [
+      "carrier",
+      "coil_mount_bolt"
+    ],
+    [
+      "carrier",
+      "coil_pivot_bolt_0"
+    ],
+    [
+      "carrier",
+      "coil_pivot_bolt_1"
+    ],
+    [
+      "carrier",
+      "main_support_0"
+    ],
+    [
+      "carrier",
+      "main_support_1"
+    ],
+    [
+      "carrier",
+      "main_support_2"
+    ],
+    [
+      "carrier",
+      "main_support_3"
+    ],
+    [
+      "carrier",
+      "motor_clamp_0"
+    ],
+    [
+      "carrier",
+      "motor_clamp_1"
+    ],
+    [
+      "carrier",
+      "motor_mount_bolt_0"
+    ],
+    [
+      "carrier",
+      "motor_mount_bolt_1"
+    ],
+    [
+      "carrier",
+      "pivot_mount"
+    ],
+    [
+      "carrier",
+      "ring_support_0"
+    ],
+    [
+      "carrier",
+      "ring_support_1"
+    ],
+    [
+      "carrier",
+      "ring_support_2"
+    ],
+    [
+      "carrier",
+      "solenoid_cradle"
+    ],
+    [
+      "clevis_coupler",
+      "clevis_pin"
+    ],
+    [
+      "clevis_coupler",
+      "input_follower"
+    ],
+    [
+      "clevis_coupler",
+      "input_pin"
+    ],
+    [
+      "clevis_coupler",
+      "plunger"
+    ],
+    [
+      "clevis_pin",
+      "input_follower"
+    ],
+    [
+      "clevis_pin",
+      "input_pin"
+    ],
+    [
+      "clevis_pin",
+      "plunger"
+    ],
+    [
+      "coil_mount_bolt",
+      "solenoid_cradle"
+    ],
+    [
+      "coil_pivot_bolt_0",
+      "pivot_base_spacer_0"
+    ],
+    [
+      "coil_pivot_bolt_0",
+      "pivot_mount"
+    ],
+    [
+      "coil_pivot_bolt_0",
+      "solenoid_cradle"
+    ],
+    [
+      "coil_pivot_bolt_1",
+      "pivot_base_spacer_1"
+    ],
+    [
+      "coil_pivot_bolt_1",
+      "pivot_mount"
+    ],
+    [
+      "coil_pivot_bolt_1",
+      "solenoid_cradle"
+    ],
+    [
+      "coil_strap_0",
+      "coil_strap_1"
+    ],
+    [
+      "coil_strap_0",
+      "solenoid_body"
+    ],
+    [
+      "coil_strap_0",
+      "solenoid_cradle"
+    ],
+    [
+      "coil_strap_1",
+      "solenoid_body"
+    ],
+    [
+      "coil_strap_1",
+      "solenoid_cradle"
+    ],
+    [
+      "core_0",
+      "roller_bearing_0"
+    ],
+    [
+      "core_0",
+      "roller_pulley"
+    ],
+    [
+      "core_0",
+      "roller_shaft"
+    ],
+    [
+      "core_0",
+      "shaft_collar_0"
+    ],
+    [
+      "core_0",
+      "silicone_0"
+    ],
+    [
+      "dribbler_motor",
+      "motor_clamp_0"
+    ],
+    [
+      "dribbler_motor",
+      "motor_clamp_1"
+    ],
+    [
+      "dribbler_motor",
+      "motor_output"
+    ],
+    [
+      "dribbler_motor",
+      "motor_pulley"
+    ],
+    [
+      "guard_bolt_motor",
+      "guard_spacer_motor"
+    ],
+    [
+      "guard_bolt_motor",
+      "motor_clamp_1"
+    ],
+    [
+      "guard_bolt_roller",
+      "guard_spacer_roller"
+    ],
+    [
+      "guard_spacer_motor",
+      "guard_spacer_roller"
+    ],
+    [
+      "guard_spacer_motor",
+      "motor_clamp_1"
+    ],
+    [
+      "input_follower",
+      "input_pin"
+    ],
+    [
+      "input_follower",
+      "plunger"
+    ],
+    [
+      "input_pin",
+      "plunger"
+    ],
+    [
+      "kicker_carriage",
+      "kicker_guide_0"
+    ],
+    [
+      "kicker_carriage",
+      "kicker_guide_1"
+    ],
+    [
+      "kicker_carriage",
+      "output_follower"
+    ],
+    [
+      "kicker_carriage",
+      "output_pin"
+    ],
+    [
+      "main_controller",
+      "main_usb"
+    ],
+    [
+      "motor_clamp_0",
+      "motor_clamp_1"
+    ],
+    [
+      "motor_clamp_0",
+      "motor_clamp_bolt_0"
+    ],
+    [
+      "motor_clamp_0",
+      "motor_mount_bolt_0"
+    ],
+    [
+      "motor_clamp_0",
+      "motor_output"
+    ],
+    [
+      "motor_clamp_0",
+      "motor_pulley"
+    ],
+    [
+      "motor_clamp_1",
+      "motor_clamp_bolt_1"
+    ],
+    [
+      "motor_clamp_1",
+      "motor_mount_bolt_1"
+    ],
+    [
+      "motor_clamp_1",
+      "motor_output"
+    ],
+    [
+      "motor_clamp_1",
+      "motor_pulley"
+    ],
+    [
+      "motor_output",
+      "motor_pulley"
+    ],
+    [
+      "motor_pulley",
+      "roller_pulley"
+    ],
+    [
+      "output_follower",
+      "output_pin"
+    ],
+    [
+      "pivot_locknut",
+      "pivot_mount"
+    ],
+    [
+      "pivot_locknut",
+      "pivot_pin"
+    ],
+    [
+      "pivot_locknut",
+      "pivot_top_washer"
+    ],
+    [
+      "pivot_mount",
+      "pivot_pin"
+    ],
+    [
+      "pivot_mount",
+      "pivot_top_washer"
+    ],
+    [
+      "pivot_pin",
+      "pivot_top_washer"
+    ],
+    [
+      "pivot_pin",
+      "pivot_washer_0"
+    ],
+    [
+      "pivot_pin",
+      "pivot_washer_1"
+    ],
+    [
+      "pivot_washer_0",
+      "pivot_washer_1"
+    ],
+    [
+      "plunger",
+      "solenoid_body"
+    ],
+    [
+      "plunger",
+      "solenoid_rear"
+    ],
+    [
+      "rear_plunger",
+      "solenoid_body"
+    ],
+    [
+      "rear_plunger",
+      "solenoid_rear"
+    ],
+    [
+      "ring_controller",
+      "ring_usb"
+    ],
+    [
+      "roller_bearing_0",
+      "roller_pulley"
+    ],
+    [
+      "roller_bearing_0",
+      "roller_shaft"
+    ],
+    [
+      "roller_bearing_0",
+      "shaft_collar_0"
+    ],
+    [
+      "roller_bearing_1",
+      "roller_pulley"
+    ],
+    [
+      "roller_bearing_1",
+      "roller_shaft"
+    ],
+    [
+      "roller_bearing_1",
+      "shaft_collar_1"
+    ],
+    [
+      "roller_pulley",
+      "roller_shaft"
+    ],
+    [
+      "roller_pulley",
+      "shaft_collar_0"
+    ],
+    [
+      "roller_pulley",
+      "shaft_collar_1"
+    ],
+    [
+      "roller_shaft",
+      "shaft_collar_0"
+    ],
+    [
+      "roller_shaft",
+      "shaft_collar_1"
+    ],
+    [
+      "route_coil",
+      "route_coil_tail_0"
+    ],
+    [
+      "route_coil",
+      "route_coil_tail_1"
+    ],
+    [
+      "route_coil",
+      "route_motor"
+    ],
+    [
+      "route_coil",
+      "route_motor_tail_0"
+    ],
+    [
+      "route_coil",
+      "route_motor_tail_1"
+    ],
+    [
+      "route_coil",
+      "route_motor_tail_2"
+    ],
+    [
+      "route_coil",
+      "route_motor_tail_3"
+    ],
+    [
+      "route_coil",
+      "route_motor_tail_4"
+    ],
+    [
+      "route_coil",
+      "route_motor_tail_5"
+    ],
+    [
+      "route_coil_tail_0",
+      "route_coil_tail_1"
+    ],
+    [
+      "route_coil_tail_0",
+      "route_motor"
+    ],
+    [
+      "route_coil_tail_0",
+      "route_motor_tail_0"
+    ],
+    [
+      "route_coil_tail_0",
+      "route_motor_tail_1"
+    ],
+    [
+      "route_coil_tail_0",
+      "route_motor_tail_2"
+    ],
+    [
+      "route_coil_tail_0",
+      "route_motor_tail_3"
+    ],
+    [
+      "route_coil_tail_0",
+      "route_motor_tail_4"
+    ],
+    [
+      "route_coil_tail_0",
+      "route_motor_tail_5"
+    ],
+    [
+      "route_coil_tail_1",
+      "route_motor"
+    ],
+    [
+      "route_coil_tail_1",
+      "route_motor_tail_0"
+    ],
+    [
+      "route_coil_tail_1",
+      "route_motor_tail_1"
+    ],
+    [
+      "route_coil_tail_1",
+      "route_motor_tail_2"
+    ],
+    [
+      "route_coil_tail_1",
+      "route_motor_tail_3"
+    ],
+    [
+      "route_coil_tail_1",
+      "route_motor_tail_4"
+    ],
+    [
+      "route_coil_tail_1",
+      "route_motor_tail_5"
+    ],
+    [
+      "route_motor",
+      "route_motor_tail_0"
+    ],
+    [
+      "route_motor",
+      "route_motor_tail_1"
+    ],
+    [
+      "route_motor",
+      "route_motor_tail_2"
+    ],
+    [
+      "route_motor",
+      "route_motor_tail_3"
+    ],
+    [
+      "route_motor",
+      "route_motor_tail_4"
+    ],
+    [
+      "route_motor",
+      "route_motor_tail_5"
+    ],
+    [
+      "route_motor_tail_0",
+      "route_motor_tail_1"
+    ],
+    [
+      "route_motor_tail_0",
+      "route_motor_tail_2"
+    ],
+    [
+      "route_motor_tail_0",
+      "route_motor_tail_3"
+    ],
+    [
+      "route_motor_tail_0",
+      "route_motor_tail_4"
+    ],
+    [
+      "route_motor_tail_0",
+      "route_motor_tail_5"
+    ],
+    [
+      "route_motor_tail_1",
+      "route_motor_tail_2"
+    ],
+    [
+      "route_motor_tail_1",
+      "route_motor_tail_3"
+    ],
+    [
+      "route_motor_tail_1",
+      "route_motor_tail_4"
+    ],
+    [
+      "route_motor_tail_1",
+      "route_motor_tail_5"
+    ],
+    [
+      "route_motor_tail_2",
+      "route_motor_tail_3"
+    ],
+    [
+      "route_motor_tail_2",
+      "route_motor_tail_4"
+    ],
+    [
+      "route_motor_tail_2",
+      "route_motor_tail_5"
+    ],
+    [
+      "route_motor_tail_3",
+      "route_motor_tail_4"
+    ],
+    [
+      "route_motor_tail_3",
+      "route_motor_tail_5"
+    ],
+    [
+      "route_motor_tail_4",
+      "route_motor_tail_5"
+    ],
+    [
+      "solenoid_body",
+      "solenoid_cradle"
+    ],
+    [
+      "solenoid_body",
+      "solenoid_rear"
+    ]
+  ],
+  "hashes": {
+    "cad/mechanism/check-beam_bracket_0.step": "daac5d1a263f251d9562ca337f797b0fec93aeca8738057a6a0db37fa0692ab5",
+    "cad/mechanism/check-beam_bracket_1.step": "d899048ac5dd6bf69163060d9d38ac29f798f40d6fe2d83097fe1e1cb44a8a86",
+    "cad/mechanism/check-beam_head_0.step": "fa9ab29d9471e312018f46de6f2f6a97d08db2ae1aeda4bb948284555be442f7",
+    "cad/mechanism/check-beam_head_1.step": "ae6ce95e4321ac4ff903aece7340b44c983e514596c53c995822ea419f62a307",
+    "cad/mechanism/check-bearing_clamp_bolt_0.step": "907163b19432a896e628e44c8d67b7d2fe3417260c213b860adb1825780125eb",
+    "cad/mechanism/check-bearing_clamp_bolt_1.step": "ee387ca5245f5e4f17c31212d33f5e5ff74e877d3ae9b33397751301c2da7551",
+    "cad/mechanism/check-bearing_mount_bolt_0.step": "714f3f94b4668f5dc44d15b89ceacd4bf3e9e459635513cf70b0179b53dbe616",
+    "cad/mechanism/check-bearing_mount_bolt_1.step": "6a57a22343e1bc1f3429763b3df9845860a1dfe5c208b641f0900efc4e13f03c",
+    "cad/mechanism/check-bearing_mount_left.step": "f496b3bbbbcaf394d4973f667803255caf5fd1165776fb3ead75bb075c5276da",
+    "cad/mechanism/check-bearing_mount_right.step": "6bd1f9af938e7334e23d92aa78671c7d838b0267cd5cf69cec4f38326ac4737a",
+    "cad/mechanism/check-bellcrank.step": "cc930c05761319ccc9a6c01002b88f9488259b27fb5bd9cf56f3566215bf52fd",
+    "cad/mechanism/check-belt.step": "c850ee36e4e3a512998ff44d1bb5ddb92fc9457376fb6e21b567e39b8cce2d68",
+    "cad/mechanism/check-belt_guard.step": "93cdbee39f275caa20a871e838396de5b721719cf15ce9efd07a89b9a1914ab3",
+    "cad/mechanism/check-carrier.step": "a2fbf3ab89d50ab29a50c4d135a325c1e99b20ac0631eb4f37777609d356f2bb",
+    "cad/mechanism/check-clevis_coupler.step": "3f5608ef6f23b395b565e49fc769a5fed99ce0f1bce9e6446e8e5cb8056b196f",
+    "cad/mechanism/check-clevis_pin.step": "2c32537d5a18c54c0789b46765dfdda26dd64154cc904599486175f8a326502c",
+    "cad/mechanism/check-coil_mount_bolt.step": "e8743d08a22b8d5a6c80246d68235a0218829f47dfbea6bfd642f379359e94b3",
+    "cad/mechanism/check-coil_pivot_bolt_0.step": "b10becc98faf8ce5d6c2601b318dc028ef7b31fcb90071c5e6a57c218cfb772f",
+    "cad/mechanism/check-coil_pivot_bolt_1.step": "c469d51a47c5900af1778812d40ccd829d5a68260abc2273712ab12151cb844e",
+    "cad/mechanism/check-coil_strap_0.step": "b52495b223aea95876209509f70f9aabe8ed32aa70f088fb745fa34d16b29de4",
+    "cad/mechanism/check-coil_strap_1.step": "7f8f700ba76c14902ec06548e468806f905d1cf2dc412486841dbc12ccf8fabe",
+    "cad/mechanism/check-core_0.step": "be98c6fa53869b791c75615a8ea9a54fd44cad2120fa5f5c5fb73ecde0bcbbd2",
+    "cad/mechanism/check-dribbler_motor.step": "5648ef25e4ad342b9403fd5a531c33f8ae7e42ba9ac042f9e24fde1185ed24d9",
+    "cad/mechanism/check-drive_0.step": "15a687fdfed43567250c58796663469de5070f7215f957c88a4fc2d6309038e7",
+    "cad/mechanism/check-drive_1.step": "949b4ce9360457264aee0af8423a33f6acd53698dc6b7ac4f1024975cc1b23f4",
+    "cad/mechanism/check-drive_2.step": "9b30769ce5797c78b8812218736f736d1d541e2f5c45333f3ee659950f96beea",
+    "cad/mechanism/check-drive_3.step": "29f202465f61ecaa87b40c42a4789a424431e0ec2d92dec994b4fac62aa8bd86",
+    "cad/mechanism/check-guard_bolt_motor.step": "52524a7b1b54bef90009216ea8133ff31428679ee0dd42025817cb35281b7907",
+    "cad/mechanism/check-guard_bolt_roller.step": "734e1d476cc4d5ebbedb731f96bf0f95547430cd9ade89794725a16fa22a60df",
+    "cad/mechanism/check-guard_spacer_motor.step": "8a9b2550981b0472b58c7a2b0df2bf1bd28808ee7dc9a98f5f045307a1a7f1fa",
+    "cad/mechanism/check-guard_spacer_roller.step": "cbd3365a3114d27a62b55a78c148b15a1b24f6117a0657ba22bece1ccbd8ea41",
+    "cad/mechanism/check-input_follower.step": "dfce68b04385b9b3ec491940a0d1cbac8bb2836af727870b3f132e4bc6207006",
+    "cad/mechanism/check-input_pin.step": "44436f0e5c462392e9a38e6ae318be23539dade2f4226f4b000e46c66934cf9a",
+    "cad/mechanism/check-kicker_carriage.step": "f63af6a1fb878cb1b211c7b344065345cba191b40530bdb1ac6c52c9ae180aeb",
+    "cad/mechanism/check-kicker_guide_0.step": "9daa009f8fa932fbeb9b806c028b103684b4cdab292f6f65321f1d776549df06",
+    "cad/mechanism/check-kicker_guide_1.step": "e4ecd61a7ebd1beea836338fc4cc374426e27814a8673153d499af73b898e05c",
+    "cad/mechanism/check-line_pcb.step": "2dd7904c90eb1457678443259abdf785fa62a450eba424ba08e22b37ed908685",
+    "cad/mechanism/check-main_controller.step": "80c3f223ba9d350c743646b2c185fd019a880ded0e633d9ebf6b602eb1d3730d",
+    "cad/mechanism/check-main_pcb.step": "6f9d79ea0bf0ae51b7aa26618b6f4586399c4659789e20708d68a51e19e77253",
+    "cad/mechanism/check-main_support_0.step": "132e6df97395c0bd6fd9c1171e9992b35b0b439be2db6b7fa24408007eb80838",
+    "cad/mechanism/check-main_support_1.step": "31f068020831832a0da6141c9e621df2574717baad4fdbd65bc74c0b9233f624",
+    "cad/mechanism/check-main_support_2.step": "35d78b4f1bc16f7466d3d06a01887dcf6f2924fca0a215765abca34ef6967dff",
+    "cad/mechanism/check-main_support_3.step": "b26b7df6ad2874083077e6139ec6af58f9dbe7be025bd96cc5bb823a9a51030f",
+    "cad/mechanism/check-main_usb.step": "c25109d7e8b8a5d31f08e8c738fdb968f3bbcab70d3f9d3b9f74e0d74d9d7d6b",
+    "cad/mechanism/check-module_tray.step": "d782c774bb52ffe51fe502a65894b15be2f6103615b5caa515ff1d4c3e19cc24",
+    "cad/mechanism/check-motor_clamp_0.step": "525dbb5426bf458abb19fbe11613cf37217a0e329ce4be7ba70e2ed369146169",
+    "cad/mechanism/check-motor_clamp_1.step": "a2bc84256324408c7d5ccab50b345bbaea8662d1db1b9a35acc7a47ef951b847",
+    "cad/mechanism/check-motor_clamp_bolt_0.step": "4846fad89ff14ade25f3a56900fa20783c9dbf2e2328f284cd21043215d56c73",
+    "cad/mechanism/check-motor_clamp_bolt_1.step": "79c5fc75b0a53160429925324792c9101e0a632fedb8f73e603dd4f89ad5f7a7",
+    "cad/mechanism/check-motor_mount_bolt_0.step": "bfe5c2af5f468f72387c2860fac6fb74000343b26cebca7ca7243ff5c27e92ac",
+    "cad/mechanism/check-motor_mount_bolt_1.step": "27e6f94b8cc1baff5e345fa6562881139800121cdf269fb2a69406e46436751e",
+    "cad/mechanism/check-motor_output.step": "4d6355b5e25829cc636462340ff6edd20e97d8d2ceebb1223a4eb7ef804f12ff",
+    "cad/mechanism/check-motor_pulley.step": "d7c5ca0c16ebcb8f48b6cf3090ce7c9cd7e5bfb81bf474d00e455d45a4f36e06",
+    "cad/mechanism/check-output_follower.step": "5d2e7d0848617dac60fa437a248167c1093b578e8ffa5b0f77800e90eeca45f6",
+    "cad/mechanism/check-output_pin.step": "b17654d83703d309207330ddd38d9c150ba57451f09adc1c7a6596fc0671b4ca",
+    "cad/mechanism/check-pivot_base_spacer_0.step": "bb6193a19dabeaa74712fdc96bea6d7bf63a484e6b3bc045d3a5680081d27c39",
+    "cad/mechanism/check-pivot_base_spacer_1.step": "97c52cd3a1be7d33e96516741d93952b24166a28bb9fab7ff18658b35ea421a0",
+    "cad/mechanism/check-pivot_locknut.step": "c777fb8c3b9cc813abf98f5b896c0bae89cd4cb260b56a2fba1a4da85b65a3b1",
+    "cad/mechanism/check-pivot_mount.step": "023ed62bd8a259eaa73a0c344e236de74c6f601536ddc799d359c295a5bff165",
+    "cad/mechanism/check-pivot_pin.step": "450e8ce38476fedb89a432fe7d12837102588ee683a8a56a60bdc30e18060306",
+    "cad/mechanism/check-pivot_top_washer.step": "01a92988f8d0e06088a707dbd32edea43109397be570890981540560fd026a31",
+    "cad/mechanism/check-pivot_washer_0.step": "91b4ee8a1faa01121a2b97e0a54a310849a34c748e13fda3c66703bf9ccdd0ff",
+    "cad/mechanism/check-pivot_washer_1.step": "072942723c5d4a2c97d2ca13c7ef97fbe883c47eca3fe963ff7b4fe42479c1e8",
+    "cad/mechanism/check-plunger.step": "0a1d7dcde61b24eee70949df052e99c047d198a45e24dd244c9cafba8f2f2aa4",
+    "cad/mechanism/check-rear_plunger.step": "7cb88eb1d5831802ad388b403b6270d011cd90383ffb8459c36d168de7cf6240",
+    "cad/mechanism/check-ring_controller.step": "a280379ca45199508a0f60f79668b2891589ad1fb96733a87a943cc657c2cce2",
+    "cad/mechanism/check-ring_support_0.step": "90f0004c081575d1c289e9bc1d6486951a1bfc79a1e737a8835e32430d181eba",
+    "cad/mechanism/check-ring_support_1.step": "d95cab1d26e7e1963ad542dce300a900af0dbbdb4d1d78c48409f1afa94aec8e",
+    "cad/mechanism/check-ring_support_2.step": "d1cec82bf0b8298c9214ff69901cfc8640f0124ac5f99599b468b2c169c6d35c",
+    "cad/mechanism/check-ring_usb.step": "4e554c2b59a442d73f8b62abb04a62a1ccf64b2fe7c01e9e91239278ef434208",
+    "cad/mechanism/check-roller_bearing_0.step": "efffe84bef08cf1d9152e8270a6879717d86fa0ce347c0484407fa88b3ee4950",
+    "cad/mechanism/check-roller_bearing_1.step": "ce9b6f5177df1cd78ab10a6f3f509f8c4b3cb255773c5a3f2f0b3955ae1d1e6e",
+    "cad/mechanism/check-roller_pulley.step": "45d70c7d5c04e45cd80b9d1ffa3324f26d766215173fa5b910e9483b448c9291",
+    "cad/mechanism/check-roller_shaft.step": "d1a2ab227d99b07b3cf188e27c52bbf28a3334ea72e2d8923a7249fab7945330",
+    "cad/mechanism/check-route_coil.step": "0a2d32978dab7c46245d9b5ddde34491fe4186f51f080b73285b0fef52a5ffb5",
+    "cad/mechanism/check-route_coil_tail_0.step": "2b1a6310ce2294206d72fb3145e750af9476f16fda9363ad8d49d31aee559a71",
+    "cad/mechanism/check-route_coil_tail_1.step": "d385d1f86219972dade55559475020d80903ef08113f70e7e3c90c663739f330",
+    "cad/mechanism/check-route_motor.step": "f8c961198ee0361325b06238ed41488912a3b4a04155cc1b6a199893bfda0c2c",
+    "cad/mechanism/check-route_motor_tail_0.step": "027a7fc53e528c8abc9913aa6b9c714228ad0ca1f9b71e309a3590fe99c7fd0f",
+    "cad/mechanism/check-route_motor_tail_1.step": "60325d895f1c1531bb02e10d331e58ae7ce86dade51f993c98cf9e3aac713b86",
+    "cad/mechanism/check-route_motor_tail_2.step": "f0dfd7ae7d4dd6cb000ef67cbc68ab5b45a3ee590f90e668a7691a47739ccbda",
+    "cad/mechanism/check-route_motor_tail_3.step": "b54c9e7da2f37910e8347c0ba0af3e76973628a343da9502e7fcc13bf3ccf45e",
+    "cad/mechanism/check-route_motor_tail_4.step": "2959d29f013d5598231fe1db43e3948433ac461f8391db2e078bc102c557710d",
+    "cad/mechanism/check-route_motor_tail_5.step": "4a3b9a40074adc16aa85c82d67d72686565d712118d2c5720587b460a9398918",
+    "cad/mechanism/check-shaft_collar_0.step": "478d1ecd885e7ee29447e9ba68556100fee14b615118022bd2792604cf45386f",
+    "cad/mechanism/check-shaft_collar_1.step": "e582cfa8ebb368e76d4c5750c4188b81cacc3fd2961209275fc46c7a869339da",
+    "cad/mechanism/check-shaft_spacer_0.step": "ac7ec3e8609b6f2d0714292d98efab125e34722f327bae813fe8aaa7981a14f8",
+    "cad/mechanism/check-shaft_spacer_1.step": "6b097c617169dfbfbf4a93f7ad25957e3728e249c801978658ecf1600fcefb47",
+    "cad/mechanism/check-silicone_0.step": "67ea2a6eca30283865ee8a2d852ef078a8aa4bedc62b4a4d1570d5c200d03e6f",
+    "cad/mechanism/check-solenoid_body.step": "8444e329f25450482b7b7cb4603097decaddb1eb1699e59a7f0238c428a8cd8d",
+    "cad/mechanism/check-solenoid_cradle.step": "427e43acb4d69f0efc3f3d2dd11abea6687e37859f1fef4fda0cb11bc1419038",
+    "cad/mechanism/check-solenoid_rear.step": "6ee764cf114b2d0503e109cd2f5cf36cac0d241d8989521a87edced48221619c",
+    "cad/mechanism/check-stop_pad_0.step": "0d96d693f228f5f240204e865a273142f05875da16962614a340be29abe42249",
+    "cad/mechanism/check-stop_pad_1.step": "676bb1fd48a9f98998c3e087d86515b0359cbfc139228e1eea1eaa28cee3f4b2",
+    "cad/mechanism/check-strap_lock_0.step": "d2717fba2555a5fbfa22086ecc182b96a18fa7e0b9f13263b1c18e300d456637",
+    "cad/mechanism/check-strap_lock_1.step": "527034a61f6f6019ed0d606d6dc4eb53935da6e26bcdeac393a022eb328de808",
+    "cad/mechanism/check-tray_support_0.step": "9c5d9b7eafb8a7124dd9f800d9b758df271ef5a4813c157a5ca86cbeebe41064",
+    "cad/mechanism/check-tray_support_1.step": "226134bdf8757da0a97ad7f122b33772d88ad8a9f4f5c9def5bd02e3234a5c5e",
+    "cad/mechanism/check-tray_support_2.step": "6486f6ca2a227818a8af6e30eecf0d0b83c222c3fb5885036e1f133446b06dc4",
+    "cad/mechanism/check-tray_support_3.step": "5836a30bb77d9c4cce36df0143d14c4da0583557799ff069f5f346e6952b88d6",
+    "checks/mechanism-parameters.json": "40e7882b3c8b7010f33128d3139723aadc89694854a19b17d42c330f3cef86c3",
+    "cad/mechanism/source/generate.py": "9aae769e5b42666e2ae8aa178c63b26549a352a14d913b72f6e3e583ab0b5b8b",
+    "cad/mechanism/source/geometry.py": "a655f86bbff100aebdd805dce2794b53e9c8326d0daed74e09575126edfc7015",
+    "cad/mechanism/carrier.dxf": "e801f3a26bd55ee1ceb7599ccbcb3d06661642ae08bbbc5edd928e2d54cfc432",
+    "cad/mechanism/carrier.step": "b8d4c9345534a1c96f4375b23b3fff927f76ed630271670dc074717f2c27d18f",
+    "cad/mechanism/carrier.stl": "1bdb26751f87635b9c8a2718816f57906a5ec001361b9fd8ae9b93184a56c460",
+    "cad/mechanism/solenoid_cradle.step": "3413a15251e5743e662e6e79cd2b8d112cdcca03f742089cbd80537f352d5b66",
+    "cad/mechanism/solenoid_cradle.stl": "437b4d1973f36a6727226c6f583e9e7174c7f9ccaaedb690a64f321aab294d56",
+    "cad/mechanism/bearing_mount_right.step": "b59329b3a3616d49766ebd32e140ea73a5654aa361212d7f221c66c0e737016a",
+    "cad/mechanism/bearing_mount_right.stl": "08b0dc6743ba42063ad1d21e265fb37eced6f77a0d57e2961192175824aaa531",
+    "cad/mechanism/bearing_mount_left.step": "ee791847100d5d281dfe950e992b706addb246f94ade9a6fe912ab0eea35c3b9",
+    "cad/mechanism/bearing_mount_left.stl": "fae5c0a588bf0b2f3b3abbd2557a58f8b7abc86bb6d33c6e4a1cbf1a41e9ca48",
+    "cad/mechanism/roller_core.step": "06e0547132861fc517368ae33b48f05fbe15492f9c933c155371a6d54e0e784e",
+    "cad/mechanism/roller_core.stl": "be146fd6703793882b1d45fe2c201c12b30f32ded97021acc4d4c7a05a6b3b12",
+    "cad/mechanism/motor_clamp_0.step": "f6967c64ceb5206fd708d73e4296d9d29293a36140b99c7c5d27e3352dbcea4b",
+    "cad/mechanism/motor_clamp_0.stl": "8d48a7ea7f47927ab40a04c88b2e2e37ea7069e38e228170f0a9dccee3d773f0",
+    "cad/mechanism/motor_clamp_1.step": "2988ea4b14ff71e17ffcb852b14b12bb7b3ff32a78f20526a21171f34dffbd36",
+    "cad/mechanism/motor_clamp_1.stl": "1490d11d945e1be489f3ac8b5ed6b5fd26d3bd9d64ae0c141778b35dc2b0daef",
+    "cad/mechanism/belt_guard.step": "79bd4a8a3185c669223c9da6452c3cbbea8d1df4161325c20e03cc66b37d806a",
+    "cad/mechanism/belt_guard.stl": "1040f4f3a66c6b404e92d6970e9bfc474cf3ee8d85ad49087c7bbc9a3f4c5325",
+    "cad/mechanism/kicker_carriage.step": "835a1ee67b88d6f1fd027d5884d235a4651e572472bda95db8dceebcb4454e99",
+    "cad/mechanism/kicker_carriage.stl": "7a243e5e308f57a3cb281e12fd5c86ae3699a4f6fb6a6f4367573126ea628612",
+    "cad/mechanism/bellcrank.dxf": "73f68e284d5292716dada0696fe9496c45c273411ef97df2f03e93a01fb97361",
+    "cad/mechanism/bellcrank.step": "6491df68cdd6a66a411fb1c86007637cf5b592e3897942d2cb36eaa4f19e0035",
+    "cad/mechanism/bellcrank.stl": "505a3e581783aace4ea086ab517ed095179c21c9ff5750b28108967c282484aa",
+    "cad/mechanism/pivot_mount.step": "0c7b9fdcbf92c02b2b3bf887830b911eed843347bf0d8003c293173a885769b5",
+    "cad/mechanism/pivot_mount.stl": "75706434a75fa22a34ff70883974896c5c88fb677a3e3623c3e4b7e623e4053c",
+    "cad/mechanism/clevis_coupler.step": "2d7e38ebe231ba9c50c9efda5f27820b9d879287709f508a2f2017f6ab9e69d8",
+    "cad/mechanism/clevis_coupler.stl": "cfbaf928c6fb378e411912589d807256e2867a45eef5e02f86ff4cb51885d1ee",
+    "cad/mechanism/beam_bracket_0.step": "2c6216cd6bf694e51455208dd96ea24d1b621882db6628e189ff5e1cf8b684b1",
+    "cad/mechanism/beam_bracket_0.stl": "301700716fe7e613329d9b3acb16767cf56ba48beca68c3571b4e616e3499f38",
+    "cad/mechanism/beam_bracket_1.step": "c1f5f7fb4d6458a6162be3cb7fa27cd896e86cb20401c87becf448572f3a13ed",
+    "cad/mechanism/beam_bracket_1.stl": "52a38cfc7b637f3315ca95fd0755d52decc7843341f5c8da0f2e4d4245b57e95",
+    "cad/mechanism/roller_mould_0.step": "dca4d6bd28c1ccc53101dbfd74554609143e0747830fc39a07406c36be6b847d",
+    "cad/mechanism/roller_mould_0.stl": "520fb41ec643314cd1dcc7e637f603ffcbc861cde7e23f5d9d8883b00419a169",
+    "cad/mechanism/roller_mould_1.step": "89691ebfdaec1c82cec7a25ef8bbfd837a7616401c47cee33dba65b9bcb3f3af",
+    "cad/mechanism/roller_mould_1.stl": "cc15d2e18182cb436384689c798926f37dc6b601b8a1a75a701e582635a9eac6",
+    "cad/mechanism/roller_shaft.step": "6380a284b83cda4080f91902450d7e1ec45ec4aa3d2e687c0cc72b2790dbd10c",
+    "cad/mechanism/roller_shaft.stl": "44a2410db23553be084a19576a4cbdbd01af028d61007e1cbe9614b2f6320bfb",
+    "cad/mechanism/pivot_pin.step": "a20d75257cc7f49c8af46ce8dcecc7ae5c5f123e7fc136388352c426dc664a7d",
+    "cad/mechanism/pivot_pin.stl": "eadf22a2071af5942e9ad61c723da48ca44773a066a19ea6092ba3c5b7b3cdc8",
+    "cad/mechanism/shaft_spacer_0.step": "a5951d497f9286e030edbd4c9afd98766a24eb4011d977155f521478e6fc8ddf",
+    "cad/mechanism/shaft_spacer_0.stl": "01dfc12f424416304c1b7e5d03cf0e3487773fe8415cc41516fd82ac5a57c095",
+    "cad/mechanism/shaft_spacer_1.step": "34d96e063a178543656cfcbaab639d17c464674416058f9364ed313842ad4066",
+    "cad/mechanism/shaft_spacer_1.stl": "ceb34f5b804f05deed0cfaf873b1c516bdabc80dfc8d4f2bf0862935c8892163",
+    "cad/mechanism/guard_spacer_motor.step": "3f876bce2868c7919b5e7916e3322ab7f2139815bc9d00c38a0080e112257c0c",
+    "cad/mechanism/guard_spacer_motor.stl": "2d254fc455a3576e83c3bef0e609eabf76e1994fce813280f673d8ca56d5ada8",
+    "cad/mechanism/guard_spacer_roller.step": "075acf9506f2854dfbfbed49b95d17253fd90302268feb58ec31a45ba10fd4bf",
+    "cad/mechanism/guard_spacer_roller.stl": "faddffda851f50b8762d81b8d5ed492ae2539b4e10d880900c91e3727a4baf1d",
+    "cad/mechanism/pivot_base_spacer_0.step": "f81c88168b45ed16676d01eec9504279f11371e58c5b9552c079387bda9dfa1e",
+    "cad/mechanism/pivot_base_spacer_0.stl": "130175de1df6bdd2ab30cdc53aa18e0fbf6db936daefe992224ac22d9f1b2519",
+    "cad/mechanism/pivot_base_spacer_1.step": "3cd42814e1af2151cd81b293867ce978526cf5ee2e04a13547e07434d515bbee",
+    "cad/mechanism/pivot_base_spacer_1.stl": "7e87c797fdb554ed22135320cfd43f4475be003d5397bd865e9d4a607ca59c3f",
+    "cad/mechanism/pivot_washer_0.step": "cc889f946b70608510337d709e61f90fbc31a771592bd78a66e00daa939f0831",
+    "cad/mechanism/pivot_washer_0.stl": "e6663ec6d09b7a8563991652d8ed46f792fb1a2ff22851ca0793bd423579ae68",
+    "cad/mechanism/pivot_washer_1.step": "bb3249b4479116399a3c5aea4e6cd092cd9314bde17c16f12a0778e36d320f74",
+    "cad/mechanism/pivot_washer_1.stl": "7d339dace818d93e61696ad0d81ee8aa39b1d6c1fb2cde8493ded85a289e3b4a",
+    "cad/mechanism/follower_spacer_input.step": "c9ac7e0b744ab5886684fd0cf5476c73114f7684517f0511915a09618db32d39",
+    "cad/mechanism/follower_spacer_input.stl": "3432b4bd71edbfee1ec706e3ee92bb38962dc510583956d35f40c2a62b1f741b",
+    "cad/mechanism/follower_spacer_output.step": "0ffb51e6d100ffabdb2ad8e465f9edb2b9c04722f4ade055678e0ac2a1dc7f4b",
+    "cad/mechanism/follower_spacer_output.stl": "c0edf3e0336575d1cd8475ea4c08343608dfa1327f9ce463f990df2e25aeb0f7"
+  }
+}

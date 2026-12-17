@@ -1,5 +1,5 @@
 # Revision 1 — integrated main-control review
-16 December 2026
+17 December 2026
 
 **GO for one instrumented first-article set, subject to the fabrication and assembly process in Order-guide.md. NO-GO for autonomous battery operation or production.** No PCB has been fabricated, powered, flashed or physically tested. The supplied main HEX locks MATCH and keeps firing/charging requests low.
 
@@ -7,7 +7,7 @@ The compute-expansion functions are merged into main-control. There are now two 
 
 ## Actuation additions
 
-U25–U34 add a fused-input 9.52 V buck, approximately 0.982 A current-limited solenoid bridge, manual ARM, rail supervisor, non-retriggerable approximately 49.5 ms pulse and 1 s BUSY logic. J48–J51 are input/coil/ARM/probes. MainControl never fires; KickerBench is an isolated fixture image. U9 changes to PWM mode for roller coasting; encoder speed regulation includes sign commissioning, ramp, jam and stale-update faults. No new MCU pin assignment is needed. Exact actuator fit and ball performance remain open.
+U25–U34 add a fused-input 9.52 V buck, approximately 0.982 A current-limited solenoid bridge, manual ARM, rail supervisor, non-retriggerable approximately 49.5 ms pulse and 1 s BUSY logic. J48–J51 are input/coil/ARM/probes. MainControl never fires; KickerBench is an isolated fixture image. U9 changes to PWM mode for roller coasting; encoder speed regulation includes sign commissioning, ramp, jam and stale-update faults. No new MCU pin assignment is needed. The first-article mechanical design now clears the modeled drive envelopes; physical fit, return and ball performance remain open.
 
 ## Implemented changes
 
@@ -16,13 +16,13 @@ U25–U34 add a fused-input 9.52 V buck, approximately 0.982 A current-limited s
 - Preserves the original motor/encoder/control tracks and vias except two local IO_RESET tail segments replaced when moving R19 away from the roller-encoder solder row. Relative to the Dec 9 baseline, 694 of 695 numbered pad assignments remain; U9.16 intentionally changes GND to 3.3 V for independent roller coasting. Two redundant U9 PMODE ground segments are removed; all other Dec 9 tracks and every via remain exact. Ground planes are extended/refilled around the larger outline. The line PCB is byte-identical to the corrected pre-integration release.
 - Adds Q3/R46/R47 to disable UART outputs with REG_5V off during USB-powered service; R48 adds 1 kΩ output series resistance. U21 follows CM5 H2.2 I/O reference. TI's inputs 2/5 and outputs 6/3 are checked independently.
 - Retains local inactive bias on FIRE/permit/charge, independent power domains, manual J41 USB isolation, original heartbeat/referee safety and commissioning lockout.
-- Uses a ventilated 2 mm insulating support tray on 25 mm main-to-tray spacers and 4 mm module supports. The simplified electronics envelope reaches about 132 mm above the floor, roughly 10 mm below the prior companion arrangement. Actual module fastening, cooler, port/cable overhang, optics and whole-robot fit remain unqualified.
+- Uses a ventilated 2 mm insulating support tray on 25 mm main-to-tray spacers and 4 mm module supports. The simplified electronics envelope reaches about 164.15 mm above the floor after raising the main board for the finished mechanism. Actual module fastening, cooler, port/cable overhang, optics and whole-robot fit remain unqualified.
 
 ## Digital verification
 
 Configured KiCad DRC/ERC, opens and schematic parity pass. Independently reconcile actual PCB pads, schematic netlists, connections, BOM/placement coordinates/sides and the workbook. See checks/Verification.txt and the JSON reports for exact counts and retained-route evidence. Main has 180 fitted parts; ring 193. Two robots need 746 fitted placements, excluding wire lands, holes and wired modules.
 
-Main firmware and its HEX are rebuilt for encoder-regulated dribbling and PWM/coast control on the same MCU pins. Separate KickerBench source/HEX provides physically armed single-pulse testing. Line source/HEX remain byte-identical to 45b5403. Six C++ host variants and six UndefinedBehaviorSanitizer variants plus synthetic N6 tests are repeated. Real Teensy toolchain builds cover both changed main images. AddressSanitizer supplied no result because its macOS runtime initialization failed. No hardware flash occurred. See Actuation-guide.md for exact commands, current/timing/voltage corners, coil limitations and staged acceptance.
+Main firmware and its HEX are rebuilt for encoder-regulated dribbling and PWM/coast control on the same MCU pins. Separate KickerBench source/HEX provides physically armed single-pulse testing. Line source/HEX remain byte-identical to 45b5403. Six C++ host variants and six UndefinedBehaviorSanitizer variants plus synthetic N6 tests are repeated. Fresh real Teensy toolchain builds cover MainControl, KickerBench and LineNode and reproduce all three supplied HEX files exactly. AddressSanitizer supplied no result because its macOS runtime initialization failed. No hardware flash occurred. See Actuation-guide.md for exact commands, current/timing/voltage corners, coil limitations and staged acceptance.
 
 The projects have no individual DRC exclusions. Ignored classes remain footprint-filter mismatch, via track centering and tuning geometry. Many legacy symbols use passive pins; ERC alone cannot establish component function, power capacity or real operation. Native land geometry, polarity, functional pin contracts and solder access are checked separately. Main retains exactly 30 designated bridge thermal vias requiring filled/planarized/copper-capped fabrication.
 
@@ -62,4 +62,8 @@ Host coverage retains all 544 single-bit line-frame corruptions, camera CRC/sequ
 
 Optional front-camera strategy fusion and multi-sensor field localization remain development work. LiDAR/ToF behavior, optical alignment and duplicate I2C addressing require installed qualification. The 174.0 mm drive study, nominal 1.50/2.14 mm local gaps and 38.1 mm wheel drawing do not prove whole-robot clearance. Gauge the assembled chassis, wires, handles, marker, camera/mirror, roller and referee hardware.
 
-Mechanical hold: the provisional Adafruit413 body in the first installation study intersects a drive-motor envelope (measured CAD distance zero). It is a restrained bench actuator candidate, not an approved installed mechanism. Rework its mount/linkage or drive packaging before a robot build; do not machine that study as a finished chassis. The dribbler body study has positive modeled motor/PCB/carrier clearances, but actual brackets and pulleys remain unqualified.
+Mechanical update, 17 December: the rejected solenoid placement is replaced by an elevated transverse mount, 5 mm bellcrank/guide mechanism, bearing-supported 32 x20 compliant roller and controlled belt/shaft/guard parts. See Mechanism-guide.md, the exported-part travel and tension checks, and the mechanical BOM. Full modeled envelope includes standard bolt/nut envelopes and new coil/motor cable lanes. These checks do not establish strength, incoming-part tolerance, optics/battery/handle placement or physical operation. GO for controlled first-article fabrication after drawing/DFM acceptance; NO-GO for production/autonomous match use until both bench records pass.
+
+Current mechanical authority: [Mechanism-guide.md](Mechanism-guide.md). Stack: ring48 / carrier2 / upper42 mm; main underside Z96.55 mm; tray underside Z123.15 mm. All physical acceptance remains unperformed.
+
+Kicker margin: the calculated9.104V buck minimum excludes bridge and harness drops. The selected actuator is not guaranteed >=9V at its terminals across all corners. Measure differential coil voltage and loaded force/return; rail/TVS or actuator changes may be necessary before production. This is an explicit first-article acceptance limit, not a claimed fully qualified kicker.

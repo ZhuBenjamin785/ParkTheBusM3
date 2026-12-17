@@ -1,16 +1,20 @@
-Revision 1 final digital checks, December 16, 2026.
-KiCad 10.0.6; native pcbnew API for exact pad positions/sides and zone refill.
-PlatformIO Teensy platform 5.0.0, framework 1.59, C++17.
-Main Teensy 4.1 and line Teensy 4.0. No library dependencies outside the bundled Arduino framework.
-HEX files were compiled with default THEBUS_VALIDATED_DRIVE=0. Retained autonomous code was exercised only in host simulation.
-OpenMV scripts target N6 OpenMV 5.x csi and attrtuple Blob APIs. They were exercised with synthetic objects, not flashed or run on a real N6. Calibrate actual optics first.
-OpenMV API references: https://docs.openmv.io/v5.0.0/library/omv.image.Blob.html and https://docs.openmv.io/v5.0.0/library/omv.csi.html
-Portable commands: python3 checks/run-simulation.py; python3 checks/run-extended.py; python3 checks/run-kicad.py
-KiCad checker is read-only and reports configured rules, including exclusions shown in the project. It does not regenerate CAD/fab files.
-Original layout generators were used only in isolated work trees; historical mutation scripts are not shipped as release commands. Edit delivered native KiCad sources normally and regenerate every derived file after a CAD change.
-AddressSanitizer's macOS initialization failed before any test. See AddressSanitizer.txt. UndefinedBehaviorSanitizer passed all four C++ variants.
-Firmware source/HEX and line PCB remain byte-identical to 30b5e76. Integrated main manufacturing files are regenerated from native CAD; original main pad assignments and all but two reset-tail tracks are retained.
-No fabricated board, flash, physical measurement or purchase occurred.
-Independent integrated-main pin/power/assembly/fab contracts: python3 checks/run-integration.py. See Integration-checks.txt.
-
-KickerBench is separate first-article fixture firmware for main Teensy4.1. MainControl and KickerBench rebuilt with the installed real toolchain; no hardware flashing. Line source and HEX unchanged from45b5403. Firmware-provenance.json records shipped source/HEX hashes.
+Revision1 independent recheck,17 December2026.
+KiCad10.0.6: fresh read-only DRC, opens, parity and ERC for both boards.
+PlatformIO Teensy5.0.0 / framework1.59; fresh real-toolchain builds for
+MainControl(Teensy4.1), KickerBench(4.1), LineNode(4.0).
+All three newly built HEX files match the supplied HEX byte-for-byte.
+Toolchain-recheck.json records SHA256 and logs are included. No flashing occurred.
+Main remains THEBUS_VALIDATED_DRIVE=0/MATCH locked; MainControl never fires.
+Six C++17 host variants and six UBSan variants pass, plus synthetic N6 tests.
+OpenMV templates targetN6 OpenMV5.x csi/attrtuple APIs; no real camera result.
+AddressSanitizer had a prior macOS runtime initialization failure; no ASan result.
+OCP STEP import/Boolean/mesh and Shapely: exported mechanical travel checks,
+manufactured-part validity/single-solid count, adjustment endpoint checks.
+ReportLab PDF:5USLetter pages rendered and visually inspected.
+Artifact-tool workbook regeneration:159purchase rows, nativeURL hyperlinks,
+746fitted placements for two robots;USD1563.20priced subtotal, quotes excluded.
+PCB/firmware/fab files retained exactly from428b6fd:Retained-electronics.json.
+Read-only mechanical scripts and portable CAD source are shipped with the release.
+Do not run historical mutation scripts against delivered files. No sources/ or
+original2026 project was modified. No physical build,power,flash or purchase.
+Mechanical runtime actually tested: OCP8.0.1.1, Shapely2.2.0.

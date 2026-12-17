@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-17",
+  "hardware_flashing": false,
+  "toolchain": "PlatformIO Teensy5.0.0 / framework1.59",
+  "builds": [
+    {
+      "sketch": "MainControl",
+      "fresh_toolchain_build_sha256": "a4576242f17591791a14da0dca9b691111fdea5b1c9257c300ade00fe636768f",
+      "shipped_hex_sha256": "a4576242f17591791a14da0dca9b691111fdea5b1c9257c300ade00fe636768f",
+      "fresh_build_matches_shipped": true
+    },
+    {
+      "sketch": "KickerBench",
+      "fresh_toolchain_build_sha256": "ae12cc3f8ce11f3dea0e2c6386752bb0f3a48db2ee3662068ab7e4568ad714c6",
+      "shipped_hex_sha256": "ae12cc3f8ce11f3dea0e2c6386752bb0f3a48db2ee3662068ab7e4568ad714c6",
+      "fresh_build_matches_shipped": true
+    },
+    {
+      "sketch": "LineNode",
+      "fresh_toolchain_build_sha256": "14dbc9e6308a755f39d7220603a5594f1dffe156462408b5aba99051a3e3baa0",
+      "shipped_hex_sha256": "14dbc9e6308a755f39d7220603a5594f1dffe156462408b5aba99051a3e3baa0",
+      "fresh_build_matches_shipped": true
+    }
+  ],
+  "note": "Sources and shipped HEX remain exact428b6fd. Fresh builds prove compile/link; differences, if any, may include build-time data and do not replace retained provenance."
+}

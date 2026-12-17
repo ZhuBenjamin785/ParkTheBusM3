@@ -1,29 +1,44 @@
-Revision1 actuation update — December16,2026
-main-control: 860 numbered pads; schematic/PCB/connection nets agree. 180 fitted BOM/placement references; coordinates and sides agree.
-  Original 1933 of 1935 segment objects retained unchanged; only the two redundant U9 PMODE ground branches are removed. New local ground zone refilled.
-  Original 356 of 356 via objects retained unchanged; only the two redundant U9 PMODE ground branches are removed. New local ground zone refilled.
-  694 of 695 Dec 9 pad-net assignments retained; U9.16 intentionally changes GND to 3.3 V for independent coast. All baseline component placements retained.
-  Independent compute/logic rails, UART channel directions, I2C/LDO domains, powered-kicker order and inactive bias verified.
-  Conservative minimum wire-land/component-pad gap 0.850 mm: J39.2 to D7.1.
-  Drill screen: exactly the 30 designated bridge thermal vias intersect SMT lands; no added SMT-land holes.
-line-ring: 678 numbered pads; schematic/PCB/connection nets agree. 193 fitted BOM/placement references; coordinates and sides agree.
-  Line PCB source byte-identical to 45b5403.
-Workbook: 142 purchase rows/native hyperlinks; 746 fitted placements for two robots; priced subtotal USD 1,574.15. Unquoted rows remain blank.
-Two custom PCBs. Factory CM5 carrier and regulators remain supported wired modules. No physical fabrication, flash or operation claimed.
+Revision1 final independent release check -17 December2026
 
-Actuation: see Actuation-checks.txt for actual pin contracts and independent voltage, timing and intended-logic calculations. Six host and six UBSan variants plus synthetic N6 passed. Both changed main images compiled using the real Teensy toolchain. Native solder pad gaps are >=0.850 mm after moving six new underside parts.
-CAD limitation: first solenoid body placement intersects a drive-motor envelope; rejected for installation, bench actuator only. No finished mechanism, physical operation or kicking performance is claimed.
+MECHANICAL RECHECK
+100exported component envelopes;28valid single-solid manufacturing parts.
+51poses at0.1mm across5mmtravel;3022 selected exact interference checks.
+Zero unintended intersections; explicit mating pairs listed in the JSON report.
+Two motorX adjustment endpoints x3kicker poses: 169 selected checks,zero overlaps.
+Envelope including new coil/motor cable reservations:radial bound
+89.0777mm with0.05mesh allowance;maxZ164.145mm;
+minZ0.0mm. Nominal conservative capture13.7354mm;
+nominal roller interference0.3514mm with42.7mmstudy ball.
+Near-pair AABB gaps are lower bounds,not exact clearance measurements.
+The prior low solenoid placement and adjustment-end buckle conflict are corrected.
 
-Actual netlist: buck, PH polarity/flyback, non-retriggerable timers, DFF pinout/clear, series gates, supervisor, ARM and diagnostic pin contracts passed; U9 PWM mode retained MCU assignments.
-Independent corners: output 9.104..9.939 V; READY threshold 7.713..8.252 V, below output minimum. Input dropout/ripple require measurement.
-Timer nominal 49.47968 ms / 1.001390 s; conservative +/-3.1% screen 47.946..51.014 ms and 0.970..1.032 s. Worst normal duty 5.26%.
-Nominal current trip 0.982 A; scope scale 1.1205 V/A. RC discharge <0.882 s to 1V under stated +20% cap/+1% resistor model; max stored energy 0.009 J. Not physical waveform/thermal evidence.
-1,000,000-step seeded intended-logic model: held-high requests, rapid edges and permission interruption never extend a normal pulse beyond 50 ms or accept another within 1 s. Not transistor/analog fault simulation.
-Both rebuilt Teensy image/source hashes agree with firmware-provenance.json; no flash/physical execution claimed.
+ELECTRICAL AND FIRMWARE RECHECK
+Fresh KiCad DRC/ERC/opens/parity clear on both unchanged PCBs.
+860main/678ring numbered pad contracts reconciled with netlists/connections.
+180main/193ring fitted BOM/positions;746placements for two robots.
+All356baseline vias and1933/1935tracks retained; two obsolete PMODEbranches removed.
+Exactly30designated filled/capped bridge vias intersect SMTlands; no added drill hits.
+Wire-land/component-pad conservative minimum0.850mm retained.
+Sixhost +sixUBSan variants and syntheticN6 tests pass.
+Integration and actuation pin,power,tolerance,state and provenance checks pass.
+Three realTeensy builds pass and match all shippedHEX; no hardware flashing.
+138retained PCB/firmware/fabrication files match428b6fd exactly.
 
-All line firmware sources and HEX remain byte-identical to 45b5403. Changed main/KickerBench source and HEX hashes are recorded in firmware-provenance.json.
-21 static local documentation/image links resolve. Interactive map JavaScript syntax checked; browser runtime unavailable locally, so no browser interaction result is claimed.
-Schematic PDFs: main 44 pages, line 12; kicker and motor-mode pages rendered for visual inspection.
-Four retained KiCad JSON reports are clear of configured violations, opens and parity errors; fresh read-only check passed.
-Native PCB model paths are portable. Two PCB projects only; no obsolete compute PCB remains.
-Both fabrication ZIPs pass CRC and exclude drill-map artwork.
+PACKAGE AND INSPECTION
+Manufacturing STEP/STL/DXF,14hole table,fastener counts,BOM,5page rendered assembly
+PDF and159row workbook updated together. Final ZIP/manifest validation recorded
+separately in Package-checks.txt. Original2026 references and all324legacy rows retained.
+OfficialSoccer2027 draft still dated2December2026,checked17December2026.
+
+DECISION
+GO for controlled first-article fabrication after supplierdrawing/DFM acceptance.
+NO-GO for production or autonomous match use. Physical acceptance is NOTPERFORMED:
+incoming pulley/solenoid tolerances,fit,stiffness,shock retention,guidefriction,
+springreturn,ballhandling,kickforce,coil/driver/railheat and STOP/faultwaveforms.
+The9.104V buck corner excludes bridge/wire losses; >=9V atcoil is not guaranteed.
+Loaded qualification may require rail/TVS or actuator redesign before production.
+Modulefastening,cooler/ports,battery,optics,handle,marker,refereehardware and all
+installed cable routes still require whole-robot inspection. CADsampling is not
+continuous-motion proof,FEA,fatigue analysis or a physical rules approval.
+MainControl locksMATCH and never fires. Repeat Bench-record.txt for both robots.
+No purchases or hardware flashing occurred. Publication is limited to the user-requested GitHub repository push.

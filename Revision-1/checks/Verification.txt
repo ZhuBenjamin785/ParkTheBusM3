@@ -7,8 +7,7 @@ main-control: 860 numbered pads; schematic/PCB/connection nets agree. 180 fitted
   Drill screen: exactly the 30 designated bridge thermal vias intersect SMT lands; no added SMT-land holes.
 line-ring: 678 numbered pads; schematic/PCB/connection nets agree. 193 fitted BOM/placement references; coordinates and sides agree.
   Line PCB source byte-identical to 45b5403.
-Workbook: 142 purchase rows/native hyperlinks; 746 fitted placements for two robots; priced subtotal USD 1,574.15. Unquoted rows remain blank.
+Workbook: 159 purchase rows/native hyperlinks; 746 fitted placements for two robots; priced subtotal USD 1,563.20. Unquoted rows remain blank.
 Two custom PCBs. Factory CM5 carrier and regulators remain supported wired modules. No physical fabrication, flash or operation claimed.
 
-Actuation: see Actuation-checks.txt for actual pin contracts and independent voltage, timing and intended-logic calculations. Six host and six UBSan variants plus synthetic N6 passed. Both changed main images compiled using the real Teensy toolchain. Native solder pad gaps are >=0.850 mm after moving six new underside parts.
-CAD limitation: first solenoid body placement intersects a drive-motor envelope; rejected for installation, bench actuator only. No finished mechanism, physical operation or kicking performance is claimed.
+Mechanical release recheck: see Release-checks.txt and Mechanical-checks.json. No physical test claimed.

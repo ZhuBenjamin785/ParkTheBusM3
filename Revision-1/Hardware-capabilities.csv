@@ -14,5 +14,5 @@ External compute,Main U19 CM5-NANO-B plus CM5002016,Own regulated supply and mou
 Compute interfaces,Main U19 CM5-NANO-B with CM5002016,Independent 5 V; H2 IO reference for UART buffer,"CSI/DSI, Ethernet, HDMI, USB, boot/power controls, LEDs and fan via factory carrier"
 Aux UART,"Main J42, CM5 GPIO14/15",5 V power <=500 mA; 3.3 V signals,Independent of ring front-camera UART
 Powered kicker interface,Main J45/J46/J47,Fused 3S input <=1 A; 3.3 V logic,"Not a coil driver; readiness to main GPIO2, FIRE still commissioning-locked"
-Onboard kicker,J48 supply / J49 coil / J50 ARM / J51 probes,"9.52 V nominal, ~0.982 A hardware chop, ~49.5 ms / 1 s hardware windows","Power circuit supplied, provisional413 actuator; MainControl never fires; separate fixture image"
-Dribbler feedback/coast,"U9, J7 / J12, MCU6/11 and30/31",211.2 encoder counts/output rev; max96/255; nominal2.020A chop,Matching PWM-mode firmware; volatile sign commissioning and physical retention tests
+Onboard kicker,J48 supply / J49 coil / J50 ARM / J51 probes,"9.52 V nominal, ~0.982 A hardware chop, ~49.5 ms / 1 s hardware windows","Power circuit supplied, elevated413 5mm mechanism; MainControl never fires; separate fixture image"
+Dribbler feedback/coast,"U9, J7 / J12, MCU6/11 and30/31",211.2 encoder counts/output rev; max96/255; nominal2.020A chop,Matching PWM-mode firmware; volatile sign commissioning and physical retention/temperature tests; finished manufacturing parts in Mechanism-guide.md

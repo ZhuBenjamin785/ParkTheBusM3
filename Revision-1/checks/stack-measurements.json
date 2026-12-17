@@ -2,7 +2,7 @@
   "optical_model_z_max_mm": 1.45,
   "ring_underside_z": 2.95,
   "carrier_bottom_z": 52.55,
-  "main_underside_z": 64.55,
+  "main_underside_z": 96.55,
   "ring_bbox_at_floor_datum": [
     -66.0,
     -60.0001,
@@ -14,21 +14,21 @@
   "main_bbox_at_floor_datum": [
     -78.0,
     -78.0,
-    56.395,
+    88.395,
     78.0,
     78.0,
-    132.145
+    164.145
   ],
   "carrier_bbox": [
     -65.6,
     -51.428,
     52.55,
-    58.5,
+    85.0,
     48.1477,
     54.55
   ],
-  "ring_to_carrier_mm": 46.478,
-  "carrier_to_main_mm": 2.264,
+  "ring_to_carrier_mm": 46.255,
+  "carrier_to_main_mm": 33.87,
   "line_holes": [
     [
       -62,
@@ -63,15 +63,15 @@
   ],
   "controller_to_ring_mm": 1.345,
   "controller_to_main_mm": 8.018,
-  "bulk_top_floor_mm": 79.14999999999999,
+  "bulk_top_floor_mm": 111.14999999999999,
   "bulk_extension_to_controller_mm": 6.8,
   "ring_head_floor_min_mm": 1.65,
   "integrated_compute": {
     "main_outline_diameter_mm": 156,
-    "tray_underside_floor_mm": 91.14999999999999,
-    "tray_top_floor_mm": 93.14999999999999,
+    "tray_underside_floor_mm": 123.14999999999999,
+    "tray_top_floor_mm": 125.14999999999999,
     "module_base_above_main_top_mm": 31,
-    "module_envelope_top_floor_mm": 132.145,
+    "module_envelope_top_floor_mm": 164.145,
     "tray_to_legacy_controller_mm": 13.0,
     "tray_to_main_with_compute_mm": 3.995,
     "tray_material_area_mm2": 4577.45,
@@ -80,10 +80,8 @@
   "proposed_drive": {
     "motor_to_adjacent_module_min_mm": 12.021,
     "module_to_populated_ring_min_mm": 1.5,
-    "module_to_carrier_min_mm": 14.55,
-    "module_to_spacer_min_mm": 16.55,
     "wheel_envelope_diameter_mm": 174.0,
-    "drive_to_controller_mm": 2.14
+    "scope": "Retained nominal drive study only. Clearance to the redesigned carrier and controllers is checked in the current exported full-assembly sweep; these old local distances are not new measurements."
   },
   "module_allowance_bounds_mm": [
     [
@@ -105,79 +103,24 @@
     [
       -25.3,
       -30.6,
-      76.55,
+      108.55,
       -7.52,
       30.36,
-      78.15
+      110.15
     ],
     [
       -20.5,
       -32.8,
-      78.15,
+      110.15,
       -12.5,
-      -25.0,
-      81.65
+      -25,
+      113.65
     ]
   ],
   "ball_actuation": {
-    "status": "Dribbler packaging study; first solenoid box collides with drive envelope and is rejected for installation. Brackets, pulley hubs, guards, wires and plunger adapter remain unqualified.",
-    "roller_center_mm": [
-      73.2,
-      0,
-      34.0
-    ],
-    "roller_od_mm": 16,
-    "roller_length_mm": 48,
-    "silicone_starting_shore_a": [
-      20,
-      30
-    ],
-    "roller_core_round_bore_mm": 6.15,
-    "roller_motor_center_mm": [
-      32.02051481623405,
-      0,
-      49.5
-    ],
-    "belt_center_distance_mm": 44.0,
-    "belt_pitch_length_mm": 120,
-    "pulley_teeth": [
-      16,
-      16
-    ],
-    "gear_ratio": 1,
-    "motor_to_main_mm": 2.55,
-    "motor_to_carrier_mm": 1.071,
-    "motor_to_ring_mm": 30.706,
-    "motor_to_solenoid_mm": 1.0,
-    "motor_to_drive_min_mm": 7.817,
-    "roller_to_ring_mm": 24.355,
-    "roller_to_drive_min_mm": 12.846,
-    "solenoid_to_drive_min_mm": 0.0,
-    "roller_to_carrier_mm": 15.668,
-    "roller_to_solenoid_mm": 5.7,
-    "motor_to_spacer_min_mm": 1.823,
-    "drum_ball_nominal_interference_mm": 0.436,
-    "extended_plate_front_mm": 87.2,
-    "extended_plate_corner_radius_mm": 88.481,
-    "nominal_capture_mm": 9.35,
-    "ball_diameter_study_mm": 42.7,
-    "solenoid_bbox_mm": [
-      20.0,
-      -12.5,
-      7.0,
-      59.5,
-      12.5,
-      36.0
-    ],
-    "module_top_floor_mm": 132.145,
-    "unmodeled": [
-      "motor bracket",
-      "belt and guard",
-      "exact pulley flange/hub",
-      "solenoid mounting holes and plunger adapter",
-      "roller bearing brackets",
-      "cable bends",
-      "ball interaction under load"
-    ]
+    "status": "Finished first-article mechanism CAD; collision/clearance evidence in Mechanical-checks.json. Physical operation and incoming-part tolerance acceptance remain untested.",
+    "parameters": "mechanism-parameters.json",
+    "main_underside_mm": 96.55,
+    "electronics_top_mm": 164.145
   }
 }

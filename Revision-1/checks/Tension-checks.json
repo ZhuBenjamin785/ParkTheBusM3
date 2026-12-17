@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-17",
+  "motor_x_offsets_mm": [
+    -0.5,
+    0.5
+  ],
+  "kicker_strokes_mm": [
+    0,
+    2.5,
+    5
+  ],
+  "selected_volume_checks": 169,
+  "unintended_intersections": [],
+  "centre_distance_endpoints_mm": [
+    59.34347495515786,
+    58.658775816126195
+  ],
+  "required_pitch_lengths_mm": [
+    150.68694991031572,
+    149.3175516322524
+  ],
+  "scope": "Actual exported motor cages, pulleys, guard spacer/bolt and regenerated belt envelopes against all modeled parts. Fixed motor-mount bolts stay in the carrier holes while cages slide. Belt stiffness/tension/length tolerances and usable adjustment require the purchased belt specification and first article."
+}

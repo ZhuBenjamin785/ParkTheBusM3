@@ -1,0 +1,559 @@
+{
+  "baseline": "428b6fd",
+  "date": "2026-12-17",
+  "scope": "All tracked PCB, firmware and fabrication files from baseline remain byte-identical; new mechanical fabrication CSVs are additional. Fresh KiCad/toolchain/host tests do not imply physical testing.",
+  "files": [
+    {
+      "file": "fabrication/line-ring-BOM.csv",
+      "sha256": "edfa16061c149c5946bc59678c70fc9926a4d731b0fbe68473a2076671f2b7d8"
+    },
+    {
+      "file": "fabrication/line-ring-Gerbers.zip",
+      "sha256": "d21458ef6c4950245f8106bdf1673a34e65f8fb0b0bcffa8401db1274e77c317"
+    },
+    {
+      "file": "fabrication/line-ring-placement.csv",
+      "sha256": "85356ea646827763493b30fd89fef6cb8712f98942217b0b791bdad1eb1f134b"
+    },
+    {
+      "file": "fabrication/main-control-BOM.csv",
+      "sha256": "104c9106c29e07ca61fd304b382460f40bd8bb7adda1052020c7649dd977f4f3"
+    },
+    {
+      "file": "fabrication/main-control-Gerbers.zip",
+      "sha256": "0a2c5d1c90b60a5405a64f3f3869fff6c364511b637e6719eb7c6093325884cf"
+    },
+    {
+      "file": "fabrication/main-control-modules.csv",
+      "sha256": "774092d0f97be2a7afc7101c338a1e0d3e12d8ffa60bf718eaecdedab8404266"
+    },
+    {
+      "file": "fabrication/main-control-placement.csv",
+      "sha256": "19e69793aa9b61adc3b8b03cf883269cd4d34260654b967fe97c4f40dc3ac96f"
+    },
+    {
+      "file": "fabrication/main-control-thermal-vias.csv",
+      "sha256": "46e9e8229278b6c97e12fb7242b455e977264420e5e44c310cf5ddab4194e499"
+    },
+    {
+      "file": "firmware/Compute/monitor.py",
+      "sha256": "2935153b15771afa8a072c2f8b0acd42859e47bed83b10e653d300127d033ccc"
+    },
+    {
+      "file": "firmware/KickerBench/KickerBench.hex",
+      "sha256": "ae12cc3f8ce11f3dea0e2c6386752bb0f3a48db2ee3662068ab7e4568ad714c6"
+    },
+    {
+      "file": "firmware/KickerBench/KickerBench.ino",
+      "sha256": "32a970eb1161c62d7be1011e534eaf634e5f493590d8f35de21ae0e43f6562e8"
+    },
+    {
+      "file": "firmware/LineNode/Lidar.h",
+      "sha256": "72e594b4058eaf832ce3f334ce9642ef5f05798298eb0ca52b9e4f2e898227dd"
+    },
+    {
+      "file": "firmware/LineNode/LineNode.hex",
+      "sha256": "14dbc9e6308a755f39d7220603a5594f1dffe156462408b5aba99051a3e3baa0"
+    },
+    {
+      "file": "firmware/LineNode/LineNode.ino",
+      "sha256": "4d06565f4b5ed2ab4b4b618c08fb1180e811fdd4aab83a4834a1702475b67d05"
+    },
+    {
+      "file": "firmware/LineNode/LineProtocol.h",
+      "sha256": "915e35a4a54816b643838d30d09fec92ec340adb308a43bdf15f7bd307290be0"
+    },
+    {
+      "file": "firmware/LineNode/platformio.ini.example",
+      "sha256": "48524c47fca99c2d43a0fa8051929889275fd1476dbe0b168f35be539c415c62"
+    },
+    {
+      "file": "firmware/MainControl/BoardHealth.h",
+      "sha256": "34ee3b3afb5fcaeb68fd134b99e96ebaf268412ed0a64b4d14d0a108ed47d1ae"
+    },
+    {
+      "file": "firmware/MainControl/Dribbler.h",
+      "sha256": "3ee6cba6b9297ffad29beeaa5b5c1ba4c40047a4a49628944053618ddd6030e9"
+    },
+    {
+      "file": "firmware/MainControl/DriveSupervisor.h",
+      "sha256": "c53e274d08e04fd8871aae0022c5ed955f7582942cb894ea9efe85b634893152"
+    },
+    {
+      "file": "firmware/MainControl/Heading.h",
+      "sha256": "6c0c5e5176e91113097c63daeb50c3c470aaa526dac5d63c5d933caabcacb3cd"
+    },
+    {
+      "file": "firmware/MainControl/LineProtocol.h",
+      "sha256": "915e35a4a54816b643838d30d09fec92ec340adb308a43bdf15f7bd307290be0"
+    },
+    {
+      "file": "firmware/MainControl/MainControl.hex",
+      "sha256": "a4576242f17591791a14da0dca9b691111fdea5b1c9257c300ade00fe636768f"
+    },
+    {
+      "file": "firmware/MainControl/MainControl.ino",
+      "sha256": "4f282771d890fbfb31583acfae38de71f441d3aa3f1ea023f7aac696cbf7ee4e"
+    },
+    {
+      "file": "firmware/MainControl/Motion.h",
+      "sha256": "b53556f3547b184c35a7fd0e6e0da4fcd467e08c7e70b2689fad439d40cb4e19"
+    },
+    {
+      "file": "firmware/MainControl/NavigationSensors.h",
+      "sha256": "074eb7cca9c5370895bc76bda878017f7cb536fc21eb5f4385b3c3d4a891097a"
+    },
+    {
+      "file": "firmware/MainControl/TeamLink.h",
+      "sha256": "4da500af68131c016c726efff9a79dbc6df723a406b979cc23ef68fc2e67c3c2"
+    },
+    {
+      "file": "firmware/MainControl/platformio.ini.example",
+      "sha256": "1a3535b90f2816fb230a7a64f76e7086a8c6f655e39199353d1fb33aab36733b"
+    },
+    {
+      "file": "firmware/OpenMV/front.py",
+      "sha256": "39d9e49ccb32aa5cc2fa3f95805e705871bd3e80622c77a93008f513838bbc86"
+    },
+    {
+      "file": "firmware/OpenMV/main.py",
+      "sha256": "8f4ddc7a58eb30ebad05df58d6d97d4e12a8f817acadd9074e3cfc40f3d1c111"
+    },
+    {
+      "file": "pcbs/line-ring/Bank-0.kicad_sch",
+      "sha256": "01fc2111cfee0f496c7e6b8228e0ec23c959ec7fd185ed8a207b92c4535283d6"
+    },
+    {
+      "file": "pcbs/line-ring/Bank-1.kicad_sch",
+      "sha256": "dabd8165b0bed0097995a5753992195a73f015245621561caeb3cd5321158d98"
+    },
+    {
+      "file": "pcbs/line-ring/Bank-2.kicad_sch",
+      "sha256": "d157cc227bb4235772e7e4934701c72324f9dcbdfa3ab4e9075a84458bd834d8"
+    },
+    {
+      "file": "pcbs/line-ring/Bank-3.kicad_sch",
+      "sha256": "fd78230c6d67be057b20bade398cc15ee61f46af5ff26404b6302db3c74006ed"
+    },
+    {
+      "file": "pcbs/line-ring/Bank-4.kicad_sch",
+      "sha256": "b683d0e7a5d87fb51e950358841f9a81ad2b26b81b6d828a72412f223e1520b9"
+    },
+    {
+      "file": "pcbs/line-ring/Bank-5.kicad_sch",
+      "sha256": "22af77e59684ecb6161296632225543be456f855a127c98f5b8a27fe0f9c3421"
+    },
+    {
+      "file": "pcbs/line-ring/Bank-6.kicad_sch",
+      "sha256": "2e468c08209222f1aef9cdcaf4e79fc50acd808a705e596bf253fded44ecce27"
+    },
+    {
+      "file": "pcbs/line-ring/Bank-7.kicad_sch",
+      "sha256": "3cc09860ecf182eb470e9c0a0d941f9a94e7fe1dc82580b84ec0871d76869c1a"
+    },
+    {
+      "file": "pcbs/line-ring/Bus.pretty/Wire_line-ring_J1.kicad_mod",
+      "sha256": "6803a04af265541d06a23f7509daf54edcc81cd6be6fd318fadeaa7d4207c6a9"
+    },
+    {
+      "file": "pcbs/line-ring/Bus.pretty/Wire_line-ring_J2.kicad_mod",
+      "sha256": "83f66c7e6a082ad4f640f6c63b552be098205013115cf8166c9af2c17985e288"
+    },
+    {
+      "file": "pcbs/line-ring/Bus.pretty/Wire_line-ring_J3.kicad_mod",
+      "sha256": "9eb50b7371df7d93388c06171bbbbe284ca2741490bf8bed0f57aac63bf0fe97"
+    },
+    {
+      "file": "pcbs/line-ring/Bus.pretty/Wire_line-ring_J4.kicad_mod",
+      "sha256": "517e44b05606b9535d09dafb969671bbf6bed2b3a2664ce1a9ac411c302fe702"
+    },
+    {
+      "file": "pcbs/line-ring/Bus.pretty/Wire_line-ring_J5.kicad_mod",
+      "sha256": "4823427ac233834433387b7473406f56e1ecdfef4fc25f0780d38942658eb040"
+    },
+    {
+      "file": "pcbs/line-ring/Bus.pretty/Wire_line-ring_J6.kicad_mod",
+      "sha256": "6d79ed7242c3794658dcc1108fa3d0c70e119bad7466e0d43ece314fa48a607b"
+    },
+    {
+      "file": "pcbs/line-ring/Controller.kicad_sch",
+      "sha256": "677cc7a02df8fad6c096a27894c175f4613a85ac6a95cdfd905113f69f07947c"
+    },
+    {
+      "file": "pcbs/line-ring/Illumination.kicad_sch",
+      "sha256": "7a44411105fef5f72687e7c65bcc5037562150178597307374dfcc1e9c87e8b7"
+    },
+    {
+      "file": "pcbs/line-ring/Peripherals.kicad_sch",
+      "sha256": "a13120d831451ab2dc7b46ace76751c5973480528b87ef01d0cb1d450427c056"
+    },
+    {
+      "file": "pcbs/line-ring/THEBUS.kicad_sym",
+      "sha256": "c17e56baf4619b5395ad1a9c9e7c13ff48c69936f6550182f4c0f46c9b5a3a94"
+    },
+    {
+      "file": "pcbs/line-ring/connections.csv",
+      "sha256": "faa0ddfcae25e1ad9ab3d0721931f673bfcbb2c7cd4700eb638adff8c9a24169"
+    },
+    {
+      "file": "pcbs/line-ring/fp-lib-table",
+      "sha256": "8ea9be3f5211f2e2f318fa428d28229921403e8c5afc3b750cb8c980faf878b3"
+    },
+    {
+      "file": "pcbs/line-ring/line-ring.kicad_pcb",
+      "sha256": "f5db38ceaf5d65263a97e31f30065ed1da8e1876345fe344a78c237357979047"
+    },
+    {
+      "file": "pcbs/line-ring/line-ring.kicad_pro",
+      "sha256": "fff72b70807afb604db5a8c46a032c81ebffe9c060519195269854145ca0794c"
+    },
+    {
+      "file": "pcbs/line-ring/line-ring.kicad_sch",
+      "sha256": "a493cac6ef25eae86aeb70dabcaa95b283d6f8c829c831671ed89d3edb13ff49"
+    },
+    {
+      "file": "pcbs/line-ring/native-pads.json",
+      "sha256": "bbd7a2340c85a789be1e25cb530ece6fe824fb8cb45b46b918198361bcaaaf28"
+    },
+    {
+      "file": "pcbs/line-ring/sym-lib-table",
+      "sha256": "c4f4f91a09bf4f430a9414eac1c06a4eef8ce6c5c1b7b99e4513689a41a5eaa9"
+    },
+    {
+      "file": "pcbs/main-control/Actuator.kicad_sch",
+      "sha256": "98f83defac619fd07c6e6f8936e937be974fda8ce30cc56febee024d9c6c7a95"
+    },
+    {
+      "file": "pcbs/main-control/Battery.kicad_sch",
+      "sha256": "ff606ccde545c7c005be1fb1d671fae136685b60c2c2e51859123223459fed34"
+    },
+    {
+      "file": "pcbs/main-control/Bench.kicad_sch",
+      "sha256": "7a3a6065058438e98ffe855b219e54434b734113f80c7dd08d031d7930c5ae0e"
+    },
+    {
+      "file": "pcbs/main-control/Bus.pretty/Bulk_D6.3.kicad_mod",
+      "sha256": "77728b0954bee48318b032b9836dfba710dba2301ed007f3d040e374d3ba9aca"
+    },
+    {
+      "file": "pcbs/main-control/Bus.pretty/C0603V.kicad_mod",
+      "sha256": "45433ad1661e7c6614dba0bebdc37ac2cde633b861f484d730f36444a40c5e4b"
+    },
+    {
+      "file": "pcbs/main-control/Bus.pretty/C0805.kicad_mod",
+      "sha256": "d9e2ade7fc557830180a9906cbb47e9f251e527c3f2f59b1d05eec7c82bbb7f2"
+    },
+    {
+      "file": "pcbs/main-control/Bus.pretty/CM5_Integrated.kicad_mod",
+      "sha256": "b6eb82a08d40ec05f1e1cb10fd3e0003d0d6af58366f142f2e1c7f8862116bbb"
+    },
+    {
+      "file": "pcbs/main-control/Bus.pretty/D24_Integrated.kicad_mod",
+      "sha256": "9bd99d3f6646d073d12e8f2d2242b5ff0d0d9e54a2ccc942f3b4e04a0f12b67d"
+    },
+    {
+      "file": "pcbs/main-control/Bus.pretty/D42_Integrated.kicad_mod",
+      "sha256": "dc6fb8638681b465c0972029d5d3a14b9ae94efbc117344f5e7f47c2f3627f8c"
+    },
+    {
+      "file": "pcbs/main-control/Bus.pretty/DRV8874_PWP.kicad_mod",
+      "sha256": "b7ff29e06d318a78936d8b629554395d237d045471ab30b0dc7c47035b9b34ec"
+    },
+    {
+      "file": "pcbs/main-control/Bus.pretty/Fused_VM.kicad_mod",
+      "sha256": "9a4b4c9e8c038df05f847f658f5149d411c6d675aa8f21e2276f1bb072ab1d56"
+    },
+    {
+      "file": "pcbs/main-control/Bus.pretty/Motor_AB.kicad_mod",
+      "sha256": "16bc03458b1e2a1586a1aa2d5c55b04d532f82bea6feef5d3d111e0aa1dfde82"
+    },
+    {
+      "file": "pcbs/main-control/Bus.pretty/Power2.kicad_mod",
+      "sha256": "13e29737035456cf48185faef7ec554924ff2a7a2d0c6cee2576903e2cde2ff0"
+    },
+    {
+      "file": "pcbs/main-control/Bus.pretty/Power3.kicad_mod",
+      "sha256": "487e818e2689262aa96aed860b06cd907c5c991aa86774f70389d78615bad077"
+    },
+    {
+      "file": "pcbs/main-control/Bus.pretty/R0805.kicad_mod",
+      "sha256": "773760ce5e7f6ef8ecc4e9e8f7d369794fa25d55b89f56d0e74810b6391fd24d"
+    },
+    {
+      "file": "pcbs/main-control/Bus.pretty/Radio5_Integrated.kicad_mod",
+      "sha256": "c1f71b1351d3dbf7715c25b78189ba03f15ddb28ceb9e83b760b4e86e1dc8492"
+    },
+    {
+      "file": "pcbs/main-control/Bus.pretty/SOT23_5_Clearance.kicad_mod",
+      "sha256": "810630923e74a5b25b14eb0307fdd272601274b0c8dd2983325cab418dd50d67"
+    },
+    {
+      "file": "pcbs/main-control/Bus.pretty/SRP7050TA.kicad_mod",
+      "sha256": "84a4c72b78a0a2e782501e26de63819850832c18d4722b0f1f27ba4f792ae2bc"
+    },
+    {
+      "file": "pcbs/main-control/Bus.pretty/TCA9517_DGK.kicad_mod",
+      "sha256": "e27883f439e96762fe880b67976bbcc8ac4c41838cbb1793fef2b3989f60d73c"
+    },
+    {
+      "file": "pcbs/main-control/Bus.pretty/TPS54202_DDC.kicad_mod",
+      "sha256": "73e437fe3ed7212002206b19b83fcb402b2b7ba957c4db4769c5fa8cb7aacba5"
+    },
+    {
+      "file": "pcbs/main-control/Bus.pretty/Wire10_2x5.kicad_mod",
+      "sha256": "4d36247df08c66871ff8c7497fd17051c1abdd7572e2f192950a0f068517776f"
+    },
+    {
+      "file": "pcbs/main-control/Bus.pretty/Wire2.kicad_mod",
+      "sha256": "275d2ff202423c51b383d47c21ceb655dea14a6c1125cb1b6b927db7c0dc0a87"
+    },
+    {
+      "file": "pcbs/main-control/Bus.pretty/Wire2H2.54.kicad_mod",
+      "sha256": "842f43a14dfb6bc5ba5401fea45f799c2e982477d018875190ac9acef6f4dbdb"
+    },
+    {
+      "file": "pcbs/main-control/Bus.pretty/Wire2H3.5.kicad_mod",
+      "sha256": "cd625431688dc5287229579e4da99d545ab645140b3047efe6bf2a8966e07537"
+    },
+    {
+      "file": "pcbs/main-control/Bus.pretty/Wire2V2.54.kicad_mod",
+      "sha256": "e3f7d9bfc20b21c27bdb2248c98352a21158fe694dcb9734789b01f9f22cd314"
+    },
+    {
+      "file": "pcbs/main-control/Bus.pretty/Wire3H2.54.kicad_mod",
+      "sha256": "018a04fd320004712c911591d7a80e33ceef66ea6da5078e96c6f8640fbafb7c"
+    },
+    {
+      "file": "pcbs/main-control/Bus.pretty/Wire3V2.54.kicad_mod",
+      "sha256": "ea4a0475f3f6b9fe26cc0d39ee9b5a2ee78d94cc7f92f8591f646d6cf898caab"
+    },
+    {
+      "file": "pcbs/main-control/Bus.pretty/Wire4.kicad_mod",
+      "sha256": "5c07e9d1664798f31ebdc9cfb3cd484a732e0c4020164b1688aa5c8b5b3b889c"
+    },
+    {
+      "file": "pcbs/main-control/Bus.pretty/Wire4H2.54.kicad_mod",
+      "sha256": "8c4760b6e6cd91dfcf07e9d80ff93c9a76f999ca9532df3934eae07b4351114e"
+    },
+    {
+      "file": "pcbs/main-control/Bus.pretty/Wire6H2.54.kicad_mod",
+      "sha256": "ac1d50fef750789d16587448127055f47221c76b90165a47ea719fc84c8182dc"
+    },
+    {
+      "file": "pcbs/main-control/Bus.pretty/Wire_main-control_J1.kicad_mod",
+      "sha256": "0ed410ec18d24b34e883900b8081e19b849b1a3c1b72896b7b1d39a9cbb82d25"
+    },
+    {
+      "file": "pcbs/main-control/Bus.pretty/Wire_main-control_J2.kicad_mod",
+      "sha256": "1315876b20957ca36f434a2cc4db888daa767e082dee2da21d7b6a407ae63685"
+    },
+    {
+      "file": "pcbs/main-control/Compute-01.kicad_sch",
+      "sha256": "a3a5439e6e311be43f3cf6a7e1a3ee0e29e07796bed87be865963188ef6eb1dc"
+    },
+    {
+      "file": "pcbs/main-control/Compute-02.kicad_sch",
+      "sha256": "3c6c4225eb53df90012ea4ae04bf7f6c2387271721480f4488a4c028a49c8cde"
+    },
+    {
+      "file": "pcbs/main-control/Compute-03.kicad_sch",
+      "sha256": "9c31f480a7c3302b637e9d6c27204b1f44ecd410784f704e1148ba0b7625f589"
+    },
+    {
+      "file": "pcbs/main-control/Compute-04.kicad_sch",
+      "sha256": "ca1450810dac7cb82d5c05853604ef7f903f9234df93940cade00e3efb744a58"
+    },
+    {
+      "file": "pcbs/main-control/Compute-05.kicad_sch",
+      "sha256": "416e5dc81219174a9b573a4e2e6376bef8aa20fc6beb558af46180d3e2e4707b"
+    },
+    {
+      "file": "pcbs/main-control/Compute-06.kicad_sch",
+      "sha256": "7a669b9c00ec76361fd01e5f895285f42660b331fae91eb9215afe4a22198602"
+    },
+    {
+      "file": "pcbs/main-control/Compute-07.kicad_sch",
+      "sha256": "4330da0d6639326234283818c70c823899c996e9155f0a0d886130ac20786139"
+    },
+    {
+      "file": "pcbs/main-control/Compute-08.kicad_sch",
+      "sha256": "eab57defd226d88dfddf0739645c35e82bd978c60c674c5767aec40ccce9af9e"
+    },
+    {
+      "file": "pcbs/main-control/Compute-09.kicad_sch",
+      "sha256": "1907fd329351ca0ff20605ae26bb9144a1093d5b14c1feb67df34ce23df23b3c"
+    },
+    {
+      "file": "pcbs/main-control/Compute-10.kicad_sch",
+      "sha256": "7c44574669f67eb9ad8e12a6b7f293f6f31ec584b410da84b8b3f91d779c9fa9"
+    },
+    {
+      "file": "pcbs/main-control/Compute-11.kicad_sch",
+      "sha256": "41e33aaf51c06e8f71e3670f1f5ef9a4d9ee88510e45132d7e97d6cdee8f9bcf"
+    },
+    {
+      "file": "pcbs/main-control/Compute-12.kicad_sch",
+      "sha256": "28758dd95cd19444be1a06b7fdd2b45984bb87b6f4002f994e612cca5d0398c1"
+    },
+    {
+      "file": "pcbs/main-control/Compute-13.kicad_sch",
+      "sha256": "42c43ee9318bafe1a1c037c7e1ea2864c2531dc17bc5322dc4a027b9ae3a4383"
+    },
+    {
+      "file": "pcbs/main-control/Compute-14.kicad_sch",
+      "sha256": "034ecadffe2b6476a167c74f36a9f5dde1fa8ee807122abd6834daf3afc152c0"
+    },
+    {
+      "file": "pcbs/main-control/Controller.kicad_sch",
+      "sha256": "2446859004795c2bf4df4842f24a2bcb2d7ebe11dbd3458c8e0187c1ab16b325"
+    },
+    {
+      "file": "pcbs/main-control/Drive-interlock.kicad_sch",
+      "sha256": "fbbc9cf7bf6b4330c5b23eb522e9cf8839f779e163784483c83a70f31402f6d7"
+    },
+    {
+      "file": "pcbs/main-control/Encoders.kicad_sch",
+      "sha256": "9b74fad957ebaf7cec4bb64fc7dbf59cc1b2c1b4b68ed968003b8febbf16bed8"
+    },
+    {
+      "file": "pcbs/main-control/Expansion.kicad_sch",
+      "sha256": "29026df44eb62bf3fc75d604938b8091aac56533b1eeb94e353e3fcd6e7aaf22"
+    },
+    {
+      "file": "pcbs/main-control/Kicker-01.kicad_sch",
+      "sha256": "c0b16749b04d1fbb9e9eb5d47743df547e4b2c6826a278f7d8946bbf5f6ba92d"
+    },
+    {
+      "file": "pcbs/main-control/Kicker-02.kicad_sch",
+      "sha256": "d3a3c09dbca5f9e92022e1500dad1bed70f946193c8266431a69c6fc448061bb"
+    },
+    {
+      "file": "pcbs/main-control/Kicker-03.kicad_sch",
+      "sha256": "c6963b39e2b584b99572fadd3be22629a0104ef5818310c0d89b08669c957288"
+    },
+    {
+      "file": "pcbs/main-control/Kicker-04.kicad_sch",
+      "sha256": "3bafcb5c2d3c15395c9450c0b98a15bf8fc3f034b18671be94dd7a95adc84877"
+    },
+    {
+      "file": "pcbs/main-control/Kicker-05.kicad_sch",
+      "sha256": "8a23314387796332f2ab0196166264b30fbee3702dc57d585ec5c638d83fdc24"
+    },
+    {
+      "file": "pcbs/main-control/Kicker-06.kicad_sch",
+      "sha256": "5a0d7181e3877d22387a03155895ebc12cef2a8e7f08bc46c0fa247a1d84156f"
+    },
+    {
+      "file": "pcbs/main-control/Kicker-07.kicad_sch",
+      "sha256": "7f0a5e8f82d636b66a8903e081819a7b46251b4e669f7a761df5a8de72e5b8bd"
+    },
+    {
+      "file": "pcbs/main-control/Kicker-08.kicad_sch",
+      "sha256": "59aca1dd9c6429e65c2043420efcc2b5cd59dad8a16d0e086f4871c17b4cb4cc"
+    },
+    {
+      "file": "pcbs/main-control/Kicker-09.kicad_sch",
+      "sha256": "e98e0cae03f94abfedfec8aef850452fde961510bb49a9455c0c3f36507501a6"
+    },
+    {
+      "file": "pcbs/main-control/Kicker-10.kicad_sch",
+      "sha256": "8da7f9d52448ad83e3fd7ae8c99543248004755d8c51a9b71c931627ba8ac28c"
+    },
+    {
+      "file": "pcbs/main-control/Kicker-11.kicad_sch",
+      "sha256": "1903a84100cc6a0f8e8c409b93c7e27effc9d7b703ccf0c848153e941a1c32e2"
+    },
+    {
+      "file": "pcbs/main-control/Kicker-12.kicad_sch",
+      "sha256": "73ca0e86bea57b9e9ce3124cade946bf30d0a4b51407fc5ba0b2c0680d3acca9"
+    },
+    {
+      "file": "pcbs/main-control/Kicker-13.kicad_sch",
+      "sha256": "b7955e641fdc3f48f7a718e470b5ad063c79043145537087ae9155935ca524bf"
+    },
+    {
+      "file": "pcbs/main-control/Kicker-14.kicad_sch",
+      "sha256": "1a3c75baa8b07bf6e885860f3bc4cad76b4b7a634f38272bd550d50fe2af8dca"
+    },
+    {
+      "file": "pcbs/main-control/Motor-1.kicad_sch",
+      "sha256": "16235675490c1a57dd3c638ebf278cf96a947f730d8a4168d472580acc0d9a4e"
+    },
+    {
+      "file": "pcbs/main-control/Motor-2.kicad_sch",
+      "sha256": "4feda3b2db698df06e6a7bfd2c62aad0c3a83461a73949f85d93071fde2c48ba"
+    },
+    {
+      "file": "pcbs/main-control/Motor-3.kicad_sch",
+      "sha256": "d789ee749b0dc277c61fb7dd8260dfd14369f42559b789154db954e708526922"
+    },
+    {
+      "file": "pcbs/main-control/Motor-4.kicad_sch",
+      "sha256": "d369f15541000c4fdea7697f352e9929748618760673e8b85477d691e9110290"
+    },
+    {
+      "file": "pcbs/main-control/Motor-5.kicad_sch",
+      "sha256": "1b4dc2865123b0bafc02e97ef76de4aebdb5ff449a8e05cd5efd980662c28bdb"
+    },
+    {
+      "file": "pcbs/main-control/Navigation.kicad_sch",
+      "sha256": "6c2fd31f333ac342a725280f0d855953295529311241ac996aa87e6b4ab34edc"
+    },
+    {
+      "file": "pcbs/main-control/Operator.kicad_sch",
+      "sha256": "292d5b4ab289cd2ecf4a51551ae8b952a1f1afde9b575325fd9c34ef46d97db2"
+    },
+    {
+      "file": "pcbs/main-control/THEBUS.kicad_sym",
+      "sha256": "2bb0851d090ac208448ab590eef12375157a434d6d098bd2def2da777662bc13"
+    },
+    {
+      "file": "pcbs/main-control/Temperature.kicad_sch",
+      "sha256": "7c576858aacce8139d1f8f3c9a8ea73ce26f8668f84b567f7c705b073a5f43dd"
+    },
+    {
+      "file": "pcbs/main-control/connections.csv",
+      "sha256": "420e870d11b988bc1ebdb9c7c2b3cd22447ec66b01747508d3f8a571bc873ef7"
+    },
+    {
+      "file": "pcbs/main-control/design.json",
+      "sha256": "3e7f102262d3043e05d06d30090222833d0295fd8c2c7cea3b68d59a87b3548f"
+    },
+    {
+      "file": "pcbs/main-control/fp-lib-table",
+      "sha256": "8ea9be3f5211f2e2f318fa428d28229921403e8c5afc3b750cb8c980faf878b3"
+    },
+    {
+      "file": "pcbs/main-control/main-control.kicad_pcb",
+      "sha256": "60717900a14e78dcf8278f1e869d6081bd42544a91a3c6a8ad5a2d33269d3005"
+    },
+    {
+      "file": "pcbs/main-control/main-control.kicad_pro",
+      "sha256": "4d6aa7fc46597c32a6e851490606b3f4a00262ce236df04d156dd08fb7e30f82"
+    },
+    {
+      "file": "pcbs/main-control/main-control.kicad_sch",
+      "sha256": "ba205a8d37378a31e3a8b2c440dbaa427d6f6fcaa4e849274b27a99e1d68c8d5"
+    },
+    {
+      "file": "pcbs/main-control/models/CM5_Integrated.step",
+      "sha256": "a129ce86e737a500c30e33f5c8cb4d3c94483128d2716e135b74c114d7de6db7"
+    },
+    {
+      "file": "pcbs/main-control/models/D24_Integrated.step",
+      "sha256": "da5228f199b313e770b604dc78d8543f3630ef13b19d5f949e7ea304328bac97"
+    },
+    {
+      "file": "pcbs/main-control/models/D42_Integrated.step",
+      "sha256": "43dae67ce120991cf8d9d9c272c4d945d9eaf1b93893de7106c2627691e96901"
+    },
+    {
+      "file": "pcbs/main-control/native-pads.json",
+      "sha256": "cfb2ceae763c529615c52b675f62bc14e0def9784d10484eade827aa7abde524"
+    },
+    {
+      "file": "pcbs/main-control/sym-lib-table",
+      "sha256": "c4f4f91a09bf4f430a9414eac1c06a4eef8ce6c5c1b7b99e4513689a41a5eaa9"
+    }
+  ]
+}

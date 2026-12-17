@@ -1,0 +1,44 @@
+Part,Material,Process or controlled size mm,Per robot,Two robots,CAD or authority,Acceptance
+carrier,G10/FR4 2mm,Profile cut; seal/deburr edges,1,2,cad/mechanism/carrier.step,First-article tolerance/strength acceptance required
+solenoid_cradle,SLS/MJF PA12,Finish bearing/guide bores; verify incoming dimensions,1,2,cad/mechanism/solenoid_cradle.step,First-article tolerance/strength acceptance required
+bearing_mount_right,SLS/MJF PA12,Finish bearing/guide bores; verify incoming dimensions,1,2,cad/mechanism/bearing_mount_right.step,First-article tolerance/strength acceptance required
+bearing_mount_left,SLS/MJF PA12,Finish bearing/guide bores; verify incoming dimensions,1,2,cad/mechanism/bearing_mount_left.step,First-article tolerance/strength acceptance required
+roller_core,6061-T6,CNC; critical fits/taps per Mechanism-guide.md,1,2,cad/mechanism/roller_core.step,First-article tolerance/strength acceptance required
+motor_clamp_0,6061-T6,CNC; critical fits/taps per Mechanism-guide.md,1,2,cad/mechanism/motor_clamp_0.step,First-article tolerance/strength acceptance required
+motor_clamp_1,6061-T6,CNC; critical fits/taps per Mechanism-guide.md,1,2,cad/mechanism/motor_clamp_1.step,First-article tolerance/strength acceptance required
+belt_guard,SLS/MJF PA12,Finish bearing/guide bores; verify incoming dimensions,1,2,cad/mechanism/belt_guard.step,First-article tolerance/strength acceptance required
+kicker_carriage,6061-T6,CNC; critical fits/taps per Mechanism-guide.md,1,2,cad/mechanism/kicker_carriage.step,First-article tolerance/strength acceptance required
+bellcrank,6061-T6 3mm,Profile cut then finish slots 6.30+/-0.05; pivot ream 3.10,1,2,cad/mechanism/bellcrank.step,First-article tolerance/strength acceptance required
+pivot_mount,6061-T6,CNC; critical fits/taps per Mechanism-guide.md,1,2,cad/mechanism/pivot_mount.step,First-article tolerance/strength acceptance required
+clevis_coupler,6061-T6,CNC; critical fits/taps per Mechanism-guide.md,1,2,cad/mechanism/clevis_coupler.step,First-article tolerance/strength acceptance required
+beam_bracket_0,SLS/MJF PA12,Finish bearing/guide bores; verify incoming dimensions,1,2,cad/mechanism/beam_bracket_0.step,First-article tolerance/strength acceptance required
+beam_bracket_1,SLS/MJF PA12,Finish bearing/guide bores; verify incoming dimensions,1,2,cad/mechanism/beam_bracket_1.step,First-article tolerance/strength acceptance required
+roller_mould_0,Sealed rigid tooling print,Shared mould; cure coupon; smooth cavity,0,1,cad/mechanism/roller_mould_0.step,Tooling shared across two robots
+roller_mould_1,Sealed rigid tooling print,Shared mould; cure coupon; smooth cavity,0,1,cad/mechanism/roller_mould_1.step,Tooling shared across two robots
+roller_shaft,Ground steel,6x74; flats per guide,1,2,cad/mechanism/roller_shaft.step,Procure/qualify to controlled envelope; not an additional PCB placement
+shaft_spacer_negative,Metal,6.1ID x8OD x3,1,2,cad/mechanism/shaft_spacer_0.step,Procure/qualify to controlled envelope; not an additional PCB placement
+shaft_spacer_positive,Metal,6.1ID x8OD x1.75,1,2,cad/mechanism/shaft_spacer_1.step,Procure/qualify to controlled envelope; not an additional PCB placement
+686ZZ,Bearing steel,6x13x5,2,4,See check-686ZZ.step where present,Procure/qualify to controlled envelope; not an additional PCB placement
+shaft_collar,Steel/aluminium,6ID x10OD x3; flush screws,2,4,See check-shaft_collar.step where present,Procure/qualify to controlled envelope; not an additional PCB placement
+MR63ZZ,Bearing steel,3x6x2.5,2,4,See check-MR63ZZ.step where present,Procure/qualify to controlled envelope; not an additional PCB placement
+pivot_pin,Steel,3x4.55 shoulder;5.5x0.75 head;M2.5x5 thread,1,2,cad/mechanism/pivot_pin.step,Procure/qualify to controlled envelope; not an additional PCB placement
+pivot_washer_lower,PTFE,3.2ID x7OD x0.5,1,2,cad/mechanism/pivot_washer_0.step,Procure/qualify to controlled envelope; not an additional PCB placement
+pivot_washer_upper,PTFE,3.2ID x7OD x1,1,2,cad/mechanism/pivot_washer_1.step,Procure/qualify to controlled envelope; not an additional PCB placement
+follower_spacer_input,Metal,3.2ID x4OD x3.75,1,2,cad/mechanism/follower_spacer_input.step,Procure/qualify to controlled envelope; not an additional PCB placement
+follower_spacer_output,Metal,3.2ID x4OD x1.25,1,2,cad/mechanism/follower_spacer_output.step,Procure/qualify to controlled envelope; not an additional PCB placement
+pivot_base_spacer,Insulating rigid spacer,3.2ID x5OD x3,2,4,cad/mechanism/pivot_base_spacer_0.step (identical to version1),Procure/qualify to controlled envelope; not an additional PCB placement
+guard_spacer_motor,Metal/rigid insulating,3.2ID x5OD x33,1,2,cad/mechanism/guard_spacer_motor.step,Procure/qualify to controlled envelope; not an additional PCB placement
+guard_spacer_roller,Metal/rigid insulating,3.2ID x5OD x15,1,2,cad/mechanism/guard_spacer_roller.step,Procure/qualify to controlled envelope; not an additional PCB placement
+guide_rod,Ground steel,4x30,2,4,See check-guide_rod.step where present,Procure/qualify to controlled envelope; not an additional PCB placement
+stop_pad,Rubber,0.5 thick x8 x9.5;4.3 guide clearance,2,4,See check-stop_pad.step where present,Procure/qualify to controlled envelope; not an additional PCB placement
+coil_strap,Heat-rated nonconductive,<=3 wide/1.5 thick; buckle<=3.8x6x4,2,4,See check-coil_strap.step where present,Procure/qualify to controlled envelope; not an additional PCB placement
+main_standoff,Insulating,M3 40 body,4,8,See check-main_standoff.step where present,Procure/qualify to controlled envelope; not an additional PCB placement
+main_standoff_shim,Insulating,2 thick; total upper gap42,4,8,See check-main_standoff_shim.step where present,Procure/qualify to controlled envelope; not an additional PCB placement
+ring_standoff,Insulating,M3 48; retained lower supports,3,6,See check-ring_standoff.step where present,Procure/qualify to controlled envelope; not an additional PCB placement
+tray_standoff,Insulating,M3 25; retained,4,8,See check-tray_standoff.step where present,Procure/qualify to controlled envelope; not an additional PCB placement
+motor_pulley,Aluminium,16T GT2 4bore 13OD x14; groove per guide,1,2,See check-motor_pulley.step where present,Procure/qualify to controlled envelope; not an additional PCB placement
+roller_pulley,Aluminium,16T GT2 6bore 13OD x14; groove per guide,1,2,See check-roller_pulley.step where present,Procure/qualify to controlled envelope; not an additional PCB placement
+belt,GT2 2mm pitch,150 closed length;6 wide;75 teeth,1,2,See check-belt.step where present,Procure/qualify to controlled envelope; not an additional PCB placement
+silicone_drum,Dragon Skin20 + black SilcPig,20OD x32 over10OD core;7.54mL theoretical coating,1,2,See check-silicone_drum.step where present,Procure/qualify to controlled envelope; not an additional PCB placement
+solenoid,Adafruit413,12V nominal; powered at9.52V;5mm controlled stroke,1,2,See check-solenoid.step where present,Procure/qualify to controlled envelope; not an additional PCB placement
+dribbler_motor,Pololu4841,4.4:1 25D 12V encoder,1,2,See check-dribbler_motor.step where present,Procure/qualify to controlled envelope; not an additional PCB placement

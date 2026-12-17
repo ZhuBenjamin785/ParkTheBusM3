@@ -1,5 +1,5 @@
 # Revision 1 • prototype PCB order package
-16 December 2026
+17 December 2026
 
 **Release scope is first-article PCB fabrication.** The integrated main and line boards have completed the digital layout and manufacturing-file checks described in checks/Verification.txt. Use this revision's files together. These files have not been validated on fabricated hardware. Production quantities and autonomous battery operation require the physical acceptance record.
 
@@ -80,4 +80,6 @@ U25 TPS54202DDCR uses the TI DDC0006A recommended land dimensions (1.1 x 0.6 mm 
 
 D11 SMBJ10A and D13 SMBJ13A cathodes face their positive rails. D12 SS24 cathode is Coil A. C54 is a TOP-side Rubycon 100 uF/35 V can, positive pad 1; allow 13 mm body height. New coil/timing/logic parts are predominantly bottom-side: placement.csv is authoritative. U9.16 connects 3.3 V for PWM mode and must use this release firmware. Main has 180 fitted parts, line 193, total 746 for two robots.
 
-Use the updated front-relieved carrier and 48 mm ring supports. Ball-actuation CAD is a packaging study with unqualified brackets/pulley hubs/plunger linkage. PCB first-article fabrication can proceed after assembler DFM review; completed-robot/production readiness still requires physical acceptance.
+Use the updated front-relieved carrier and 48 mm ring supports. Use 42 mm carrier-to-main supports and the finished mechanism parts/fastener list in Mechanism-guide.md. Confirm purchased pulley/solenoid drawings and first-article tolerances before ordering mechanics. PCB first-article fabrication can proceed after assembler DFM review; completed-robot/production readiness still requires physical acceptance.
+
+Current mechanical authority: [Mechanism-guide.md](Mechanism-guide.md). Stack: ring48 / carrier2 / upper42 mm; main underside Z96.55 mm; tray underside Z123.15 mm. All physical acceptance remains unperformed.

@@ -1,0 +1,15 @@
+Use,X body mm,Y body mm,Through diameter mm,Carrier thickness mm
+Main support,-44.5477272147525,-44.5477272147525,3.2,2
+Main support,44.5477272147525,-44.5477272147525,3.2,2
+Main support,44.5477272147525,44.5477272147525,3.2,2
+Main support,-44.5477272147525,44.5477272147525,3.2,2
+Ring support,-62,0,3.2,2
+Ring support,0.076,-47.828,3.2,2
+Ring support,48.844,-0.711,3.2,2
+Mechanical anchor,82,-20,3.2,2
+Mechanical anchor,82,0,3.2,2
+Mechanical anchor,82,20,3.2,2
+Mechanical anchor,43,-32,3.2,2
+Mechanical anchor,43,-12,3.2,2
+Mechanical anchor,43,4,3.2,2
+Mechanical anchor,43,15,3.2,2

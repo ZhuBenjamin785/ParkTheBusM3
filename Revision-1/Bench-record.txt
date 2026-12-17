@@ -58,7 +58,7 @@ J7 motor sign / J12 encoder sign, 211.2 count/output turn: ______
 roller sign D E each boot, target/ramp/loaded RPM/current: ______
 Roller coast while wheels enabled, reverse, jam/partial jam/disconnect/stale-loop: ______
 Compliant roller fit, shaft/bearing retention, belt guard/tension/hub dimensions: ______
-48 mm supports, new carrier and actual bracket/coil/electronics clearances: ______
+48 mm lower /42 mm upper supports, new carrier and mechanism clearances: ______
 Ball catch/turn/reverse/release, beam/optics occlusion, roller wear: ______
 J48 2 A fused protected master-switched feed; ARM initially open: ______
 J45/J46/J47 external hardware disconnected; all five motor A/B disconnected: ______
@@ -73,3 +73,16 @@ Actual whole-robot cylinder/height, straightedge <=15 mm capture, accessibility:
 Official draft vertical-kick test <=100 cm, repeat at max allowed configuration: ______
 Automatic firing not implemented; approved future sequence coasts roller first: ______
 Evidence file / instrument / operator / date / next action: ______
+
+MECHANISM COMPLETION — 17 December 2026 — ALL NOT TESTED
+Incoming solenoid body/clevis/rear extension and pulley13x14/groove drawings: ______
+Carrier14 hole positions; G10 stiffness; motor cage/clamp retention: ______
+Shaft D-flats/runout, collars/spacers, smooth bearings, pulley grooveY28.25: ______
+Belt tension/engagement, guard5OD spacers, no rubbing through adjustment: ______
+Guide rods/grubs;0.5mm stop pads; manual stroke5.00; no slot-end collision: ______
+Shoulder pin4.55, PTFE0.5/1.0, thin follower nuts, free lever/return at all positions: ______
+Metal pushrod stiffness, impact/shock retention, coil straps/temperature: ______
+24AWG coil loom/20AWG supply;6OD motor loom; bend windows/strain relief: ______
+Main underside96.55/tray123.15; actual solder/USB/module/optics/port clearance: ______
+Both-robot cylinder/height/capture/access/vertical kick and ball trials: ______
+Evidence/instruments/actual min gaps/load limits/reviewer: ______

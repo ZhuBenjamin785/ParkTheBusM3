@@ -19,7 +19,7 @@ Acceptance required,Magnetic interference,"Installed yaw sign, calibration, load
 Acceptance required,Optical installation,"OTOS height, carpet, strobe interaction and bracket; N6 optics/mirror/front-camera calibration remain untested."
 Acceptance required,CM5 installation/software,"Confirm purchased carrier revision, supports/cooler, H2.2 soldering, actual Linux UART mapping, ports and OS boot/shutdown."
 Acceptance required,Radio STATE mapping,The PCB exposes STATE; selected Bluno Bee/adapter pin capability is not established. Keep STATE disconnected until module documentation/measurement confirms it; packet freshness remains authoritative.
-Implemented / unqualified,Kicker hardware,"Onboard current-limited low-voltage driver is now supplied. Selected solenoid remains a bench actuator; no installed fit, kick strength or thermal/fault qualification. MainControl never fires."
+Implemented / unqualified,Kicker hardware,"Onboard current-limited driver plus elevated413 mechanism supplied. No physical kick strength, thermal/fault or return qualification; MainControl never fires."
 Substituted / unqualified,Legacy port ESD networks,Factory USB-C does not reproduce D101; original HDMI/Ethernet dedicated-array equivalence is also unestablished. Controlled handling/ESD qualification required; no IEC immunity equivalence.
 Acceptance required,Mechanical/rules inspection,"Final 180 mm cylinder/height, 15 mm capture depth, handle, white marker, referee mount and protection remain unmeasured. See Rules-check.md."
 Acceptance required,Main thermal-via assembly,Fabricator must accept 30 resin-filled planarized copper-capped exposed-pad vias; inspect solder and run bridge thermal tests.
@@ -28,10 +28,15 @@ Test unavailable,AddressSanitizer,macOS sanitizer initialization failed. Undefin
 Unquoted,Purchasing,Blank prices require quotes; no order or purchase has occurred. Validate substitutions against exact packages and voltages.
 Fixed,Reset pull-up solder clearance,R19 moved from the encoder row; two local reset tail segments replaced. Both faces checked.
 Fixed,UART service-power output drive,Q3/R46/R47 disable U21 with REG_5V off; R48 adds output series resistance. Supply ramps/leakage require actual measurement.
-Acceptance required,Integrated module tray,25 mm supports + 2 mm open frame tray + 4 mm module risers. Fit module fastening from actual parts; qualify cooler/ports/cables and whole robot.
+Acceptance required,Integrated module tray,Main raised on42mm carrier-to-main supports; tray25mm above main plus2mm tray/4mm module risers. Physical module fastening/cooler/port/cable acceptance remains.
 Fixed,Kicker power stage,"Onboard U25–U34 / J48–J51; non-retriggerable timers, ARM, supervisor and current limit."
 Fixed,Independent dribbler coast and encoder feedback,"U9 PWM mode, matching firmware, sign/ramp/jam/staleness checks."
 Fixed,Buck low-voltage corner,107k / 7k15 divider gives calculated 9.104–9.939 V.
-Open,Actuator force and mechanical fit,"Adafruit413 provisional; brackets, coil stroke, roller belt/retention and ball performance untested."
+Open,Actuator force and first-article tolerance,"Finished mechanism CAD/BOM supplied. Qualify incoming pulleys/solenoid, guide friction, spring return, shock retention, stiffness, force/heat and ball performance."
 Open,Actuation physical fault/thermal tests,Bench-record required separately for both robots; no single-fault safety certification.
-Open,Kicker installation collision,First solenoid-body placement intersects drive envelope; bench actuator only. Rework mount/linkage or drive layout before installed robot build.
+Fixed in CAD / physical acceptance,Kicker installation collision,Elevated transverse413 with5mm bellcrank and guided plate. Exported STEP travel sweep checks all modeled parts; physical strength/return/tolerance tests required.
+Fixed in CAD / physical acceptance,Dribbler manufacture,"32x20 silicone mould/core,6x74 D-shaft, bearings/collars,150GT2 belt,cages/guard and fasteners supplied. Actual grip/runout/tension/heat need both-robot acceptance."
+Acceptance required,Pulley procurement envelope,US4mm candidate page lacks complete13x14/groove dimensions; confirm drawings or measurements before purchase.6mm supplier quote also required.
+Fixed in CAD / physical acceptance,Guard fastener cylinder clearance,Roller guard M3x30 head controlled to <=5.5OD x1.3high; standard6x3head rejected by full-cylinder check. Quote custom or confirm supplier drawing.
+Fixed in CAD / physical acceptance,Front ring support clearance,Final cradle has8mm lower relief at48.844/-0.711 throughZ54; original support and PCB holes retained.
+Acceptance required / design margin,Coil terminal voltage,9.104V is buck-rail corner only; bridge/wire losses can put coil below published9V range. Measure differential coil voltage and loaded force/return; revise rail/TVS or actuator if inadequate before production.

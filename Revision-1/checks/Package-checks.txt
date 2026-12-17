@@ -1,6 +1,7 @@
-All line firmware sources and HEX remain byte-identical to 45b5403. Changed main/KickerBench source and HEX hashes are recorded in firmware-provenance.json.
-21 static local documentation/image links resolve. Interactive map JavaScript syntax checked; browser runtime unavailable locally, so no browser interaction result is claimed.
+Line firmware remains exact45b5403; all PCB/firmware/fab files retain428b6fd hashes. Fresh toolchain builds match all three shipped HEX files; Toolchain-recheck.json records hashes.
+43 static local documentation/image links resolve;1 embedded JavaScript files pass syntax check. No browser interaction result claimed.
 Schematic PDFs: main 44 pages, line 12; kicker and motor-mode pages rendered for visual inspection.
 Four retained KiCad JSON reports are clear of configured violations, opens and parity errors; fresh read-only check passed.
 Native PCB model paths are portable. Two PCB projects only; no obsolete compute PCB remains.
 Both fabrication ZIPs pass CRC and exclude drill-map artwork.
+28manufacturing STEP/STL pairs,14carrier holes and5page USLetter mechanism PDF present; final travel and tension reports clear. All files below GitHub100MiB per-file limit.

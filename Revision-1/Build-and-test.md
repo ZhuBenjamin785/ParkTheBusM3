@@ -72,3 +72,7 @@ Integration-guide.md covers the added main circuitry and supersedes the former c
 ## Onboard kicker and closed-loop roller
 
 Follow [Actuation-guide.md](Actuation-guide.md) and the added Bench-record fields. J48 takes a separate 2 A fused protected switched 3S feed; J49 is coil output, J50 independent ARM, J51 scope probes. GP3/GP4 are no longer spare. MainControl.hex never fires; KickerBench.hex is a separate fixture image requiring all five motor output pairs disconnected. Do not use old firmware on U9 PWM-mode hardware. The nominal current-mirror gain is 450 microampere/A, with nominal wheel/kicker chopping 0.982 A and roller 2.020 A. Re-measure limits on each real board.
+
+## Finished mechanism acceptance
+
+Follow [Mechanism-guide.md](Mechanism-guide.md) for the new carrier,48 mm lower and42 mm upper supports, roller/guide/linkage manufacture and cable lanes. Complete manual free-motion/return checks before fitting coil power. Mechanical-checks.json and Tension-checks.json record digital sampling only. Both robot bench records remain blank.

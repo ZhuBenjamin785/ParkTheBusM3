@@ -1,0 +1,84 @@
+{
+  "roller_x": 67.0,
+  "roller_z": 34.0,
+  "motor_x": 26.60198024655169,
+  "motor_z": 77.0,
+  "belt_center": 59.0,
+  "belt_length": 150,
+  "pulley_teeth": 16,
+  "roller_widths": [
+    32
+  ],
+  "roller_gap": 0,
+  "roller_od": 20,
+  "shaft_y": [
+    -32,
+    42
+  ],
+  "ball_center": [
+    95.3,
+    0,
+    21.35
+  ],
+  "groove_center_y": 28.25,
+  "pulley_length": 14,
+  "pulley_od": 13,
+  "coil_box": [
+    53,
+    -19.75,
+    50,
+    25,
+    39.5,
+    29
+  ],
+  "coil_axis": [
+    65.5,
+    0,
+    64.5
+  ],
+  "pivot": [
+    80.5,
+    15.0,
+    84
+  ],
+  "input_y": 35.25,
+  "kicker_stroke": 5,
+  "plate_front_rest": 73,
+  "main_underside": 96.55,
+  "carrier_bottom": 52.55,
+  "main_spacer": 42,
+  "ring_support": 48,
+  "follower_x_rest": 60.25,
+  "angle_rest": -53.47114463301483,
+  "angle_fired": -45.47350805873493,
+  "manufactured_parts": [
+    "carrier",
+    "solenoid_cradle",
+    "bearing_mount_right",
+    "bearing_mount_left",
+    "roller_core",
+    "motor_clamp_0",
+    "motor_clamp_1",
+    "belt_guard",
+    "kicker_carriage",
+    "bellcrank",
+    "pivot_mount",
+    "clevis_coupler",
+    "beam_bracket_0",
+    "beam_bracket_1",
+    "roller_mould_0",
+    "roller_mould_1",
+    "roller_shaft",
+    "pivot_pin",
+    "shaft_spacer_0",
+    "shaft_spacer_1",
+    "guard_spacer_motor",
+    "guard_spacer_roller",
+    "pivot_base_spacer_0",
+    "pivot_base_spacer_1",
+    "pivot_washer_0",
+    "pivot_washer_1",
+    "follower_spacer_input",
+    "follower_spacer_output"
+  ]
+}
